@@ -31,6 +31,7 @@ SHOPTET_DICT = {
     "PRICE": {"desc": "Cena produktu.", "mandatory": True},
     "VAT": {"desc": "Sazba DPH v procentech (např. 21).", "mandatory": False},
     "STANDARD_PRICE": {"desc": "Původní/přeškrtnutá cena před naší slevou (zobrazí se v Shoptetu jako přeškrtnutá).", "mandatory": False},
+    "PURCHASE_PRICE": {"desc": "Nákupní cena bez DPH (nepovinné; ověř v Shoptet specifikaci XML).", "mandatory": False},
     "CATEGORY": {"desc": "Cesta kategorie.", "mandatory": True},
     "IMAGE": {"desc": "Přímá veřejná URL adresa obrázku.", "mandatory": False},
     "WEIGHT": {"desc": "Hmotnost v kg.", "mandatory": False},
@@ -43,6 +44,10 @@ SHOPTET_DICT = {
     "PARAMETERS/PARAMETER": {"desc": "POUZE pro velikosti (oblečení/obuv).", "mandatory": False},
     "INFORMATION_PARAMETERS/INFORMATION_PARAMETER": {"desc": "Obecné/technické parametry produktu.", "mandatory": False},
 }
+
+BASE_FIELDS = ["CODE", "NAME", "DESCRIPTION", "MANUFACTURER", "EAN", "PART_NUMBER"]
+# další jednoduchá textová pole, která si lze v kroku 3 napárovat na tag feedu (vlastní tagy jdou zadat ručně)
+EXTRA_FIELD_OPTIONS = ["SHORT_DESCRIPTION", "SUPPLIER", "WARRANTY", "GUID"]
 
 DEFAULT_PROFILE = {
     "profile_name": "Nová šablona",
@@ -57,7 +62,8 @@ DEFAULT_PROFILE = {
     "images": {"mode": "none", "source": "", "mime_element": "", "purpose_field": "", "purpose_value": "normal",
                "source_field": "", "max_images": 8},
     "params": {"repeat_element": "", "classifier_scope": "", "classifier_field": "", "fname_field": "", "fvalue_field": "",
-               "funit_field": "", "value_map": {}, "marketing_target": "SHORT_DESCRIPTION", "marketing_roles": {}},
+               "funit_field": "", "value_map": {}, "marketing_target": "SHORT_DESCRIPTION", "marketing_roles": {},
+               "default_bucket": "technical"},
     "visibility_default": "visible",
     "videos": {"mode": "none", "mime_element": "MIME", "type_field": "MIME_TYPE", "type_value": "url",
                "descr_field": "MIME_DESCR", "descr_match": "video", "source_field": "MIME_SOURCE",
@@ -69,7 +75,8 @@ DEFAULT_PROFILE = {
     "name_suffix": "",
     "description_format": {"enabled": False, "paragraphs": True, "extract_packaging": True,
                             "headings": True, "bold_numbers": True, "dedupe": True, "dedupe_level": 50},
-    "name_cleanup": {"enabled": False, "strip_after_semicolon": True, "strip_own_code_parens": True},
+    "name_cleanup": {"enabled": False, "strip_after": True, "strip_after_delim": ";", "strip_own_code_parens": True,
+                     "strip_parens_with_code": False, "dedupe_codes": False, "dedupe_words": False},
     "text_tools": {"enabled": False, "collapse_spaces": True, "name_case": "none", "short_desc_max": 0,
                    "replace_rules": []},
     "price_adjust": {"enabled": False, "source_mode": "net", "discount_percent": 0, "vat_percent": "21"},
@@ -100,9 +107,12 @@ def gtext(el, tag):
 
 
 def gtext_deep(el, tag):
+    """Text prvního elementu s daným názvem. Přímý potomek má přednost před vnořeným (např. <price> produktu
+    před <shipping><price>); jen když přímý neexistuje, hledá se hlouběji."""
     if not tag:
         return None
-    r = el.xpath(f".//*[local-name()='{tag}']")
+    direct = el.xpath(f"./*[local-name()='{tag}']")
+    r = direct if direct else el.xpath(f".//*[local-name()='{tag}']")
     return r[0].text.strip() if r and r[0].text else None
 
 
@@ -179,6 +189,17 @@ def repeat_children_candidates(item_el, min_count=2):
     candidates = [(t, c) for t, c in counts.items() if c >= min_count and len(child_tag_sets.get(t, set())) >= 1]
     candidates.sort(key=lambda x: -x[1])
     return candidates
+
+
+def repeat_children_candidates_multi(items, sample_size=30, min_count=2):
+    """Jako repeat_children_candidates, ale přes víc produktů (první produkt může mít jen jeden parametr).
+    Počet = největší počet výskytů v jednom produktu."""
+    best = {}
+    for it in items[:sample_size]:
+        for t, c in repeat_children_candidates(it, min_count):
+            if c > best.get(t, 0):
+                best[t] = c
+    return sorted(best.items(), key=lambda x: -x[1])
 
 
 def classifier_field_candidates(root, item_tag, repeat_tag, sample_size=30):
@@ -281,19 +302,64 @@ NUMBER_UNIT_RE = re.compile(
 SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ0-9])")
 
 
+def _name_key(tok):
+    return re.sub(r"[\W_]+", "", tok.casefold())
+
+
+def dedupe_name_tokens(text, words=False, codes=False):
+    """Vynechá opakující se slova a/nebo kódy v názvu (ponechá první výskyt).
+    Kód = slovo s číslicí a písmenem nebo aspoň 5 číslicemi (porovnává se bez pomlček a velikosti písmen,
+    tedy PHA30BB = PHA-30-BB). Slovo = jen písmena, aspoň 3 znaky. Samotná čísla a jednotky se nemění."""
+    out, seen_w, seen_c = [], set(), set()
+    for tok in text.split():
+        key = _name_key(tok)
+        if not key:
+            out.append(tok)
+            continue
+        has_digit = any(ch.isdigit() for ch in key)
+        has_alpha = any(ch.isalpha() for ch in key)
+        if has_digit and (has_alpha or len(key) >= 5):
+            if codes:
+                if key in seen_c:
+                    continue
+                seen_c.add(key)
+        elif not has_digit and len(key) >= 3:
+            if words:
+                if key in seen_w:
+                    continue
+                seen_w.add(key)
+        out.append(tok)
+    return " ".join(out)
+
+
 def clean_name_text(text, code_value, opts):
-    """Očistí NAME od interního kódu v závorce (přesně shodného s CODE produktu) a od
-    textu za středníkem (typicky typ balení), pokud si to appka nechá zapnuté. Např.
-    'Aku utahovák SSW 18 LTX 550 BL (602404850); Lepenková krabice' + CODE=602404850
+    """Očistí NAME podle nastavení (opts = profile['name_cleanup']):
+    - celá závorka, ve které je kód produktu (strip_parens_with_code), nebo závorka s přesně jen kódem (strip_own_code_parens)
+    - vše za zvoleným oddělovačem (strip_after + strip_after_delim; starý profil: strip_after_semicolon = středník)
+    - opakující se kódy / slova (dedupe_codes / dedupe_words)
+    Např. 'Aku utahovák SSW 18 LTX 550 BL (602404850); Lepenková krabice' + CODE=602404850
     -> 'Aku utahovák SSW 18 LTX 550 BL'."""
     if not text or not opts or not opts.get("enabled"):
         return text
     t = text
-    if opts.get("strip_after_semicolon"):
-        t = t.split(";")[0]
-    if opts.get("strip_own_code_parens") and code_value:
-        t = re.sub(r"\s*\(\s*" + re.escape(code_value) + r"\s*\)", "", t)
-    return t.strip()
+    if code_value:
+        cv = re.escape(code_value)
+        if opts.get("strip_parens_with_code"):
+            t = re.sub(r"\s*\([^()]*" + cv + r"[^()]*\)", "", t, flags=re.IGNORECASE)
+        if opts.get("strip_own_code_parens"):
+            t = re.sub(r"\s*\(\s*" + cv + r"\s*\)", "", t)
+    if "strip_after" in opts:
+        on, delim = opts.get("strip_after"), opts.get("strip_after_delim")
+    else:  # profil ze starší verze
+        on, delim = opts.get("strip_after_semicolon"), ";"
+    if on and delim:
+        t = t.split(delim, 1)[0]
+    if opts.get("dedupe_codes") or opts.get("dedupe_words"):
+        t = dedupe_name_tokens(t, words=bool(opts.get("dedupe_words")), codes=bool(opts.get("dedupe_codes")))
+    t = t.strip()
+    if t != text.strip():
+        t = re.sub(r"[\s,;:/\u2013-]+$", "", t)  # po vyřezání zbylá čárka/pomlčka na konci
+    return t
 
 
 def apply_text_rules(text, field, cfg):
@@ -506,6 +572,27 @@ def tree_category_path(gid, cats, sep, root_type_value):
 # =============================================================================
 # APLIKACE PROFILU -> SHOP/SHOPITEM (čistá funkce, žádný vedlejší stav)
 # =============================================================================
+def parse_price(text):
+    """Cena z textu feedu -> float, nebo None. Zvládne '1599.00 CZK', '1 599,00 Kč', '1.599,00', '1,599.00'
+    (měna, mezery i nezlomitelná mezera se zahodí; poslední oddělovač je desetinný, předchozí jsou tisíce)."""
+    if text is None:
+        return None
+    s = "".join(ch for ch in str(text) if ch.isdigit() or ch in ",.-")
+    if not any(ch.isdigit() for ch in s):
+        return None
+    neg = s.startswith("-")
+    s = s.replace("-", "")
+    last = max(s.rfind(","), s.rfind("."))
+    if last >= 0:
+        intpart = s[:last].replace(",", "").replace(".", "")
+        s = intpart + "." + s[last + 1:]
+    try:
+        v = float(s)
+    except ValueError:
+        return None
+    return -v if neg else v
+
+
 def apply_profile(root, profile, external_prices=None, excluded_codes=None):
     log = []
     external_prices = external_prices or {}
@@ -556,14 +643,32 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
             ident = code_val if match_key == "CODE" else gtext(item, "EAN")
             if ident:
                 price_val = external_prices.get(normalize_id(ident))
-        if price_val:
+        price_num = parse_price(price_val) if price_val else None
+        vat_eff = parse_price((pcfg.get("vat_percent") or (profile.get("price_adjust") or {}).get("vat_percent") or "21"))
+        vat_eff = 21.0 if vat_eff is None else vat_eff
+        adjust_on = bool((profile.get("price_adjust") or {}).get("enabled"))
+        vat_added = False
+        if price_num is not None:
+            if pcfg.get("vat_mode") == "gross" and not adjust_on:
+                price_num = best_net_for_gross(price_num, vat_eff)  # Shoptet bere PRICE jako cenu BEZ DPH
+                vat_added = True
             etree.SubElement(item, "CURRENCY").text = profile["currency"]
-            try:
-                etree.SubElement(item, "PRICE").text = f"{float(price_val.replace(',', '.')):.2f}"
-            except ValueError:
-                etree.SubElement(item, "PRICE").text = price_val
+            etree.SubElement(item, "PRICE").text = f"{price_num:.2f}"
         else:
             n_price_missing += 1
+        # další ceny z feedu: původní (přeškrtnutá) a nákupní; vždy se zapíšou BEZ DPH
+        for xtag, xkey in (("STANDARD_PRICE", "standard"), ("PURCHASE_PRICE", "purchase")):
+            if not pcfg.get(xkey + "_source"):
+                continue
+            xv = parse_price(gtext_deep(src, pcfg[xkey + "_source"]))
+            if xv is None:
+                continue
+            if pcfg.get(xkey + "_vat_mode") == "gross":
+                xv = best_net_for_gross(xv, vat_eff)
+                vat_added = True
+            etree.SubElement(item, xtag).text = f"{xv:.2f}"
+        if vat_added and not item.xpath("./*[local-name()='VAT']"):
+            etree.SubElement(item, "VAT").text = f"{vat_eff:g}"
 
         # kategorie
         ccfg = profile["category"]
@@ -738,7 +843,10 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
                         cls_val = gtext(parent, pcfg2["classifier_field"]) if parent is not None else None
                     else:
                         cls_val = gtext(feat, pcfg2["classifier_field"])
-                bucket = pcfg2["value_map"].get(cls_val, "ignore")
+                if pcfg2.get("classifier_field"):
+                    bucket = pcfg2["value_map"].get(cls_val, "ignore")
+                else:  # feed nemá rozlišovací pole (např. Procraft): všechny parametry jsou stejného druhu
+                    bucket = pcfg2.get("default_bucket", "ignore")
                 fname = gtext(feat, pcfg2["fname_field"])
                 fvals = [e.text.strip() for e in feat.xpath(f"./*[local-name()='{pcfg2['fvalue_field']}']") if e.text and e.text.strip()]
                 funit = gtext(feat, pcfg2["funit_field"]) if pcfg2["funit_field"] else None
@@ -888,9 +996,8 @@ def apply_price_precision(shop_root, mode):
         for tag in ("PRICE", "STANDARD_PRICE"):
             el = item.xpath(f"./*[local-name()='{tag}']")
             if el and el[0].text:
-                try:
-                    v = float(el[0].text.replace(",", "."))
-                except ValueError:
+                v = parse_price(el[0].text)
+                if v is None:
                     continue
                 el[0].text = str(int(v + 0.5)) if mode == "int" else f"{v:.2f}"
     return shop_root
@@ -918,9 +1025,8 @@ def apply_price_adjustment(shop_root, cfg):
         price_el = item.xpath("./*[local-name()='PRICE']")
         if not price_el or not price_el[0].text:
             continue
-        try:
-            p = float(price_el[0].text.replace(",", "."))
-        except ValueError:
+        p = parse_price(price_el[0].text)
+        if p is None:
             continue
 
         # cílová (kulatá) zobrazená cena s DPH
@@ -994,6 +1100,11 @@ def validate_shop(shop_root):
             missing("NAME", True, "Chybí povinný NAME.")
         if not gtext(item, "PRICE"):
             missing("PRICE", True, "Chybí povinná cena PRICE.")
+        else:
+            try:
+                float(gtext(item, "PRICE"))
+            except ValueError:
+                missing("PRICE", True, f"Cena PRICE '{gtext(item, 'PRICE')}' není číslo.")
         if not gtext(item, "CURRENCY"):
             missing("CURRENCY", True, "Chybí povinná měna CURRENCY.")
         if not item.xpath("./*[local-name()='CATEGORIES']/*[local-name()='CATEGORY']"):
@@ -1163,6 +1274,18 @@ def codes_in_feed(root, profile):
     return {(gtext_deep(s, code_src) or "") for s in root.xpath(f"//*[local-name()='{item_tag}']")}
 
 
+def effective_price_adjust(profile):
+    """Nastavení přepočtu ceny; zdrojová cena (s/bez DPH) a sazba DPH se berou ze sekce Cena (krok 3),
+    pokud je tam nastavená, jinak z přepočtu samotného (profily ze starších verzí)."""
+    pa = dict(profile.get("price_adjust") or {})
+    pc = profile.get("price") or {}
+    if pc.get("vat_mode") in ("net", "gross"):
+        pa["source_mode"] = pc["vat_mode"]
+    if pc.get("vat_percent"):
+        pa["vat_percent"] = pc["vat_percent"]
+    return pa
+
+
 def build_shop(root, profile, external_prices=None, excluded_codes=None, overrides=None, included_codes=None):
     """Celá převodní pipeline: zdrojový strom + profil -> (strom <SHOP>, log).
     Pořadí kroků je stejné jako dřív v compute_shop(). included_codes (pokud není None) = zpracovat
@@ -1180,7 +1303,7 @@ def build_shop(root, profile, external_prices=None, excluded_codes=None, overrid
     else:
         shop, log = apply_profile(root, profile, external_prices, excluded)
     shop = apply_name_affixes(shop, profile.get("name_prefix", ""), profile.get("name_suffix", ""))
-    shop = apply_price_adjustment(shop, profile.get("price_adjust", {}))
+    shop = apply_price_adjustment(shop, effective_price_adjust(profile))
     shop = apply_availability(shop, profile.get("availability", {}))
     shop = apply_overrides(shop, overrides or {})
     shop = apply_price_precision(shop, profile.get("price_precision", "2dp"))
