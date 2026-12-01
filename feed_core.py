@@ -87,9 +87,9 @@ DEFAULT_PROFILE = {
 STEPS = [
     "1. Nahrání feedu",
     "2. Výběr produktů",
-    "3. Základní mapování polí",
-    "4. Kategorie",
-    "5. Parametry",
+    "3. Pole, název a ceny",
+    "4. Kategorie a dostupnost",
+    "5. Hmotnost, rozměry a parametry",
     "6. Obrázky",
     "7. Kontrola a ruční opravy",
     "8. Export a šablona",
@@ -593,6 +593,164 @@ def parse_price(text):
     return -v if neg else v
 
 
+_NUM_UNIT_RE = re.compile(r"^\s*(-?\d[\d\s\u00a0.,]*?)\s*([^\d\s][^\d]*)?\s*$")
+
+
+def parse_number_unit(text):
+    """'5,8 kg' -> (5.8, 'kg'); '10' -> (10.0, ''). Rozsahy a víc čísel ('0-950', '42/32/13') vrátí None."""
+    if text is None:
+        return None
+    m = _NUM_UNIT_RE.match(str(text))
+    if not m:
+        return None
+    num = parse_price(m.group(1))
+    if num is None:
+        return None
+    return num, (m.group(2) or "").strip().lower().rstrip(".")
+
+
+MEASURE_KEYS = ["WEIGHT", "WIDTH", "HEIGHT", "DEPTH"]
+MEASURE_LABELS = {"WEIGHT": "Hmotnost", "WIDTH": "Šířka", "HEIGHT": "Výška", "DEPTH": "Hloubka"}
+MEASURE_UNIT = {"WEIGHT": "kg", "WIDTH": "cm", "HEIGHT": "cm", "DEPTH": "cm"}   # jednotky, které chce Shoptet v LOGISTIC
+_WEIGHT_UNITS = {"kg": 1.0, "g": 0.001, "t": 1000.0, "dkg": 0.01}
+_DIM_UNITS = {"cm": 1.0, "mm": 0.1, "m": 100.0, "dm": 10.0}
+
+
+def default_measures(as_param=True):
+    return {k: {"mode": "none", "source": "", "names": [], "unit": "auto", "as_param": as_param,
+                "label": MEASURE_LABELS[k]} for k in MEASURE_KEYS}
+
+
+def fmt_measure(key, value):
+    dec = 3 if key == "WEIGHT" else 2
+    s = f"{round(value, dec):.{dec}f}"
+    return s.rstrip("0").rstrip(".") if "." in s else s
+
+
+def measures_from_legacy(profile):
+    """Starší šablony: profile['weight'] (přímé pole / FEATURE podle názvu) a špatně umístěná pole WEIGHT/WIDTH/
+    HEIGHT/DEPTH v profile['fields'] (ta patří do LOGISTIC, ne přímo do SHOPITEM). Vrací (measures|None, zdroj|None)."""
+    w = profile.get("weight") or {}
+    mode = w.get("mode", "none")
+    m = default_measures(as_param=False)
+    src, used = None, False
+
+    def names_list(s):
+        return [n.strip() for n in str(s or "").split(",") if n.strip()]
+
+    if mode == "direct" and w.get("source"):
+        m["WEIGHT"].update(mode="tag", source=w["source"])
+        used = True
+    elif mode == "feature":
+        for key, nk in (("WEIGHT", "names"), ("DEPTH", "length_names"), ("WIDTH", "width_names"), ("HEIGHT", "height_names")):
+            nl = names_list(w.get(nk))
+            if nl:
+                m[key].update(mode="param", names=nl)
+                used = True
+        src = {"element": w.get("feature_element"), "fname": w.get("fname_field"),
+               "fvalue": w.get("fvalue_field"), "funit": w.get("funit_field")}
+    for key in MEASURE_KEYS:
+        fsrc = ((profile.get("fields") or {}).get(key) or {}).get("source")
+        if fsrc and m[key]["mode"] == "none":
+            m[key].update(mode="tag", source=fsrc, as_param=True)
+            used = True
+    return (m if used else None), src
+
+
+def resolve_measures(profile):
+    """(nastavení hmotnosti/rozměrů | None, definice elementu parametrů, ze kterého se čte podle názvu)."""
+    m = profile.get("measures")
+    ms = profile.get("measures_source")
+    if m is None:
+        m, legacy_src = measures_from_legacy(profile)
+        ms = ms or legacy_src
+    if m is None:
+        return None, None
+    pc = profile.get("params") or {}
+    if ms and ms.get("element") and ms.get("fname") and ms.get("fvalue"):
+        src = {"element": ms["element"], "fname": ms["fname"], "fvalue": ms["fvalue"], "funit": ms.get("funit") or ""}
+    else:
+        src = {"element": pc.get("repeat_element"), "fname": pc.get("fname_field"),
+               "fvalue": pc.get("fvalue_field"), "funit": pc.get("funit_field") or ""}
+    return m, src
+
+
+def ensure_measures(profile):
+    """Zajistí, že profil má sekci 'measures' (hmotnost a rozměry). Starší šablony se převedou: profile['weight'] a špatně
+    umístěná pole WEIGHT/WIDTH/HEIGHT/DEPTH v 'fields' (ta se odeberou - jsou už v 'measures')."""
+    if profile.get("measures") is None:
+        m, src = measures_from_legacy(profile)
+        profile["measures"] = m or default_measures()
+        pc = profile.get("params") or {}
+        if src and src.get("element") and (src.get("element"), src.get("fname"), src.get("fvalue")) != (
+                pc.get("repeat_element"), pc.get("fname_field"), pc.get("fvalue_field")):
+            profile["measures_source"] = src
+        for k in MEASURE_KEYS:
+            (profile.get("fields") or {}).pop(k, None)
+    return profile
+
+
+def read_measures(src_el, resolved):
+    """Hmotnost a rozměry jednoho produktu: {klíč: {'value': číslo v kg/cm, 'name': název zdrojového parametru|None}}.
+    Jednotka: zvolená v nastavení > jednotka parametru > jednotka za číslem > výchozí (kg, cm)."""
+    measures, psrc = resolved
+    out = {}
+    if not measures:
+        return out
+    rows = None
+    for key in MEASURE_KEYS:
+        cfg = measures.get(key) or {}
+        mode, name, text, unit_hint = cfg.get("mode"), None, None, ""
+        if mode == "tag" and cfg.get("source"):
+            text = gtext_deep(src_el, cfg["source"])
+        elif mode == "param" and cfg.get("names") and psrc and psrc.get("element") and psrc.get("fname") and psrc.get("fvalue"):
+            if rows is None:
+                rows = []
+                for feat in src_el.xpath(f".//*[local-name()='{psrc['element']}']"):
+                    rows.append((gtext(feat, psrc["fname"]), gtext(feat, psrc["fvalue"]),
+                                 gtext(feat, psrc["funit"]) if psrc.get("funit") else None))
+            names = cfg["names"]
+            if isinstance(names, str):
+                names = [n for n in names.split(",")]
+            wanted = {n.strip().casefold() for n in names if n and n.strip()}
+            for rname, rval, runit in rows:
+                if rname and rname.strip().casefold() in wanted:
+                    name, text, unit_hint = rname, rval, (runit or "")
+                    break
+        if not text:
+            continue
+        parsed = parse_number_unit(text)
+        if not parsed:
+            continue
+        num, trailing = parsed
+        unit = cfg.get("unit") or "auto"
+        u = (unit if unit != "auto" else (unit_hint or trailing or "")).strip().lower().rstrip(".")
+        factor = (_WEIGHT_UNITS if key == "WEIGHT" else _DIM_UNITS).get(u, 1.0)
+        value = num * factor
+        if value > 0:
+            out[key] = {"value": value, "name": name}
+    return out
+
+
+def param_stats(root, item_tag, repeat_el, fname_field=""):
+    """Přehled parametrů přes CELÝ feed: produktů, řádků parametrů, různých názvů, max a průměr na produkt."""
+    items = root.xpath(f"//*[local-name()='{item_tag}']") if item_tag else []
+    names, rows, max_per, with_params = {}, 0, 0, 0
+    if repeat_el:
+        for it in items:
+            feats = it.xpath(f".//*[local-name()='{repeat_el}']")
+            if feats:
+                with_params += 1
+            rows += len(feats)
+            max_per = max(max_per, len(feats))
+            if fname_field:
+                for f in feats:
+                    n = gtext(f, fname_field)
+                    if n:
+                        names[n.strip()] = names.get(n.strip(), 0) + 1
+    return {"items": len(items), "rows": rows, "names": names, "max_per_item": max_per, "with_params": with_params}
+
+
 def apply_profile(root, profile, external_prices=None, excluded_codes=None):
     log = []
     external_prices = external_prices or {}
@@ -606,6 +764,9 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
     log.append(f"Nalezeno {len(items_src)} produktů podle elementu <{item_tag}>.")
 
     n_price_missing = n_img = n_marketing = n_technical = n_size = n_video = n_video_skipped = 0
+    n_measure_params = 0
+    measures_resolved = resolve_measures(profile)
+    measure_found = {k: 0 for k in MEASURE_KEYS}
 
     code_src_field = profile["fields"].get("CODE", {}).get("source")
     for src in items_src:
@@ -614,6 +775,8 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
         item = etree.SubElement(shop, "SHOPITEM")
 
         for target, fcfg in profile["fields"].items():
+            if target in MEASURE_KEYS:
+                continue  # hmotnost a rozměry patří do LOGISTIC, ne přímo do produktu (řeší blok níže)
             if fcfg.get("source"):
                 val = gtext_deep(src, fcfg["source"])
                 if val:
@@ -682,61 +845,14 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
         if len(cats_el) == 0:
             item.remove(cats_el)
 
-        # váha a rozměry -> LOGISTIC
-        wcfg = profile["weight"]
-        w = None
-        if wcfg["mode"] == "direct" and wcfg["source"]:
-            w = gtext_deep(src, wcfg["source"])
-        elif wcfg["mode"] == "feature":
-            names = set(n.strip().lower() for n in wcfg["names"].split(","))
-            for feat in src.xpath(f".//*[local-name()='{wcfg['feature_element']}']"):
-                fname = gtext(feat, wcfg["fname_field"])
-                if fname and fname.strip().lower() in names:
-                    val = gtext(feat, wcfg["fvalue_field"])
-                    unit = (gtext(feat, wcfg["funit_field"]) or "kg").lower() if wcfg["funit_field"] else "kg"
-                    if val:
-                        try:
-                            v = float(val.replace(",", "."))
-                            if unit == "g":
-                                v /= 1000.0
-                            w = str(round(v, 3))
-                        except ValueError:
-                            w = val
-                    break
-
-        dims = {}
-        if wcfg["mode"] == "feature":
-            # Shoptet pro rozměry používá DEPTH / WIDTH / HEIGHT (element LENGTH není povolen),
-            # hodnoty v cm - proto se mm/m z feedu přepočítají
-            for target, names_key in (("DEPTH", "length_names"), ("WIDTH", "width_names"), ("HEIGHT", "height_names")):
-                names_raw = wcfg.get(names_key, "")
-                if not names_raw:
-                    continue
-                dim_names = set(n.strip().lower() for n in names_raw.split(",") if n.strip())
-                for feat in src.xpath(f".//*[local-name()='{wcfg['feature_element']}']"):
-                    fname = gtext(feat, wcfg["fname_field"])
-                    if fname and fname.strip().lower() in dim_names:
-                        val = gtext(feat, wcfg["fvalue_field"])
-                        dunit = (gtext(feat, wcfg["funit_field"]) or "").strip().lower() if wcfg.get("funit_field") else ""
-                        if val:
-                            try:
-                                dv = float(val.replace(",", "."))
-                                if dunit == "mm":
-                                    dv /= 10.0
-                                elif dunit == "m":
-                                    dv *= 100.0
-                                dims[target] = ("%.2f" % dv).rstrip("0").rstrip(".")
-                            except ValueError:
-                                dims[target] = val
-                        break
-
-        if w or dims:
+        # hmotnost a rozměry -> LOGISTIC (volitelně i INFORMATION_PARAMETERS níže)
+        measure_vals = read_measures(src, measures_resolved)
+        if measure_vals:
             logistic = etree.SubElement(item, "LOGISTIC")
-            for target in ("DEPTH", "WIDTH", "HEIGHT"):
-                if target in dims:
-                    etree.SubElement(logistic, target).text = dims[target]
-            if w:
-                etree.SubElement(logistic, "WEIGHT").text = w
+            for target in ("DEPTH", "WIDTH", "HEIGHT", "WEIGHT"):  # Shoptet: LENGTH není povolen, rozměry v cm, váha v kg
+                if target in measure_vals:
+                    etree.SubElement(logistic, target).text = fmt_measure(target, measure_vals[target]["value"])
+                    measure_found[target] += 1
 
         # obrázky
         icfg = profile["images"]
@@ -894,6 +1010,31 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
                 etree.SubElement(p, "NAME").text = fname
                 etree.SubElement(p, "VALUE").text = f"{fval} {funit}".strip() if funit else fval
 
+        # hmotnost/rozměry zapsat i jako informační parametry (bez duplicit s parametry z feedu)
+        if measure_vals and measures_resolved[0]:
+            mcfg = measures_resolved[0]
+            to_add = [k for k in MEASURE_KEYS if k in measure_vals and (mcfg.get(k) or {}).get("as_param")]
+            if to_add:
+                info_el = item.find("INFORMATION_PARAMETERS")
+                created = info_el is None
+                if created:
+                    info_el = etree.SubElement(item, "INFORMATION_PARAMETERS")
+                have = {(p.findtext("NAME") or "").strip().casefold() for p in info_el.findall("INFORMATION_PARAMETER")}
+                n_added = 0
+                for k in to_add:
+                    label = (mcfg[k].get("label") or MEASURE_LABELS[k]).strip()
+                    srcname = measure_vals[k].get("name")
+                    if label.casefold() in have or (srcname and srcname.strip().casefold() in have):
+                        continue
+                    p = etree.SubElement(info_el, "INFORMATION_PARAMETER")
+                    etree.SubElement(p, "NAME").text = label
+                    etree.SubElement(p, "VALUE").text = f"{fmt_measure(k, measure_vals[k]['value']).replace('.', ',')} {MEASURE_UNIT[k]}"
+                    have.add(label.casefold())
+                    n_added += 1
+                if created and n_added == 0:
+                    item.remove(info_el)
+                n_measure_params += n_added
+
         # DESCRIPTION: popis + odrážky + (úplně na konci) obsah balení, s kontrolou duplicit
         dcfg = profile.get("description_format", {})
         desc_el = item.xpath("./*[local-name()='DESCRIPTION']")
@@ -939,6 +1080,12 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
         log.append(f"{n_technical} technických parametrů do <INFORMATION_PARAMETERS>.")
     if n_size:
         log.append(f"{n_size} velikostních parametrů do <PARAMETERS>.")
+    if measures_resolved[0]:
+        cfgd = [k for k in MEASURE_KEYS if (measures_resolved[0].get(k) or {}).get("mode") in ("tag", "param")]
+        if cfgd:
+            total = len(shop.findall("SHOPITEM"))
+            log.append("📏 Hmotnost a rozměry nalezeny u: " + ", ".join(f"{MEASURE_LABELS[k]} {measure_found[k]}/{total}" for k in cfgd)
+                       + (f"; {n_measure_params} hodnot doplněno i do INFORMATION_PARAMETERS." if n_measure_params else "."))
     apply_text_tools(shop, profile)
     return shop, log
 

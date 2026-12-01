@@ -20,6 +20,7 @@ st.set_page_config(page_title="Univerzální Feed → Shoptet Validator", layout
 ss = st.session_state
 ss.setdefault("raw_root", None)
 ss.setdefault("profile", json.loads(json.dumps(DEFAULT_PROFILE)))
+ensure_measures(ss.profile)
 ss.setdefault("overrides", {})
 ss.setdefault("excluded_codes", set())
 ss.setdefault("step", 1)
@@ -70,6 +71,89 @@ def render_live_preview():
         st.code(xml_bytes.decode("utf-8")[:8000], language="xml")
         if len(xml_bytes) > 8000:
             st.caption("(zkráceno, plný výstup je v kroku 8 - Export)")
+
+
+def get_param_stats(root, item_tag, repeat_el, fname_field):
+    """Statistika parametrů přes celý feed - cachuje se, ať se nepočítá při každé změně nastavení."""
+    key = (ss.get("_raw_ver", 0), item_tag, repeat_el, fname_field)
+    cached = ss.get("_param_stats")
+    if cached is not None and cached[0] == key:
+        return cached[1]
+    res = param_stats(root, item_tag, repeat_el, fname_field)
+    ss._param_stats = (key, res)
+    return res
+
+
+MEASURE_MODE_LABELS = {"none": "Nevyplňovat", "tag": "Tag produktu", "param": "Parametr podle názvu"}
+MEASURE_UNIT_CHOICES = {
+    "WEIGHT": [("auto", "z feedu (jinak kg)"), ("kg", "kg"), ("g", "g")],
+    "WIDTH": [("auto", "z feedu (jinak cm)"), ("cm", "cm"), ("mm", "mm"), ("m", "m")],
+}
+MEASURE_UNIT_CHOICES["HEIGHT"] = MEASURE_UNIT_CHOICES["DEPTH"] = MEASURE_UNIT_CHOICES["WIDTH"]
+
+
+def render_measures_section(prof, sample_items, root):
+    """Hmotnost a rozměry -> <LOGISTIC> (kg a cm) a volitelně i INFORMATION_PARAMETERS."""
+    ensure_measures(prof)
+    m = prof["measures"]
+    st.markdown("### 📏 Hmotnost a rozměry")
+    st.caption(
+        "Zapíšou se do `<LOGISTIC>` (hmotnost v kg, rozměry v cm - jiné jednotky Shoptet nebere, appka je přepočítá) "
+        "a volitelně i jako informační parametry. Hodnotu appka vezme buď z **tagu produktu** (např. `<width>`), nebo "
+        "z **parametru podle názvu** (např. 'Hmotnost' v seznamu parametrů níže). Rozsahy ('0-950') a více čísel "
+        "('42/32/13') se ignorují. Pokud už je stejný parametr mezi parametry z feedu, nezapíše se podruhé."
+    )
+    ms = prof.get("measures_source")
+    if ms and ms.get("element"):
+        st.caption(f"Parametry pro hmotnost/rozměry se čtou z elementu `<{ms['element']}>` (pole {ms.get('fname')} / "
+                   f"{ms.get('fvalue')}) převzatého ze starší šablony.")
+        if st.checkbox("Místo toho číst ze stejných polí jako parametry níže", value=False, key="meas_use_params"):
+            prof["measures_source"] = None
+    psrc = resolve_measures(prof)[1] or {}
+    stats = get_param_stats(root, prof.get("item_tag", ""), psrc.get("element") or "", psrc.get("fname") or "")
+    pnames = stats["names"]
+    tag_opts = ["-- nevybráno --"] + (aggregate_descendant_tags(sample_items) if sample_items else [])
+    mode_keys = list(MEASURE_MODE_LABELS)
+    for key in MEASURE_KEYS:
+        cfg = m[key]
+        c0, c1, c2, c3 = st.columns([2, 4, 2, 3])
+        with c0:
+            cur_mode = cfg.get("mode", "none")
+            cfg["mode"] = st.selectbox(MEASURE_LABELS[key], mode_keys,
+                                       index=mode_keys.index(cur_mode) if cur_mode in mode_keys else 0,
+                                       format_func=MEASURE_MODE_LABELS.get, key=f"meas_{key}_mode")
+        with c1:
+            if cfg["mode"] == "tag":
+                cur = cfg.get("source", "")
+                sel = st.selectbox("Tag produktu", tag_opts, index=tag_opts.index(cur) if cur in tag_opts else 0,
+                                   key=f"meas_{key}_src")
+                cfg["source"] = "" if sel == "-- nevybráno --" else sel
+            elif cfg["mode"] == "param":
+                saved = cfg.get("names") or []
+                if isinstance(saved, str):
+                    saved = [n.strip() for n in saved.split(",") if n.strip()]
+                options = sorted(set(pnames) | set(saved), key=lambda n: (-pnames.get(n, 0), n))
+                cfg["names"] = st.multiselect(
+                    "Název parametru", options, default=[n for n in saved if n in options],
+                    format_func=lambda n: f"{n} ({pnames.get(n, 0)}×)" if n in pnames else n, key=f"meas_{key}_names")
+                if not (psrc.get("element") and psrc.get("fname") and psrc.get("fvalue")):
+                    st.warning("Nejdřív níže vyber element a pole parametrů (název a hodnota).")
+            else:
+                st.caption("—")
+        with c2:
+            if cfg["mode"] != "none":
+                u_opts = MEASURE_UNIT_CHOICES[key]
+                u_keys = [k for k, _ in u_opts]
+                cur_u = cfg.get("unit", "auto")
+                cfg["unit"] = st.selectbox("Jednotka ve feedu", u_keys, index=u_keys.index(cur_u) if cur_u in u_keys else 0,
+                                           format_func=dict(u_opts).get, key=f"meas_{key}_unit")
+        with c3:
+            if cfg["mode"] != "none":
+                cfg["as_param"] = st.checkbox("I jako informační parametr", value=bool(cfg.get("as_param", True)),
+                                              key=f"meas_{key}_asparam")
+                cfg["label"] = st.text_input("Název v parametrech", value=cfg.get("label") or MEASURE_LABELS[key],
+                                             disabled=not cfg["as_param"], key=f"meas_{key}_label")
+    prof["measures"] = m
 
 
 def nav_buttons():
@@ -152,7 +236,7 @@ def apply_pending_selection():
 def load_profile_or_job(loaded):
     """Načte šablonu (profil) nebo celou úlohu z .json. Vrací text pro uživatele."""
     if isinstance(loaded, dict) and loaded.get("job_version"):
-        ss.profile = loaded["profile"]
+        ss.profile = ensure_measures(loaded["profile"])
         ss.overrides = loaded.get("overrides") or {}
         sel = loaded.get("selection") or {}
         if sel.get("mode") == "exclude":
@@ -178,7 +262,7 @@ def load_profile_or_job(loaded):
         if sel.get("mode") == "include_only":
             extra = " Výběr produktů se použije po stažení feedu."
         return f"Úloha '{loaded.get('name', '')}' načtena (profil, výběr, opravy i nastavení zdroje).{extra} Hesla je třeba zadat znovu."
-    ss.profile = loaded
+    ss.profile = ensure_measures(loaded)
     return f"Šablona '{ss.profile.get('profile_name', '')}' načtena."
 
 
@@ -548,6 +632,7 @@ elif step == 3:
             idx = tag_options.index(current) if current in tag_options else 0
             return st.selectbox(label, tag_options, index=idx, key=key)
 
+        st.markdown("### 🧱 Pole produktu")
         st.markdown("#### Jednoduchá pole")
         cols = st.columns(3)
         for i, target in enumerate(["CODE", "NAME", "DESCRIPTION", "MANUFACTURER", "EAN", "PART_NUMBER"]):
@@ -570,10 +655,11 @@ elif step == 3:
                 help="Tag musí existovat ve Shoptet XML specifikaci - jinak Shoptet import odmítne.")
         custom_tags = [c for c in (re.sub(r"[^A-Z0-9_]", "", x.strip().upper()) for x in custom_raw.split(",")) if c]
         _reserved = {"PRICE", "STANDARD_PRICE", "PURCHASE_PRICE", "CURRENCY", "VAT", "CATEGORY", "CATEGORIES", "IMAGES", "IMAGE",
-                     "VISIBILITY", "LOGISTIC", "INFORMATION_PARAMETERS", "PARAMETERS", "SHOPITEM"}
+                     "VISIBILITY", "LOGISTIC", "INFORMATION_PARAMETERS", "PARAMETERS", "SHOPITEM",
+                     "WEIGHT", "WIDTH", "HEIGHT", "DEPTH"}
         if any(c in _reserved for c in custom_tags):
             st.warning("Tagy " + ", ".join(sorted(c for c in custom_tags if c in _reserved)) +
-                       " appka vyplňuje sama (cena, kategorie, obrázky, parametry) - vlastním polem je přepsat nejdou.")
+                       " appka vyplňuje sama (cena, kategorie, obrázky, parametry; hmotnost a rozměry se nastavují v kroku 5) - vlastním polem je přepsat nejdou.")
         extra_tags = list(dict.fromkeys(picked_extra + [c for c in custom_tags if c not in BASE_FIELDS and c not in _reserved]))
         for t in [t for t in prof["fields"] if t not in BASE_FIELDS and t not in extra_tags]:
             del prof["fields"][t]
@@ -587,6 +673,8 @@ elif step == 3:
             if "SHORT_DESCRIPTION" in extra_tags:
                 st.caption("Pokud v kroku 5 zapíšeš marketingové texty do SHORT_DESCRIPTION, připojí se za tento text.")
 
+        st.markdown("---")
+        st.markdown("### ✍️ Název a texty")
         with st.expander("🧹 Čištění NAME (odstranění kódu/balení z názvu)", expanded=False):
             ncfg = prof.get("name_cleanup") or {"enabled": False}
             ncfg["enabled"] = st.checkbox("Zapnout čištění názvu", value=ncfg.get("enabled", False))
@@ -622,6 +710,15 @@ elif step == 3:
                         if sample_raw_name:
                             st.write(f"„{sample_raw_name}" + "“ → „" + clean_name_text(sample_raw_name, sample_code, ncfg) + "“")
             prof["name_cleanup"] = ncfg
+
+        with st.expander("🏷️ Přidat text k názvu produktu (např. značku, pokud v NAME chybí)", expanded=False):
+            st.caption("Aplikuje se na všechny produkty najednou, přímo v <NAME>.")
+            c1, c2 = st.columns(2)
+            with c1:
+                prof["name_prefix"] = st.text_input("Text PŘED název (prefix)", value=prof.get("name_prefix", ""))
+            with c2:
+                prof["name_suffix"] = st.text_input("Text ZA název (suffix)", value=prof.get("name_suffix", ""))
+
 
         with st.expander("✏️ Úpravy textu (hledat/nahradit, velikost písmen, zkrácení)", expanded=False):
             ttcfg = prof.get("text_tools") or {"enabled": False, "collapse_spaces": True, "name_case": "none",
@@ -666,7 +763,9 @@ elif step == 3:
                             st.write(f"„{raw[:200]}“ → „{apply_text_rules(raw, fld, ttcfg)[:200]}“")
             prof["text_tools"] = ttcfg
 
-        st.markdown("#### Cena")
+        st.markdown("---")
+        st.markdown("### 💶 Ceny")
+        st.markdown("#### Zdroj ceny")
         pcfg = prof["price"]
         price_mode = st.radio("Zdroj ceny", ["Přímé pole", "BMEcat styl (ARTICLE_PRICE dle typu)", "Ceník ze souboru (Excel/CSV, párování podle CODE/EAN)"],
                                index={"direct": 0, "price_type": 1, "external": 2}.get(pcfg["mode"], 0), horizontal=True)
@@ -732,36 +831,81 @@ elif step == 3:
         if prof["price"].get("standard_source") and (prof.get("price_adjust") or {}).get("discount_percent"):
             st.warning("Máš zapnutou vlastní slevu (krok 7) - ta přepíše STANDARD_PRICE cenou před slevou.")
 
-        st.markdown("#### Hmotnost a rozměry (nepovinné) → LOGISTIC")
-        wcfg = prof["weight"]
-        weight_mode = st.radio("Zdroj hmotnosti/rozměrů", ["Nevyplňovat", "Přímé pole (jen hmotnost)", "FEATURE podle názvu (BMEcat styl)"],
-                                index={"none": 0, "direct": 1, "feature": 2}.get(wcfg["mode"], 0), horizontal=True)
-        if weight_mode == "Nevyplňovat":
-            prof["weight"] = {"mode": "none"}
-        elif weight_mode == "Přímé pole (jen hmotnost)":
-            sel = tag_select("Zdrojový tag hmotnosti", wcfg.get("source", ""), "weight_src")
-            prof["weight"] = {"mode": "direct", "source": "" if sel == "-- nevybráno --" else sel}
-        else:
-            with st.expander("Nastavení FEATURE hmotnosti a rozměrů", expanded=True):
+        st.markdown("#### Celé ceny, naše sleva a přesnost")
+        with st.expander("💰 Přepočet na celé číslo, naše sleva a přesnost cen", expanded=False):
+            prec_labels = [
+                "Max. 2 desetinná místa (doporučeno - validátor Shoptetu povoluje nejvýš 2)",
+                "Celá čísla (pozor: Shoptet k ceně sám přičte DPH, takže cena s DPH pak nemusí být celé číslo)",
+            ]
+            prec_choice = st.radio(
+                "Přesnost <PRICE> a <STANDARD_PRICE> v exportu", prec_labels,
+                index=0 if prof.get("price_precision", "2dp") == "2dp" else 1,
+            )
+            prof["price_precision"] = "2dp" if prec_choice == prec_labels[0] else "int"
+            st.markdown("---")
+            pa = prof.get("price_adjust", {"enabled": False, "source_mode": "net", "discount_percent": 0, "vat_percent": "21"})
+            pa["enabled"] = st.checkbox("Zapnout přepočet ceny (cena s DPH na celé číslo + naše sleva)", value=pa.get("enabled", False))
+            if pa["enabled"]:
                 st.caption(
-                    "Shoptet používá pod LOGISTIC elementy WEIGHT / DEPTH / WIDTH / HEIGHT (LENGTH není "
-                    "povolen). Rozměry appka přepočítá na cm (mm → cm), hmotnost z gramů na kg."
+                    "Cílem je celé číslo jako výsledná zobrazená cena s DPH v Shoptetu. Shoptet si k <PRICE> "
+                    "DPH dopočítává VŽDY sám (bere <PRICE> jako cenu bez DPH), takže appka do <PRICE> a "
+                    "<STANDARD_PRICE> zapíše cenu BEZ DPH - vypočítanou tak, aby po Shoptetově přičtení DPH "
+                    "vyšla co nejpřesněji kulatá částka. Pokud je zadaná i naše sleva, cena PŘED slevou jde do "
+                    "<STANDARD_PRICE> (přeškrtnutá cena v Shoptetu) a cena PO slevě do <PRICE>."
                 )
-                fe = st.text_input("Element vlastnosti", value=wcfg.get("feature_element", "FEATURE"))
-                fn = st.text_input("Pole s názvem", value=wcfg.get("fname_field", "FNAME"))
-                fv = st.text_input("Pole s hodnotou", value=wcfg.get("fvalue_field", "FVALUE"))
-                fu = st.text_input("Pole s jednotkou", value=wcfg.get("funit_field", "FUNIT"))
-                names = st.text_input("Název(y) = HMOTNOST (odděl čárkou)", value=wcfg.get("names", "Hmotnost, Weight"))
-                c1, c2, c3 = st.columns(3)
+                c1, c2 = st.columns(2)
                 with c1:
-                    width_names = st.text_input("Název(y) = ŠÍŘKA (nepovinné)", value=wcfg.get("width_names", ""))
+                    if prof["price"].get("vat_mode"):
+                        st.markdown(f"Zdrojová cena z feedu: **{'s DPH' if prof['price']['vat_mode'] == 'gross' else 'bez DPH'}**, "
+                                    f"sazba DPH **{prof['price'].get('vat_percent', '21')} %** (nastavuje se výše v sekci DPH a další ceny).")
+                    else:
+                        mode_choice = st.radio(
+                            "Zdrojová cena z feedu je",
+                            ["Bez DPH", "S DPH (např. z ceníku)"],
+                            index=0 if pa.get("source_mode", "net") == "net" else 1,
+                        )
+                        pa["source_mode"] = "net" if mode_choice == "Bez DPH" else "gross"
+                        pa["vat_percent"] = st.text_input(
+                            "Sazba DPH (%) - textově, ať jde snadno změnit při změně legislativy",
+                            value=str(pa.get("vat_percent", "21")),
+                        )
                 with c2:
-                    height_names = st.text_input("Název(y) = VÝŠKA (nepovinné)", value=wcfg.get("height_names", ""))
-                with c3:
-                    length_names = st.text_input("Název(y) = HLOUBKA/DÉLKA → DEPTH (nepovinné)", value=wcfg.get("length_names", ""))
-            prof["weight"] = {"mode": "feature", "feature_element": fe, "fname_field": fn, "fvalue_field": fv,
-                               "funit_field": fu, "names": names, "width_names": width_names,
-                               "height_names": height_names, "length_names": length_names}
+                    pa["discount_percent"] = st.number_input(
+                        "NAŠE SLEVA (%) - odečte se od ceny s DPH", min_value=0.0, max_value=100.0,
+                        value=float(pa.get("discount_percent", 0) or 0), step=0.5,
+                    )
+
+            prof["price_adjust"] = pa
+
+            if pa["enabled"]:
+                shop_preview, _ = compute_shop()
+                first_price = first_standard = None
+                if shop_preview is not None:
+                    pe = shop_preview.xpath(".//*[local-name()='SHOPITEM'][1]/*[local-name()='PRICE']")
+                    if pe and pe[0].text:
+                        first_price = pe[0].text
+                    std = shop_preview.xpath(".//*[local-name()='SHOPITEM'][1]/*[local-name()='STANDARD_PRICE']")
+                    first_standard = std[0].text if std and std[0].text else None
+                vat_ok = True
+                try:
+                    vat_frac = 1 + float(str(effective_price_adjust(prof).get("vat_percent", "21")).replace(",", ".")) / 100.0
+                except ValueError:
+                    vat_ok = False
+                    st.warning("Sazba DPH musí být číslo (např. 21).")
+                if first_price and vat_ok and parse_price(first_price) is None:
+                    st.warning(f"Cena prvního produktu není číslo (`{first_price}`) - zkontroluj zdrojové pole ceny v kroku 3.")
+                elif first_price and vat_ok:
+                    displayed = parse_price(first_price) * vat_frac
+                    line = f"Do feedu se zapíše `<PRICE>` = **{first_price}** (bez DPH) → v Shoptetu vyjde **{displayed:.2f} {prof.get('currency', '')}**"
+                    if first_standard:
+                        displayed_std = (parse_price(first_standard) or 0.0) * vat_frac
+                        line += f" (přeškrtnutá: ~~{displayed_std:.2f} {prof.get('currency', '')}~~)"
+                    st.caption(line)
+                    all_prices = [pv for pv in (parse_price(e.text) for e in shop_preview.xpath("./*[local-name()='SHOPITEM']/*[local-name()='PRICE']") if e.text) if pv is not None]
+                    off = sum(1 for pv in all_prices if abs(round(pv * vat_frac, 2) - round(pv * vat_frac)) > 0.001)
+                    if all_prices:
+                        st.caption(f"Cena s DPH vyjde přesně na celé číslo u **{len(all_prices) - off} z {len(all_prices)}** produktů "
+                                   f"(u zbylých {off} je to o haléř vedle - víc než 2 desetinná místa v <PRICE> validátor nepřijme).")
 
     render_live_preview()
     nav_buttons()
@@ -790,6 +934,26 @@ elif step == 4:
         sel = st.selectbox("Zdrojový tag kategorie", tag_options, index=idx)
         prof["category"] = {"mode": "direct", "source": "" if sel == "-- nevybráno --" else sel}
 
+    st.markdown("---")
+    st.markdown("#### Dostupnost")
+    with st.expander("📦 Viditelnost zásoby (dostupnost)", expanded=False):
+        st.caption("Aplikuje se hromadně na všechny produkty.")
+        av = prof.get("availability", {"enabled": False, "in_stock": "Skladem", "out_of_stock": "2-3 dny"})
+        av["enabled"] = st.checkbox("Nastavit dostupnost hromadně", value=av.get("enabled", False))
+        if av["enabled"]:
+            c1, c2 = st.columns(2)
+            with c1:
+                av["in_stock"] = st.text_input(
+                    "Text, když je SKLADEM (AVAILABILITY_IN_STOCK)", value=av.get("in_stock", "Skladem"),
+                )
+            with c2:
+                idx = OUT_OF_STOCK_OPTIONS.index(av.get("out_of_stock")) if av.get("out_of_stock") in OUT_OF_STOCK_OPTIONS else 0
+                av["out_of_stock"] = st.selectbox(
+                    "Text, když NENÍ skladem (AVAILABILITY_OUT_OF_STOCK) - musí být jedna z předdefinovaných Shoptet hodnot",
+                    OUT_OF_STOCK_OPTIONS, index=idx,
+                )
+        prof["availability"] = av
+
     render_live_preview()
     nav_buttons()
 
@@ -798,6 +962,9 @@ elif step == 4:
 # =============================================================================
 elif step == 5:
     st.header(STEPS[4])
+    measures_box = st.container()  # sekce Hmotnost a rozměry je nahoře, plní se až níž (po výběru polí parametrů)
+    st.markdown("---")
+    st.markdown("### 🧩 Parametry produktu")
     st.write(
         "Appka nejdřív navrhne, který tag v jedné 'vlastnosti' produktu (např. `<FEATURE>`) funguje jako "
         "rozlišovač druhu parametru (marketingový text / technický parametr / velikost), a najde jeho "
@@ -813,8 +980,8 @@ elif step == 5:
     else:
         pcfg = prof["params"]
         repeat_candidates = repeat_children_candidates_multi(sample_items)
-        repeat_names = [f"{t} ({c}×)" for t, c in repeat_candidates]
-        repeat_map = {f"{t} ({c}×)": t for t, c in repeat_candidates}
+        repeat_names = [f"{t} (max. {c} na produkt)" for t, c in repeat_candidates]
+        repeat_map = {f"{t} (max. {c} na produkt)": t for t, c in repeat_candidates}
         default_idx = next((i for i, (t, c) in enumerate(repeat_candidates) if t == pcfg.get("repeat_element")), 0)
         chosen_repeat = st.selectbox("Element jedné 'vlastnosti' produktu (např. FEATURE)",
                                       ["-- žádné parametry v tomto feedu --"] + repeat_names,
@@ -845,6 +1012,19 @@ elif step == 5:
             with c3:
                 sel = fsel("Pole s JEDNOTKOU (nepovinné)", pcfg.get("funit_field", ""), "p_funit")
                 pcfg["funit_field"] = "" if sel == "-- nevybráno --" else sel
+
+            pstats = get_param_stats(root, item_tag, pcfg["repeat_element"], pcfg["fname_field"])
+            st.info(
+                f"V celém feedu je **{pstats['items']}** produktů, parametry má **{pstats['with_params']}** z nich. "
+                f"Dohromady je tam **{pstats['rows']}** řádků parametrů"
+                + (f" s **{len(pstats['names'])}** různými názvy" if pcfg["fname_field"] else "")
+                + f"; na jeden produkt jich je nejvíc **{pstats['max_per_item']}**. "
+                "(Číslo u elementu výše je právě tento největší počet na jeden produkt, ne počet v celém feedu.)")
+            if pstats["names"]:
+                with st.expander(f"Všechny názvy parametrů ve feedu ({len(pstats['names'])})", expanded=False):
+                    st.dataframe(pd.DataFrame(sorted(pstats["names"].items(), key=lambda x: (-x[1], x[0])),
+                                              columns=["Název parametru", "Počet produktů"]),
+                                 use_container_width=True, hide_index=True)
 
             suggested = classifier_field_candidates(root, item_tag, pcfg["repeat_element"])
             scope_labels = {"parent": " (skupina vlastností - rodič)", "self": " (uvnitř jedné vlastnosti)"}
@@ -921,6 +1101,10 @@ elif step == 5:
                             roles[fn] = st.selectbox(f"„{fn}“ ({cnt}×)", role_keys, index=role_keys.index(cur_role),
                                                      format_func=lambda k: MARKETING_ROLES[k], key=f"mrole_{fn}")
 
+        with measures_box:
+            render_measures_section(prof, sample_items, root)
+
+        st.markdown("---")
         with st.expander("📝 Formátování DESCRIPTION (struktura popisu, obsah balení na konci, kontrola duplicit)", expanded=False):
             dfcfg = prof.get("description_format", {})
             dfcfg["enabled"] = st.checkbox("Zapnout formátování popisu", value=dfcfg.get("enabled", False))
@@ -1157,108 +1341,9 @@ elif step == 6:
 # =============================================================================
 elif step == 7:
     st.header(STEPS[6])
+    st.caption("Přepočet cen, předpona názvu a dostupnost se nastavují v krocích 3 a 4. Tady se kontroluje výsledek a opravují se chybějící hodnoty.")
     prof = ss.profile
 
-    with st.expander("🏷️ Přidat text k názvu produktu (např. značku, pokud v NAME chybí)", expanded=False):
-        st.caption("Aplikuje se na všechny produkty najednou, přímo v <NAME>.")
-        c1, c2 = st.columns(2)
-        with c1:
-            prof["name_prefix"] = st.text_input("Text PŘED název (prefix)", value=prof.get("name_prefix", ""))
-        with c2:
-            prof["name_suffix"] = st.text_input("Text ZA název (suffix)", value=prof.get("name_suffix", ""))
-
-    with st.expander("💰 Hromadná úprava ceny (NAŠE SLEVA + DPH)", expanded=False):
-        prec_labels = [
-            "Max. 2 desetinná místa (doporučeno - validátor Shoptetu povoluje nejvýš 2)",
-            "Celá čísla (pozor: Shoptet k ceně sám přičte DPH, takže cena s DPH pak nemusí být celé číslo)",
-        ]
-        prec_choice = st.radio(
-            "Přesnost <PRICE> a <STANDARD_PRICE> v exportu", prec_labels,
-            index=0 if prof.get("price_precision", "2dp") == "2dp" else 1,
-        )
-        prof["price_precision"] = "2dp" if prec_choice == prec_labels[0] else "int"
-        st.markdown("---")
-        pa = prof.get("price_adjust", {"enabled": False, "source_mode": "net", "discount_percent": 0, "vat_percent": "21"})
-        pa["enabled"] = st.checkbox("Zapnout přepočet ceny (cena s DPH na celé číslo + naše sleva)", value=pa.get("enabled", False))
-        if pa["enabled"]:
-            st.caption(
-                "Cílem je celé číslo jako výsledná zobrazená cena s DPH v Shoptetu. Shoptet si k <PRICE> "
-                "DPH dopočítává VŽDY sám (bere <PRICE> jako cenu bez DPH), takže appka do <PRICE> a "
-                "<STANDARD_PRICE> zapíše cenu BEZ DPH - vypočítanou tak, aby po Shoptetově přičtení DPH "
-                "vyšla co nejpřesněji kulatá částka. Pokud je zadaná i naše sleva, cena PŘED slevou jde do "
-                "<STANDARD_PRICE> (přeškrtnutá cena v Shoptetu) a cena PO slevě do <PRICE>."
-            )
-            c1, c2 = st.columns(2)
-            with c1:
-                if prof["price"].get("vat_mode"):
-                    st.markdown(f"Zdrojová cena z feedu: **{'s DPH' if prof['price']['vat_mode'] == 'gross' else 'bez DPH'}**, "
-                                f"sazba DPH **{prof['price'].get('vat_percent', '21')} %** (mění se v kroku 3, sekce Cena).")
-                else:
-                    mode_choice = st.radio(
-                        "Zdrojová cena z feedu je",
-                        ["Bez DPH", "S DPH (např. z ceníku)"],
-                        index=0 if pa.get("source_mode", "net") == "net" else 1,
-                    )
-                    pa["source_mode"] = "net" if mode_choice == "Bez DPH" else "gross"
-                    pa["vat_percent"] = st.text_input(
-                        "Sazba DPH (%) - textově, ať jde snadno změnit při změně legislativy",
-                        value=str(pa.get("vat_percent", "21")),
-                    )
-            with c2:
-                pa["discount_percent"] = st.number_input(
-                    "NAŠE SLEVA (%) - odečte se od ceny s DPH", min_value=0.0, max_value=100.0,
-                    value=float(pa.get("discount_percent", 0) or 0), step=0.5,
-                )
-
-        prof["price_adjust"] = pa
-
-        if pa["enabled"]:
-            shop_preview, _ = compute_shop()
-            first_price = first_standard = None
-            if shop_preview is not None:
-                pe = shop_preview.xpath(".//*[local-name()='SHOPITEM'][1]/*[local-name()='PRICE']")
-                if pe and pe[0].text:
-                    first_price = pe[0].text
-                std = shop_preview.xpath(".//*[local-name()='SHOPITEM'][1]/*[local-name()='STANDARD_PRICE']")
-                first_standard = std[0].text if std and std[0].text else None
-            vat_ok = True
-            try:
-                vat_frac = 1 + float(str(effective_price_adjust(prof).get("vat_percent", "21")).replace(",", ".")) / 100.0
-            except ValueError:
-                vat_ok = False
-                st.warning("Sazba DPH musí být číslo (např. 21).")
-            if first_price and vat_ok and parse_price(first_price) is None:
-                st.warning(f"Cena prvního produktu není číslo (`{first_price}`) - zkontroluj zdrojové pole ceny v kroku 3.")
-            elif first_price and vat_ok:
-                displayed = parse_price(first_price) * vat_frac
-                line = f"Do feedu se zapíše `<PRICE>` = **{first_price}** (bez DPH) → v Shoptetu vyjde **{displayed:.2f} {prof.get('currency', '')}**"
-                if first_standard:
-                    displayed_std = (parse_price(first_standard) or 0.0) * vat_frac
-                    line += f" (přeškrtnutá: ~~{displayed_std:.2f} {prof.get('currency', '')}~~)"
-                st.caption(line)
-                all_prices = [pv for pv in (parse_price(e.text) for e in shop_preview.xpath("./*[local-name()='SHOPITEM']/*[local-name()='PRICE']") if e.text) if pv is not None]
-                off = sum(1 for pv in all_prices if abs(round(pv * vat_frac, 2) - round(pv * vat_frac)) > 0.001)
-                if all_prices:
-                    st.caption(f"Cena s DPH vyjde přesně na celé číslo u **{len(all_prices) - off} z {len(all_prices)}** produktů "
-                               f"(u zbylých {off} je to o haléř vedle - víc než 2 desetinná místa v <PRICE> validátor nepřijme).")
-
-    with st.expander("📦 Viditelnost zásoby (dostupnost)", expanded=False):
-        st.caption("Aplikuje se hromadně na všechny produkty.")
-        av = prof.get("availability", {"enabled": False, "in_stock": "Skladem", "out_of_stock": "2-3 dny"})
-        av["enabled"] = st.checkbox("Nastavit dostupnost hromadně", value=av.get("enabled", False))
-        if av["enabled"]:
-            c1, c2 = st.columns(2)
-            with c1:
-                av["in_stock"] = st.text_input(
-                    "Text, když je SKLADEM (AVAILABILITY_IN_STOCK)", value=av.get("in_stock", "Skladem"),
-                )
-            with c2:
-                idx = OUT_OF_STOCK_OPTIONS.index(av.get("out_of_stock")) if av.get("out_of_stock") in OUT_OF_STOCK_OPTIONS else 0
-                av["out_of_stock"] = st.selectbox(
-                    "Text, když NENÍ skladem (AVAILABILITY_OUT_OF_STOCK) - musí být jedna z předdefinovaných Shoptet hodnot",
-                    OUT_OF_STOCK_OPTIONS, index=idx,
-                )
-        prof["availability"] = av
 
     shop, _ = compute_shop()
     issues = validate_shop(shop) if shop is not None else []
