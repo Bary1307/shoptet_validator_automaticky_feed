@@ -74,7 +74,10 @@ def run_job(path, force=False):
 
     # 3) převod
     excluded, included = selection_to_args(job.get("selection"))
-    shop, log = build_shop(root, profile, prices, excluded, job.get("overrides"), included)
+    cat_filter = (job.get("selection") or {}).get("category_filter")
+    shop, log = build_shop(root, profile, prices, excluded, job.get("overrides"), included, cat_filter)
+    if cat_filter and cat_filter.get("excluded"):
+        log = list(log) + [f"🌳 Vyřazeno kategorií: {len(cat_filter['excluded'])}"]
     n_total = len(shop.xpath("./*[local-name()='SHOPITEM']"))
     n_dropped, dropped = drop_invalid_items(shop)
     n_out = n_total - n_dropped

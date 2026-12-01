@@ -23,6 +23,7 @@ ss.setdefault("profile", json.loads(json.dumps(DEFAULT_PROFILE)))
 ensure_measures(ss.profile)
 ss.setdefault("overrides", {})
 ss.setdefault("excluded_codes", set())
+ss.setdefault("cat_filter", None)  # {"source": tag, "sep": oddělovač, "excluded": [[uzel, ...], ...]}
 ss.setdefault("step", 1)
 ss.setdefault("external_prices", {})
 
@@ -41,12 +42,13 @@ def compute_shop():
     """Vrací (strom, log). Výsledek se cachuje podle nastavení - volající ho nesmí měnit."""
     if ss.raw_root is None:
         return None, []
-    key = json.dumps([ss.profile, ss.overrides, sorted(ss.excluded_codes),
+    key = json.dumps([ss.profile, ss.overrides, sorted(ss.excluded_codes), ss.cat_filter,
                       ss.get("_raw_ver", 0), ss.get("_ext_ver", 0)], sort_keys=True, default=str)
     cached = ss.get("_shop_cache")
     if cached and cached[0] == key:
         return cached[1], cached[2]
-    shop, log = build_shop(ss.raw_root, ss.profile, ss.get("external_prices", {}), ss.excluded_codes, ss.overrides)
+    shop, log = build_shop(ss.raw_root, ss.profile, ss.get("external_prices", {}), ss.excluded_codes, ss.overrides,
+                           None, ss.cat_filter)
     ss._shop_cache = (key, shop, log)
     return shop, log
 
@@ -156,6 +158,88 @@ def render_measures_section(prof, sample_items, root):
     prof["measures"] = m
 
 
+SEP_LABELS = {"": "(žádný - ploché kategorie)", " > ": "  >  (mezera, >, mezera)", ">": ">", " / ": "  /  (s mezerami)",
+              "/": "/", " | ": "  |  (s mezerami)", "|": "|", " - ": "  -  (s mezerami)", ";": ";", ",": ","}
+
+
+def render_category_filter(root, prof, tag_options):
+    """Krok 2: celé kategorie dodavatele se dají vyškrtnout ze stromu. Platí i pro nové produkty při každém běhu."""
+    st.subheader("🌳 Vyřadit celé kategorie dodavatele")
+    st.caption(
+        "Vyber pole, kde má produkt kategorii dodavatele, a zaškrtni kategorie, které na e-shop nechceš. Vyřazení větve "
+        "platí pro všechny její podkategorie a **i pro nové produkty**, které dodavatel do těchto kategorií později "
+        "přidá. Produkt, který je ve více kategoriích, se vyřadí jen když jsou vyřazené všechny jeho kategorie. "
+        "Produkty bez kategorie se nevyřazují. Kategorie v tomto kroku jen filtrují - kategorie na e-shopu se "
+        "nastavují v kroku 4.")
+    cf = ss.cat_filter or {}
+    opts = ["-- bez filtru --"] + [t for t in (tag_options[1:] if tag_options else [])]
+    cur = cf.get("source") or ((prof.get("category") or {}).get("source") or "")
+    if not cur:
+        cur = next((t for t in opts if "categ" in t.lower() or "kateg" in t.lower()), "")
+    src = st.selectbox("Pole s kategorií produktu", opts, index=opts.index(cur) if cur in opts else 0, key="catf_src")
+    if src == "-- bez filtru --":
+        if ss.cat_filter:
+            ss.cat_filter = None
+        return
+    auto = detect_category_sep(root, prof, src)
+    sep_keys = list(SEP_LABELS)
+    saved_sep = cf.get("sep") if cf.get("source") == src else auto
+    sep = st.selectbox("Oddělovač úrovní v hodnotě kategorie (rozpoznáno automaticky)", sep_keys,
+                       index=sep_keys.index(saved_sep) if saved_sep in sep_keys else 0,
+                       format_func=SEP_LABELS.get, key=f"catf_sep_{src}")
+    counts, nocat = get_category_tree(root, prof, src, sep)
+    if not counts:
+        st.warning("V tomto poli nejsou žádné hodnoty.")
+        return
+    excl_saved = [tuple(x) for x in (cf.get("excluded") or [])] if cf.get("source") == src else []
+    q = st.text_input("Hledat v kategoriích", "", key="catf_q").strip().lower()
+    rows = []
+    for path in sorted(counts, key=lambda p: [x.lower() for x in p]):
+        label = "\u2003" * (len(path) - 1) + ("└ " if len(path) > 1 else "") + path[-1]
+        if q and not any(q in x.lower() for x in path):
+            continue
+        rows.append({"Vyřadit": path in excl_saved, "Kategorie": label, "Produktů": counts[path],
+                     "_path": " | ".join(path)})
+    df = pd.DataFrame(rows)
+    st.caption(f"Uzlů ve stromu: {len(counts)}, produktů bez kategorie: {nocat}.")
+    edited = st.data_editor(df, use_container_width=True, hide_index=True, disabled=["Kategorie", "Produktů", "_path"],
+                            column_config={"_path": None}, key=f"catf_editor_{src}_{q}")
+    c1, c2 = st.columns(2)
+    with c1:
+        if st.button("💾 Uložit vyřazené kategorie", type="primary", key="catf_save"):
+            visible = {tuple(r["_path"].split(" | ")) for r in rows}
+            keep = [p for p in excl_saved if p not in visible]  # skryté filtrem se nemění
+            new = [tuple(r["_path"].split(" | ")) for r in edited.to_dict("records") if r["Vyřadit"]]
+            allx = sorted(set(keep + new))
+            ss.cat_filter = {"source": src, "sep": sep, "excluded": [list(p) for p in allx]} if allx else \
+                {"source": src, "sep": sep, "excluded": []}
+            st.rerun()
+    with c2:
+        if st.button("Zrušit všechna vyřazení", key="catf_clear"):
+            ss.cat_filter = {"source": src, "sep": sep, "excluded": []}
+            st.rerun()
+    if cf.get("source") == src and cf.get("sep") != sep:
+        st.info("Změnil se oddělovač - ulož výběr znovu.")
+    active = ss.cat_filter if (ss.cat_filter and ss.cat_filter.get("source") == src) else None
+    if active and active.get("excluded"):
+        gone = category_excluded_codes(root, prof, active)
+        total = len(product_items(root, prof))
+        st.success(f"Vyřazených kategorií: {len(active['excluded'])} → vypadne **{len(gone)}** z {total} produktů "
+                   f"(zůstane {total - len(gone)}).")
+        with st.expander("Vyřazené kategorie"):
+            st.write("\n".join("- " + (active["sep"] or " > ").join(p) for p in active["excluded"]))
+
+
+def get_category_tree(root, prof, src, sep):
+    key = (ss.get("_raw_ver", 0), prof.get("item_tag"), src, sep)
+    c = ss.get("_cat_tree")
+    if c is not None and c[0] == key:
+        return c[1]
+    res = build_category_tree(root, prof, src, sep)
+    ss._cat_tree = (key, res)
+    return res
+
+
 def nav_buttons():
     c1, c2, c3 = st.columns([1, 3, 1])
     with c1:
@@ -239,6 +323,7 @@ def load_profile_or_job(loaded):
         ss.profile = ensure_measures(loaded["profile"])
         ss.overrides = loaded.get("overrides") or {}
         sel = loaded.get("selection") or {}
+        ss.cat_filter = sel.get("category_filter") or None
         if sel.get("mode") == "exclude":
             ss.excluded_codes = set(sel.get("codes") or [])
         elif sel.get("mode") == "include_only":
@@ -352,6 +437,9 @@ def render_job_export(export_shop):
         selection = {"mode": "exclude", "codes": excluded}
     else:
         selection = {"mode": "all"}
+
+    if ss.cat_filter and ss.cat_filter.get("excluded"):
+        selection["category_filter"] = ss.cat_filter
 
     job = {
         "job_version": JOB_VERSION,
@@ -514,6 +602,11 @@ elif step == 2:
             for it in sample_items:
                 rows_src.append((gtext_deep(it, code_src) or "", gtext_deep(it, name_src) or ""))
                 items_src.append(it)
+
+    if ready:
+        render_category_filter(root, prof, tag_options)
+        st.markdown("---")
+        st.subheader("📋 Ruční výběr produktů")
 
     if ready:
         all_codes = set(c for c, _ in rows_src)

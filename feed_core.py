@@ -1421,6 +1421,95 @@ def codes_in_feed(root, profile):
     return {(gtext_deep(s, code_src) or "") for s in root.xpath(f"//*[local-name()='{item_tag}']")}
 
 
+# ---- filtr podle stromu kategorií dodavatele -------------------------------------
+CATEGORY_SEPARATORS = [" > ", ">", " / ", "/", " | ", "|", " - ", ";", ","]
+
+
+def product_items(root, profile):
+    if root is None:
+        return []
+    if detect_feed_type(root) == "shoptet":
+        return root.xpath("./*[local-name()='SHOPITEM']")
+    item_tag = profile.get("item_tag")
+    return root.xpath(f"//*[local-name()='{item_tag}']") if item_tag else []
+
+
+def item_code_of(it, root, profile):
+    if detect_feed_type(root) == "shoptet":
+        return gtext(it, "CODE") or ""
+    return gtext_deep(it, profile.get("fields", {}).get("CODE", {}).get("source")) or ""
+
+
+def split_category_path(text, sep):
+    """'Nářadí > Vrtačky > Aku' -> ('Nářadí','Vrtačky','Aku'). Bez oddělovače je to jeden uzel."""
+    text = (text or "").strip()
+    if not text:
+        return ()
+    parts = text.split(sep) if sep else [text]
+    return tuple(p.strip() for p in parts if p.strip())
+
+
+def item_category_paths(it, source, sep):
+    """Všechny cesty kategorií jednoho produktu (produkt jich může mít víc)."""
+    out = []
+    for e in gall_deep(it, source):
+        if e.text and e.text.strip():
+            p = split_category_path(e.text, sep)
+            if p and p not in out:
+                out.append(p)
+    return out
+
+
+def detect_category_sep(root, profile, source, sample=300):
+    """Odhadne oddělovač úrovní: ten, který se vyskytuje v největším počtu hodnot (jinak '' = ploché kategorie)."""
+    vals = []
+    for it in product_items(root, profile)[:sample]:
+        vals += [e.text.strip() for e in gall_deep(it, source) if e.text and e.text.strip()]
+    best, best_n = "", 0
+    for sp in CATEGORY_SEPARATORS:
+        if sp in ("/", "|", " - ", ";", ","):
+            continue  # tyhle se běžně vyskytují i v názvu ploché kategorie ('Pily, řezačky') - jen ruční volba
+        n = sum(1 for v in vals if sp in v)
+        if n > best_n and n >= max(1, len(vals) // 5):
+            best, best_n = sp, n
+    return best
+
+
+def build_category_tree(root, profile, source, sep):
+    """Strom kategorií z feedu: {cesta(tuple): počet produktů v ní včetně podkategorií}. Produkt se v každém uzlu
+    počítá jednou. Vrací i počet produktů bez kategorie."""
+    counts, nocat = {}, 0
+    for it in product_items(root, profile):
+        paths = item_category_paths(it, source, sep)
+        if not paths:
+            nocat += 1
+            continue
+        nodes = set()
+        for p in paths:
+            for i in range(1, len(p) + 1):
+                nodes.add(p[:i])
+        for n in nodes:
+            counts[n] = counts.get(n, 0) + 1
+    return counts, nocat
+
+
+def category_excluded_codes(root, profile, cfg):
+    """Kódy produktů, které se kvůli vyřazeným kategoriím nemají exportovat. Vyřazení uzlu platí i pro všechny jeho
+    podkategorie. Produkt ve více kategoriích se vyřadí jen tehdy, když jsou vyřazené všechny jeho kategorie.
+    Produkty bez kategorie se nevyřazují. Platí i pro NOVÉ produkty, které dodavatel přidá později."""
+    if not cfg or not cfg.get("source") or not cfg.get("excluded"):
+        return set()
+    sep = cfg.get("sep", "")
+    excl = [tuple(x) for x in cfg["excluded"]]
+    out = set()
+    for it in product_items(root, profile):
+        paths = item_category_paths(it, cfg["source"], sep)
+        if paths and all(any(p[:len(e)] == e for e in excl) for p in paths):
+            out.add(item_code_of(it, root, profile))
+    out.discard("")
+    return out
+
+
 def effective_price_adjust(profile):
     """Nastavení přepočtu ceny; zdrojová cena (s/bez DPH) a sazba DPH se berou ze sekce Cena (krok 3),
     pokud je tam nastavená, jinak z přepočtu samotného (profily ze starších verzí)."""
@@ -1433,12 +1522,14 @@ def effective_price_adjust(profile):
     return pa
 
 
-def build_shop(root, profile, external_prices=None, excluded_codes=None, overrides=None, included_codes=None):
+def build_shop(root, profile, external_prices=None, excluded_codes=None, overrides=None, included_codes=None,
+               category_filter=None):
     """Celá převodní pipeline: zdrojový strom + profil -> (strom <SHOP>, log).
     Pořadí kroků je stejné jako dřív v compute_shop(). included_codes (pokud není None) = zpracovat
     jen tyto kódy, ostatní se vyřadí (nové produkty ve feedu se tak nezakládají)."""
     external_prices = external_prices or {}
     excluded = set(excluded_codes or ())
+    excluded |= category_excluded_codes(root, profile, category_filter)
     if included_codes is not None:
         excluded |= codes_in_feed(root, profile) - set(included_codes)
     if detect_feed_type(root) == "shoptet":
