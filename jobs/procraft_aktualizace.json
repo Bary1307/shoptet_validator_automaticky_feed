@@ -10,7 +10,7 @@
     }
   },
   "profile": {
-    "profile_name": "Nová šablona",
+    "profile_name": "PROCRAFT_Final",
     "item_tag": "item",
     "fields": {
       "CODE": {
@@ -40,9 +40,9 @@
       "source": "price",
       "vat_mode": "gross",
       "vat_percent": "21",
-      "standard_source": "",
-      "standard_vat_mode": "net",
-      "purchase_source": "",
+      "standard_source": "price",
+      "standard_vat_mode": "gross",
+      "purchase_source": "wholesale-price",
       "purchase_vat_mode": "net"
     },
     "currency": "CZK",
@@ -57,7 +57,7 @@
     "images": {
       "mode": "direct",
       "source": "image",
-      "max_images": 8,
+      "max_images": null,
       "add_description": true,
       "public_base_url": "https://TVUJ-ESHOP.cz/..."
     },
@@ -117,9 +117,9 @@
     "name_suffix": "",
     "description_format": {
       "enabled": true,
-      "paragraphs": true,
+      "paragraphs": false,
       "extract_packaging": true,
-      "headings": true,
+      "headings": false,
       "bold_numbers": true,
       "dedupe": true,
       "dedupe_level": 100
