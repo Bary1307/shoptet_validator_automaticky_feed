@@ -1,6 +1,6 @@
 {
   "job_version": 1,
-  "name": "nova_sablona",
+  "name": "procraft_aktualizace",
   "source": {
     "type": "url",
     "url": "",
@@ -33,15 +33,6 @@
       },
       "SHORT_DESCRIPTION": {
         "source": "description"
-      },
-      "WIDTH": {
-        "source": "width"
-      },
-      "DEPTH": {
-        "source": "length"
-      },
-      "HEIGHT": {
-        "source": "height"
       }
     },
     "price": {
@@ -67,15 +58,16 @@
       "mode": "direct",
       "source": "image",
       "max_images": 8,
-      "add_description": true
+      "add_description": true,
+      "public_base_url": "https://TVUJ-ESHOP.cz/..."
     },
     "params": {
       "repeat_element": "parameter",
       "classifier_scope": "none",
       "classifier_field": "",
-      "fname_field": "",
-      "fvalue_field": "",
-      "funit_field": "",
+      "fname_field": "parameter-name",
+      "fvalue_field": "parameter-value",
+      "funit_field": "parameter-units",
       "value_map": {},
       "marketing_target": "SHORT_DESCRIPTION",
       "marketing_roles": {},
@@ -87,12 +79,35 @@
     },
     "references": {
       "enabled": false,
-      "reference_element": "ARTICLE_REFERENCE",
-      "type_mode": "attr",
+      "reference_element": "parameter",
+      "type_mode": "field",
       "type_attr": "type",
-      "type_field": "",
-      "id_field": "ART_ID_TO",
-      "included_types": [],
+      "type_field": "parameter-units",
+      "id_field": "parameter-name",
+      "included_types": [
+        "dB(A)",
+        "V",
+        "kg",
+        "/min",
+        "mm",
+        "m/s2",
+        "Hz",
+        "W",
+        "Ah",
+        "m/s",
+        "bar",
+        "\"",
+        "m",
+        "Nm",
+        "l/h",
+        "°C",
+        "ot/min",
+        "m3/h",
+        "min⁻¹",
+        "J",
+        "l/min",
+        "hod"
+      ],
       "alt_types": [],
       "only_existing": false,
       "wrapper_tag": "RELATED_PRODUCTS",
@@ -114,9 +129,9 @@
       "strip_own_code_parens": true,
       "strip_after": true,
       "strip_after_delim": " | ",
-      "strip_parens_with_code": false,
+      "strip_parens_with_code": true,
       "dedupe_codes": true,
-      "dedupe_words": false
+      "dedupe_words": true
     },
     "text_tools": {
       "enabled": true,
@@ -136,6 +151,40 @@
       "enabled": true,
       "in_stock": "Skladem",
       "out_of_stock": "2-3 dny"
+    },
+    "measures": {
+      "WEIGHT": {
+        "mode": "tag",
+        "source": "weight",
+        "names": [],
+        "unit": "auto",
+        "as_param": false,
+        "label": "Hmotnost"
+      },
+      "WIDTH": {
+        "mode": "tag",
+        "source": "width",
+        "names": [],
+        "unit": "auto",
+        "as_param": true,
+        "label": "Šířka"
+      },
+      "HEIGHT": {
+        "mode": "tag",
+        "source": "height",
+        "names": [],
+        "unit": "auto",
+        "as_param": true,
+        "label": "Výška"
+      },
+      "DEPTH": {
+        "mode": "tag",
+        "source": "length",
+        "names": [],
+        "unit": "auto",
+        "as_param": true,
+        "label": "Délka"
+      }
     }
   },
   "selection": {
@@ -144,7 +193,7 @@
   "overrides": {},
   "price_source": null,
   "output": {
-    "path": "feeds/nova_sablona.xml"
+    "path": "feeds/procraft_aktualizace.xml"
   },
   "checks": {
     "max_drop_ratio": 0.3,
