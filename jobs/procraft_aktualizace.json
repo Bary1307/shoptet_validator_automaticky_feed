@@ -1,6 +1,6 @@
 {
   "job_version": 1,
-  "name": "procraft_aktualizace",
+  "name": "procraft_final",
   "source": {
     "type": "url",
     "url": "",
@@ -188,12 +188,306 @@
     }
   },
   "selection": {
-    "mode": "all"
+    "mode": "all",
+    "category_filter": {
+      "source": "category",
+      "sep": "",
+      "excluded": [
+        [
+          "Brusné kotouče"
+        ],
+        [
+          "Brusné kotouče pro ostřičky"
+        ],
+        [
+          "Brusné pásy"
+        ],
+        [
+          "Brusné válce"
+        ],
+        [
+          "Brusné výseky"
+        ],
+        [
+          "Brzdy a bezpečnost"
+        ],
+        [
+          "Diamantové brusné kotouče"
+        ],
+        [
+          "Diamantový řezný kotouč Ceramic"
+        ],
+        [
+          "Diamantový řezný kotouč Ceramic PRO"
+        ],
+        [
+          "Diamantový řezný kotouč Deep Cut"
+        ],
+        [
+          "Diamantový řezný kotouč Edge Cut"
+        ],
+        [
+          "Diamantový řezný kotouč Segmented"
+        ],
+        [
+          "Diamantový řezný kotouč Turbo"
+        ],
+        [
+          "Dotykové máčené v nitrilu"
+        ],
+        [
+          "Dotykové máčené v polyuretanu"
+        ],
+        [
+          "Elektrokoloběžky"
+        ],
+        [
+          "Filtry"
+        ],
+        [
+          "Filtry pro vysokotlaké čističe"
+        ],
+        [
+          "Gola sady"
+        ],
+        [
+          "Hvězda"
+        ],
+        [
+          "Hvězda s výztuhou"
+        ],
+        [
+          "Hřídele"
+        ],
+        [
+          "Jednodílný žebřík"
+        ],
+        [
+          "Karburátory"
+        ],
+        [
+          "Kartáče"
+        ],
+        [
+          "Kotouče pilové SK dřevo"
+        ],
+        [
+          "Kožené"
+        ],
+        [
+          "Kruhový unášecí talíř (podložka)"
+        ],
+        [
+          "Kulatá zesílená"
+        ],
+        [
+          "Lamelové kotouče"
+        ],
+        [
+          "Magnety úhlové"
+        ],
+        [
+          "Mikiny"
+        ],
+        [
+          "Modré plachty 50g"
+        ],
+        [
+          "Motor a jeho části"
+        ],
+        [
+          "Motory"
+        ],
+        [
+          "Máčené v latexu"
+        ],
+        [
+          "Máčené v nitrilu"
+        ],
+        [
+          "Máčené v polyuretanu"
+        ],
+        [
+          "Nabíječky na mobil"
+        ],
+        [
+          "Nitrilové odolné proti proříznutí"
+        ],
+        [
+          "Náhradní díly ostatní"
+        ],
+        [
+          "Nástavce pro multifunkční oscilační brusku"
+        ],
+        [
+          "Ochranné brýle"
+        ],
+        [
+          "Ochranné kryty"
+        ],
+        [
+          "Ochranné štíty"
+        ],
+        [
+          "Odlučovače kondenzátu"
+        ],
+        [
+          "Odolné proti chladu"
+        ],
+        [
+          "Olejový systém a mazání"
+        ],
+        [
+          "Ozubená"
+        ],
+        [
+          "Ozubená s výztuhou"
+        ],
+        [
+          "Paddleboardy"
+        ],
+        [
+          "Palivové nádrže"
+        ],
+        [
+          "Palivový systém"
+        ],
+        [
+          "Pilové listy do přímočaré pily"
+        ],
+        [
+          "Pilové plátky do pily ocasky"
+        ],
+        [
+          "Plachty kulaté 120g"
+        ],
+        [
+          "Plošiny"
+        ],
+        [
+          "Podvodní skútry"
+        ],
+        [
+          "Polyuretanové odolné proti proříznutí"
+        ],
+        [
+          "Příslušenství pro elektrokoloběžky"
+        ],
+        [
+          "Příslušenství pro postřikovače"
+        ],
+        [
+          "Příslušenství pro vysavač"
+        ],
+        [
+          "Reduktory"
+        ],
+        [
+          "Rukojeti"
+        ],
+        [
+          "Rukojeti a tlumení vibrací"
+        ],
+        [
+          "Sada diamantových kotoučů"
+        ],
+        [
+          "Sady bitů"
+        ],
+        [
+          "Schůdky oboustranné"
+        ],
+        [
+          "Servisní sady"
+        ],
+        [
+          "Skládací žebříky"
+        ],
+        [
+          "Spirála"
+        ],
+        [
+          "Spirála s výztuhou"
+        ],
+        [
+          "Spojky"
+        ],
+        [
+          "Spojovací materiál a příslušenství"
+        ],
+        [
+          "Startovací lanko"
+        ],
+        [
+          "Startovací systém a zapalování"
+        ],
+        [
+          "Startéry"
+        ],
+        [
+          "Stříbrné plachty 200g"
+        ],
+        [
+          "Svařovací dráty CO2"
+        ],
+        [
+          "Svářečské"
+        ],
+        [
+          "Svíčky"
+        ],
+        [
+          "Tašky na nářadí"
+        ],
+        [
+          "Trysky pro vysokotlaké čističe"
+        ],
+        [
+          "Těsnění a gufera"
+        ],
+        [
+          "Vzduchové filtry"
+        ],
+        [
+          "Výfukový systém"
+        ],
+        [
+          "Zahradní máčené v nitrilu"
+        ],
+        [
+          "Zelené plachty 120g"
+        ],
+        [
+          "Zámky na kola a koloběžky"
+        ],
+        [
+          "Úpravné jednotky vzduchu"
+        ],
+        [
+          "Čepice"
+        ],
+        [
+          "Čtverec"
+        ],
+        [
+          "Čtverec s výztuhou"
+        ],
+        [
+          "Čtverec zesílená"
+        ],
+        [
+          "Řezné kotouče"
+        ],
+        [
+          "Žebříky a schůdky"
+        ]
+      ]
+    }
   },
   "overrides": {},
   "price_source": null,
   "output": {
-    "path": "feeds/procraft_aktualizace.xml"
+    "path": "feeds/procraft_final.xml"
   },
   "checks": {
     "max_drop_ratio": 0.3,
