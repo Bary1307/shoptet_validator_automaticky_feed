@@ -246,8 +246,8 @@
       <HEIGHT>27</HEIGHT>
       <WEIGHT>0.83</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Kukla svářečská samostmívací Procraft SHP100-90">https://media.procraft.cz/goods/images/4cIwE6xPM8uIz3HK5uYlbpBJgezqBNaMsYYke1NJ.jpg</IMAGE>
       <IMAGE description="Kukla svářečská samostmívací Procraft SHP100-90 2">https://media.procraft.cz/goods/images/k4zKSgi0yTHM8mwqEsPEK3rjvReUu1qsz7WgGkD9.jpg</IMAGE>
@@ -2635,7 +2635,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Hmotnost</NAME>
-        <VALUE>6 kg</VALUE>
+        <VALUE>1,97 kg</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Kabel</NAME>
@@ -2715,7 +2715,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Hmotnost</NAME>
-        <VALUE>6 kg</VALUE>
+        <VALUE>1,88 kg</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Kabel</NAME>
@@ -3680,11 +3680,11 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický tlak LpA</NAME>
-        <VALUE>85,6 dB(A)</VALUE>
+        <VALUE>90,2 dB(A)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Úroveň vibrací</NAME>
-        <VALUE>5,5 m/s2</VALUE>
+        <VALUE>3,4 m/s2</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický výkon LwA</NAME>
@@ -6325,8 +6325,8 @@
       <HEIGHT>35</HEIGHT>
       <WEIGHT>8.6</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Samonavíjecí buben s hadicí na stlačený vzduch Procraft HK20">https://media.procraft.cz/goods/images/g8bWyD4LELkCF8tJ4RQOguxSKvGTkAiAy1dO9Mhb.jpg</IMAGE>
       <IMAGE description="Samonavíjecí buben s hadicí na stlačený vzduch Procraft HK20 2">https://media.procraft.cz/goods/images/B0AlvxKayJ6EA8i6eXTohs3aMiWBMxe8z3nTrgoo.jpg</IMAGE>
@@ -6605,8 +6605,8 @@
       <HEIGHT>40</HEIGHT>
       <WEIGHT>20.95</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="BENZÍNOVÉ VODNÍ ČERPADLO PROCRAFT WP30">https://media.procraft.cz/goods/images/ZPDXw8aE5eJxAitIzcgCizL2Tj7eJTMDRJvRFjZN.jpg</IMAGE>
       <IMAGE description="BENZÍNOVÉ VODNÍ ČERPADLO PROCRAFT WP30 2">https://media.procraft.cz/goods/images/ACpFRXgVmVQSj72vE5viCjUFvDpXmM0jvVPbzWXm.jpg</IMAGE>
@@ -6704,8 +6704,8 @@
       <HEIGHT>44</HEIGHT>
       <WEIGHT>23.6</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="BENZÍNOVÉ VODNÍ ČERPADLO PROCRAFT WP60">https://media.procraft.cz/goods/images/zCfwOgXkdHe89lTCZBaGATaN96hRcjS82HnPMfTK.jpg</IMAGE>
       <IMAGE description="BENZÍNOVÉ VODNÍ ČERPADLO PROCRAFT WP60 2">https://media.procraft.cz/goods/images/Zs76gKZQpN2Ig0wOV1Rq1iWvabX0Ccm2wKdTTYqP.jpg</IMAGE>
@@ -7724,8 +7724,8 @@
       <HEIGHT>64</HEIGHT>
       <WEIGHT>19.65</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Nabíječka autobaterií se startovacím zdrojem Procraft PZ550A">https://media.procraft.cz/goods/images/Et5nps6Um8g3ruUA53KdLc11ljuNrEFX5Fa3KU91.jpg</IMAGE>
       <IMAGE description="Nabíječka autobaterií se startovacím zdrojem Procraft PZ550A 2">https://media.procraft.cz/goods/images/2bUQbGeab0hVPV7oxJ5awx5GwWSFdqPaxUl9wsKs.jpg</IMAGE>
@@ -8307,8 +8307,8 @@
       <HEIGHT>45</HEIGHT>
       <WEIGHT>5.47</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Aku postřikovač Procraft AS-16/2">https://media.procraft.cz/goods/images/HWi9BkCZC8yAKThY7qPUTfJVoHKMtwOPVgCASxDt.jpg</IMAGE>
       <IMAGE description="Aku postřikovač Procraft AS-16/2 2">https://media.procraft.cz/goods/images/BW0jTGl2VJLiqzfQvzsslAttKl6CB23f0S30KoUM.jpg</IMAGE>
@@ -9196,7 +9196,7 @@
 &lt;p&gt;Baterie Procraft 20/8 je modern&amp;iacute;, v&amp;yacute;konn&amp;aacute; a univerz&amp;aacute;ln&amp;iacute;.&lt;br&gt;&lt;strong&gt;D&amp;iacute;ky USB-C portu s podporou &lt;strong&gt;32 W&lt;/strong&gt;&lt;/strong&gt;, integrovan&amp;eacute;mu indik&amp;aacute;toru stavu nabit&amp;iacute;, chytr&amp;yacute;m ochrann&amp;yacute;m syst&amp;eacute;mům a ide&amp;aacute;ln&amp;iacute; &lt;strong&gt;8 Ah&lt;/strong&gt; kapacitě je perfektn&amp;iacute; volbou pro v&amp;scaron;echny uživatele &lt;strong&gt;20 V&lt;/strong&gt; n&amp;aacute;řad&amp;iacute; Procraft.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694797209</EAN>
-    <SHORT_DESCRIPTION>Baterie akumulátorová Procraft 20/8C: LI-ion 20V, 8Ah s type C portem pro snadné nabíjení. Indikátor stavu nabití. Ochrana proti přehřátí. Ochrana proti nadměrnému vybití. Kompatibilní se všemi stroji 20V.</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Baterie akumulátorová Procraft 20/8C: LI-ion 20V, 8Ah s type C portem pro snadné nabíjení. Indikátor stavu nabití. Ochrana proti přehřátí. Ochrana proti nadměrnému vybití. Kompatibilní s nářadím Procraft 20V. Nepasuje do sekaček PLM20 a PLM22.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>1736</PRICE>
     <STANDARD_PRICE>1736</STANDARD_PRICE>
@@ -9882,7 +9882,7 @@
     <DESCRIPTION>&lt;p&gt;&lt;p&gt;Elektrick&amp;eacute; m&amp;iacute;chadlo Procraft PMM2100 je určeno k m&amp;iacute;ch&amp;aacute;n&amp;iacute; betonu, malty, lepidla, om&amp;iacute;tky, s&amp;aacute;dry. Siln&amp;yacute; motor s v&amp;yacute;konem &lt;strong&gt;1200 W&lt;/strong&gt; a vysok&amp;yacute;ch ot&amp;aacute;ček až &lt;span style="color: #000000;"&gt;950 &lt;/span&gt;zaručuje dlouhou bezporuchovou pr&amp;aacute;ci. Souč&amp;aacute;st&amp;iacute; dod&amp;aacute;vky jsou uhl&amp;iacute;kov&amp;eacute; kart&amp;aacute;če, maticov&amp;yacute; kl&amp;iacute;č a metla &lt;strong&gt;120 mm&lt;/strong&gt;. Balen&amp;iacute; karton.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934253290</EAN>
-    <SHORT_DESCRIPTION>Míchadlo stavebních směsí Procraft PMM2100 Regulace otáček Příkon (W) 1200 Otáčky (min.-1) 400-950 Max. průměr metly 120 mm Hmotnost (kg) 3</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Míchadlo stavebních směsí Procraft PMM2100 Regulace otáček Příkon (W) 1200 Otáčky (min.-1) 400-900 Max. průměr metly 120 mm Hmotnost (kg) 3</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>1145</PRICE>
     <STANDARD_PRICE>1145</STANDARD_PRICE>
@@ -9924,7 +9924,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Otáčky</NAME>
-        <VALUE>950 /min</VALUE>
+        <VALUE>400-900 /min</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Max. průměr metly</NAME>
@@ -10908,8 +10908,8 @@
       <HEIGHT>66</HEIGHT>
       <WEIGHT>24.15</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Nabíječka autobaterií se startovacím zdrojem Procraft PZ950A">https://media.procraft.cz/goods/images/kGtGonBYcd3B9tNNtOKAuo8Qdatt98AvieOTpUZf.jpg</IMAGE>
       <IMAGE description="Nabíječka autobaterií se startovacím zdrojem Procraft PZ950A 2">https://media.procraft.cz/goods/images/bHprizYrI8MjvHJF4CsAGs0E4sifNKLEF9CFYRY3.jpg</IMAGE>
@@ -11321,82 +11321,6 @@
       <INFORMATION_PARAMETER>
         <NAME>Výška</NAME>
         <VALUE>32 cm</VALUE>
-      </INFORMATION_PARAMETER>
-    </INFORMATION_PARAMETERS>
-    <VISIBILITY>visible</VISIBILITY>
-    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <CODE>SPTA-25-2B/ES22Li</CODE>
-    <NAME>Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Sada aku vyž&amp;iacute;nač PTA-25-2B a aku nůžky na větve ES22Libb&lt;/h3&gt;
-&lt;p&gt;Sada Procraft PTA-25-2B + ES22Libb je praktick&amp;aacute; kombinace pro &amp;uacute;držbu zahrady, tr&amp;aacute;vn&amp;iacute;ku, keřů i stromů. Aku vyž&amp;iacute;nač se postar&amp;aacute; o tr&amp;aacute;vu, okraje a hůře dostupn&amp;aacute; m&amp;iacute;sta, zat&amp;iacute;mco lehk&amp;eacute; aku nůžky ES22Li umožn&amp;iacute; rychl&amp;eacute; a čist&amp;eacute; prořez&amp;aacute;v&amp;aacute;n&amp;iacute; větv&amp;iacute;. Oba stroje pracuj&amp;iacute; na &lt;strong&gt;20 V&lt;/strong&gt; akumul&amp;aacute;torov&amp;eacute; platformě, takže nab&amp;iacute;z&amp;iacute; pohodlnou pr&amp;aacute;ci bez kabelů.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Aku vyž&amp;iacute;nač PTA-25-2B: &lt;/strong&gt;Ot&amp;aacute;čky až &lt;strong&gt;9000/min&lt;/strong&gt;, pracovn&amp;iacute; z&amp;aacute;běr &lt;strong&gt;&lt;strong&gt;150 mm&lt;/strong&gt;&lt;/strong&gt;, teleskopick&amp;aacute; tyč, otočn&amp;aacute; hlava, ergonomick&amp;aacute; rukojeť a n&amp;iacute;zk&amp;aacute; hmotnost &lt;strong&gt;&lt;strong&gt;2,1 kg&lt;/strong&gt;&lt;/strong&gt; pro snadnou manipulaci.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Mobiln&amp;iacute; konstrukce na kolečk&amp;aacute;ch: &lt;/strong&gt;Kolečka usnadňuj&amp;iacute; veden&amp;iacute; stroje po tr&amp;aacute;vn&amp;iacute;ku a snižuj&amp;iacute; &amp;uacute;navu při del&amp;scaron;&amp;iacute; pr&amp;aacute;ci.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bohat&amp;eacute; př&amp;iacute;slu&amp;scaron;enstv&amp;iacute; k vyž&amp;iacute;nači: &lt;/strong&gt;Souč&amp;aacute;st&amp;iacute; jsou plastov&amp;eacute; čepele, ocelov&amp;eacute; nože, kotouč, strunov&amp;eacute; hlavy i c&amp;iacute;vky se strunou pro různ&amp;eacute; typy sečen&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Aku nůžky ES22Li: Bezuhl&amp;iacute;kov&amp;yacute; motor&lt;/strong&gt;, čepele z oceli &lt;strong&gt;SK5&lt;/strong&gt; s teflonov&amp;yacute;m povlakem, nastaviteln&amp;aacute; &amp;scaron;&amp;iacute;řka střihu &lt;strong&gt;15/&lt;strong&gt;25 mm&lt;/strong&gt;&lt;/strong&gt; a n&amp;iacute;zk&amp;aacute; hmotnost pouze &lt;strong&gt;&lt;strong&gt;0,6 kg&lt;/strong&gt;&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Pohodln&amp;eacute; aku proveden&amp;iacute; &lt;strong&gt;20 V&lt;/strong&gt;: &lt;/strong&gt;Pr&amp;aacute;ce bez kabelu, ide&amp;aacute;ln&amp;iacute; pro zahradu, sad i m&amp;iacute;sta bez př&amp;iacute;stupu k elektrick&amp;eacute; s&amp;iacute;ti.&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;&amp;Uacute;držba men&amp;scaron;&amp;iacute;ch tr&amp;aacute;vn&amp;iacute;ků a okrajů kolem domu.&lt;br&gt;Vyž&amp;iacute;n&amp;aacute;n&amp;iacute; kolem stromů, plotů, z&amp;aacute;honů a obrubn&amp;iacute;ků.&lt;br&gt;Odstraňov&amp;aacute;n&amp;iacute; tr&amp;aacute;vy a plevele v hůře dostupn&amp;yacute;ch m&amp;iacute;stech.&lt;br&gt;Prořez&amp;aacute;v&amp;aacute;n&amp;iacute; ovocn&amp;yacute;ch stromů, keřů, vinn&amp;eacute; r&amp;eacute;vy a okrasn&amp;yacute;ch dřevin.&lt;br&gt;Pravideln&amp;aacute; p&amp;eacute;če o zahradu, sad nebo chalupu.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Aku vyž&amp;iacute;nač Procraft PTA-25-2B&lt;br&gt;2x baterie &lt;strong&gt;20 V&lt;/strong&gt; &lt;strong&gt;1,5 Ah&lt;/strong&gt;&lt;br&gt;Nab&amp;iacute;ječka&lt;br&gt;Kotouč&lt;br&gt;2x strunov&amp;aacute; hlava&lt;br&gt;2x kolečka&lt;br&gt;5x plastov&amp;aacute; čepel&lt;br&gt;2x ocelov&amp;yacute; nůž&lt;br&gt;4x c&amp;iacute;vka se žac&amp;iacute; strunou&lt;br&gt;Mont&amp;aacute;žn&amp;iacute; kl&amp;iacute;če&lt;br&gt;Aku nůžky na větve Procraft ES22Li bb&lt;br&gt;Tuba na mazivo&lt;br&gt;N&amp;aacute;vod&lt;br&gt;Balen&amp;iacute; karton&lt;/p&gt;
-&lt;p&gt;Sada Procraft PTA-25-2B + ES22Libb je v&amp;yacute;bornou volbou pro každ&amp;eacute;ho, kdo chce m&amp;iacute;t zahradu upravenou rychle, pohodlně a bez zbytečn&amp;eacute; n&amp;aacute;mahy. Vyž&amp;iacute;nač zvl&amp;aacute;dne tr&amp;aacute;vu a okraje, nůžky zase přesn&amp;yacute; řez větv&amp;iacute; &amp;ndash; společně tvoř&amp;iacute; praktickou v&amp;yacute;bavu pro každodenn&amp;iacute; zahradn&amp;iacute; pr&amp;aacute;ci.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Procraft</MANUFACTURER>
-    <SHORT_DESCRIPTION>Praktická sada pro údržbu zahrady, vyžínání trávy i střih větví. Vyžínač má otáčky 9000/min, záběr 150 mm a široké příslušenství. Nůžky mají brushless motor, čepele SK5 a střih 15/25 mm. Součástí balení: 2× baterie 20V 1,5Ah, nabíječka.</SHORT_DESCRIPTION>
-    <CURRENCY>CZK</CURRENCY>
-    <PRICE>1859</PRICE>
-    <STANDARD_PRICE>1859</STANDARD_PRICE>
-    <PURCHASE_PRICE>1377.00</PURCHASE_PRICE>
-    <VAT>21</VAT>
-    <CATEGORIES>
-      <CATEGORY>Nezařazeno</CATEGORY>
-    </CATEGORIES>
-    <LOGISTIC>
-      <DEPTH>16</DEPTH>
-      <WIDTH>62</WIDTH>
-      <HEIGHT>41.5</HEIGHT>
-      <WEIGHT>4.89</WEIGHT>
-    </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
-    <IMAGES>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb">https://media.procraft.cz/goods/images/suMFX6AVbNXirdR8jO9eKGu1wGIhGL5RnRut46AV.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 2">https://media.procraft.cz/goods/images/xmoeBBN4xKiOmmkvlCqqVMWxCycO5FCe5pJPSLKk.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 3">https://media.procraft.cz/goods/images/eNRzSC6CluB5ToAmhiQx2GocCHzJhrwuj31iaw8I.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 4">https://media.procraft.cz/goods/images/UfZX66IbirSMs1rBCQhIi5V7J3Yi5Iq7a3lKRWmo.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 5">https://media.procraft.cz/goods/images/xTkgskCQ3w9yDiF0GDRpJDbKyTeSlriqAgsiAYa1.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 6">https://media.procraft.cz/goods/images/ceLqkG4nFfTkHCPUWcpq4SXVXND8xTEHbhB2EdRg.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 7">https://media.procraft.cz/goods/images/5WcAbC9vkJH4CLuBXJ5DVnWU5xMkRo21xE7JehBX.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 8">https://media.procraft.cz/goods/images/zYuGWIMVyNxiy8c7ZJkyuWDtypW0rA1Ko9QSFqKZ.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 9">https://media.procraft.cz/goods/images/oFj7QLE4H7LyksLDFCW5zSZ3C68xJewAbBrqiyRE.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 10">https://media.procraft.cz/goods/images/y1MnZtyBTxQCcvKcZi2K4XEA7qIrpjFdlgqyTNLA.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 11">https://media.procraft.cz/goods/images/aJKnSP24MChoGOOWnazSlJaPGBOUUcbdTW4XwspT.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 12">https://media.procraft.cz/goods/images/AsJwhQ8hI1Z1wIfg4DY6a0jfwca7rPf51dVm4lL5.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 13">https://media.procraft.cz/goods/images/aecnUwQthOSpuCLX7Jy4FqxJKhbJzB870j9jA3Eb.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 14">https://media.procraft.cz/goods/images/idcKR9kbHLkX2VDR9iafv0ja47lVD5wlH1S1VqA6.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 15">https://media.procraft.cz/goods/images/XgkWBGtUxlMOYfGVx4ZhFOqDCeSTwFMNn7TBcYhw.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 16">https://media.procraft.cz/goods/images/sAkZP86XKotb9cOaKu83BGYsLkDkASCUBzLSUkBu.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 17">https://media.procraft.cz/goods/images/Hm9sMQzgawFnIMp6xVMAmTkEY13WqFk9bBetI5cJ.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 18">https://media.procraft.cz/goods/images/RlLiYPBbng1fXV1C5qGkcaWj9otVHpTr5UBWWBXT.jpg</IMAGE>
-      <IMAGE description="Sada aku vyžínač PTA-25-2B a nůžky na větve ES22Libb 19">https://media.procraft.cz/goods/images/HqB6YZUv8U5hCzC9y1MBiBwoDkcc0JqRZV58lwAn.jpg</IMAGE>
-    </IMAGES>
-    <INFORMATION_PARAMETERS>
-      <INFORMATION_PARAMETER>
-        <NAME>Typ</NAME>
-        <VALUE>Sada</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Šířka</NAME>
-        <VALUE>62 cm</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Výška</NAME>
-        <VALUE>41,5 cm</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Délka</NAME>
-        <VALUE>16 cm</VALUE>
       </INFORMATION_PARAMETER>
     </INFORMATION_PARAMETERS>
     <VISIBILITY>visible</VISIBILITY>
@@ -12642,11 +12566,11 @@
 &lt;p&gt;&lt;strong&gt;Indik&amp;aacute;tor stavu nabit&amp;iacute;: &lt;/strong&gt;Integrovan&amp;yacute; LED ukazatel umožňuje okamžitou kontrolu kapacity.&amp;nbsp;Jedn&amp;iacute;m stiskem zjist&amp;iacute;te stav od 100 % až po 25 % bez nutnosti zapojen&amp;iacute; do stroje.&lt;/p&gt;
 &lt;p&gt;&lt;strong data-start="0" data-end="34" data-is-only-node=""&gt;Maxim&amp;aacute;ln&amp;iacute; nab&amp;iacute;jec&amp;iacute; v&amp;yacute;kon &lt;strong&gt;80 W&lt;/strong&gt;:&lt;/strong&gt; Akumul&amp;aacute;tor podporuje nab&amp;iacute;jen&amp;iacute; v&amp;yacute;konem až &lt;strong data-start="76" data-end="84"&gt;&lt;strong&gt;80 W&lt;/strong&gt;&lt;/strong&gt;, což umožňuje rychl&amp;eacute; doplněn&amp;iacute; energie při použit&amp;iacute; kompatibiln&amp;iacute; nab&amp;iacute;ječky. Maxim&amp;aacute;ln&amp;iacute; rychlost nab&amp;iacute;jen&amp;iacute; je elektronicky omezena na &lt;strong data-start="214" data-end="222"&gt;&lt;strong&gt;80 W&lt;/strong&gt;&lt;/strong&gt;, což pom&amp;aacute;h&amp;aacute; zajistit bezpečn&amp;yacute; a stabiln&amp;iacute; průběh nab&amp;iacute;jen&amp;iacute; a chr&amp;aacute;nit čl&amp;aacute;nky akumul&amp;aacute;toru.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ochrann&amp;eacute; syst&amp;eacute;my (BMS): &lt;/strong&gt;Baterie obsahuje inteligentn&amp;iacute; ř&amp;iacute;dic&amp;iacute; jednotku, kter&amp;aacute; zaji&amp;scaron;ťuje maxim&amp;aacute;ln&amp;iacute; bezpečnost:&lt;br&gt;Ochrana proti přehř&amp;aacute;t&amp;iacute;&lt;br&gt;Ochrana proti přet&amp;iacute;žen&amp;iacute;&lt;br&gt;Ochrana proti nadměrn&amp;eacute;mu vybit&amp;iacute;&lt;br&gt;Stabilizace napět&amp;iacute; během provozu&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kompatibilita: &lt;/strong&gt;Plně kompatibiln&amp;iacute; se v&amp;scaron;emi stroji Procraft &lt;strong&gt;20 V&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kompatibilita: &lt;/strong&gt;Kompatibiln&amp;iacute; s n&amp;aacute;řad&amp;iacute;m Procraft &lt;strong&gt;20 V&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;Baterie Procraft 20/4 je modern&amp;iacute;, v&amp;yacute;konn&amp;aacute; a univerz&amp;aacute;ln&amp;iacute;.&lt;br&gt;&lt;strong&gt;D&amp;iacute;ky USB-C portu s podporou &lt;strong&gt;32 W&lt;/strong&gt;&lt;/strong&gt;, integrovan&amp;eacute;mu indik&amp;aacute;toru stavu nabit&amp;iacute;, chytr&amp;yacute;m ochrann&amp;yacute;m syst&amp;eacute;mům a ide&amp;aacute;ln&amp;iacute; &lt;strong&gt;4 Ah&lt;/strong&gt; kapacitě je perfektn&amp;iacute; volbou pro v&amp;scaron;echny uživatele &lt;strong&gt;20 V&lt;/strong&gt; n&amp;aacute;řad&amp;iacute; Procraft.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694797179</EAN>
-    <SHORT_DESCRIPTION>Baterie akumulátorová Procraft 20/4C: LI-ion 20V, 4Ah s type C portem pro snadné nabíjení.. Indikátor stavu nabití. Ochrana proti přehřátí. Ochrana proti nadměrnému vybití. Kompatibilní se všemi stroji 20V.</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Baterie akumulátorová Procraft 20/4C: LI-ion 20V, 4Ah s type C portem pro snadné nabíjení.. Indikátor stavu nabití. Ochrana proti přehřátí. Ochrana proti nadměrnému vybití. Kompatibilní s nářadím Procraft 20V.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>909</PRICE>
     <STANDARD_PRICE>909</STANDARD_PRICE>
@@ -12661,8 +12585,8 @@
       <HEIGHT>11.5</HEIGHT>
       <WEIGHT>0.679</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Baterie akumulátorová 20V Li-ion, 4000mAh USB Type C Procraft 20/4C">https://media.procraft.cz/goods/images/xxk5HHVGg6Pq34LLHURibnfnXTUzwQErS1yP1BW3.jpg</IMAGE>
       <IMAGE description="Baterie akumulátorová 20V Li-ion, 4000mAh USB Type C Procraft 20/4C 2">https://media.procraft.cz/goods/images/TWfRgqwH3DlIE5h8yIMuTttxkqkNOxuu4snLupjL.jpg</IMAGE>
@@ -13176,8 +13100,8 @@
       <HEIGHT>27</HEIGHT>
       <WEIGHT>0.83</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Svářecí kukla Procraft SPH1000">https://media.procraft.cz/goods/images/Poelphw1a3fCMc1w4UqEm4J2cIy3esHE8MQpRVZ2.jpg</IMAGE>
       <IMAGE description="Svářecí kukla Procraft SPH1000 2">https://media.procraft.cz/goods/images/qQ1ftxqrX9mTxDo2XC8NxZBKtSviR5B6euZ4jRKd.jpg</IMAGE>
@@ -15346,11 +15270,11 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický tlak LpA</NAME>
-        <VALUE>72,3 dB(A)</VALUE>
+        <VALUE>101,8 dB(A)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický výkon LwA</NAME>
-        <VALUE>83,3 dB(A)</VALUE>
+        <VALUE>109,8 dB(A)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Úroveň vibrací</NAME>
@@ -16039,7 +15963,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>52</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>7.57</WEIGHT>
+      <WEIGHT>7.58</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -17571,7 +17495,7 @@
       <DEPTH>150</DEPTH>
       <WIDTH>18</WIDTH>
       <HEIGHT>42</HEIGHT>
-      <WEIGHT>5.285</WEIGHT>
+      <WEIGHT>5.29</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -19766,8 +19690,8 @@
       <HEIGHT>5</HEIGHT>
       <WEIGHT>0.04</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Pilník na řetězy s roztečí řetězu 1/4&quot; Procraft F3.5-245">https://media.procraft.cz/goods/images/yddJcYF5JTfiIlLiqZJ6Ez9JJMtPO96Ta0yQQJMa.jpg</IMAGE>
       <IMAGE description="Pilník na řetězy s roztečí řetězu 1/4&quot; Procraft F3.5-245 2">https://media.procraft.cz/goods/images/0jIJqqWoachguoFlm1Pj6rvtJqIIdlVhgXlGKBlJ.jpg</IMAGE>
@@ -22615,7 +22539,7 @@
       <DEPTH>33</DEPTH>
       <WIDTH>44</WIDTH>
       <HEIGHT>15</HEIGHT>
-      <WEIGHT>5.173</WEIGHT>
+      <WEIGHT>4.8</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -23469,8 +23393,8 @@
       <HEIGHT>30</HEIGHT>
       <WEIGHT>7.8</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Vibrační čerpadlo Procraft VN-72D sada s hadicí 3/4&quot;">https://media.procraft.cz/goods/images/cyaQBIWAIdnQn0LELMzcPoJJz4briA5UT6vp5Gfr.jpg</IMAGE>
       <IMAGE description="Vibrační čerpadlo Procraft VN-72D sada s hadicí 3/4&quot; 2">https://media.procraft.cz/goods/images/jC4kAGiF7t7jMgbC8yxQiJFaixy5BW5aG4wPiJNe.jpg</IMAGE>
@@ -23845,8 +23769,8 @@
       <HEIGHT>16</HEIGHT>
       <WEIGHT>7.7</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Svěrák s kovadlinou Procraft PBV125">https://media.procraft.cz/goods/images/FfXt0pHbviWBOgVliYSgdiY6ilsyjFc9fzk4wrKg.jpg</IMAGE>
       <IMAGE description="Svěrák s kovadlinou Procraft PBV125 2">https://media.procraft.cz/goods/images/Ef9BBaJTZ1qdGycPj78kOZe0KIzXLskKr42HMjAs.jpg</IMAGE>
@@ -23918,8 +23842,8 @@
       <HEIGHT>19.5</HEIGHT>
       <WEIGHT>10.65</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Svěrák s kovadlinou Procraft PBV150">https://media.procraft.cz/goods/images/RrahY0oivifdhnHmJFMphWgX6LglTV1JfqpBlUvZ.jpg</IMAGE>
       <IMAGE description="Svěrák s kovadlinou Procraft PBV150 2">https://media.procraft.cz/goods/images/HDd9zwIcb9j5lE93uEDynsWtaKAnCePf7pBTesVo.jpg</IMAGE>
@@ -23993,8 +23917,8 @@
       <HEIGHT>14</HEIGHT>
       <WEIGHT>5</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
         <NAME>Šířka čelistí</NAME>
@@ -24549,7 +24473,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Rozteč řetězu</NAME>
-        <VALUE>1,3 mm</VALUE>
+        <VALUE>3/8"</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Rozměr</NAME>
@@ -24740,7 +24664,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Úroveň vibrací</NAME>
-        <VALUE>5,5 m/s2</VALUE>
+        <VALUE>5,7 m/s2</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Šířka</NAME>
@@ -25512,7 +25436,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Výkon motoru</NAME>
-        <VALUE>2,9 HP</VALUE>
+        <VALUE>1,9 HP</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Objem motoru</NAME>
@@ -25540,7 +25464,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Úroveň vibrací</NAME>
-        <VALUE>5,2 m/s2</VALUE>
+        <VALUE>5,7 m/s2</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Výkon</NAME>
@@ -26301,7 +26225,7 @@
       <DEPTH>33</DEPTH>
       <WIDTH>44</WIDTH>
       <HEIGHT>15</HEIGHT>
-      <WEIGHT>4.79</WEIGHT>
+      <WEIGHT>4.6</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
@@ -27137,7 +27061,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Maximální průměr dřeva</NAME>
-        <VALUE>250 mm</VALUE>
+        <VALUE>240 mm</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Šířka</NAME>
@@ -28827,7 +28751,7 @@
       <DEPTH>23</DEPTH>
       <WIDTH>42</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>3.97</WEIGHT>
+      <WEIGHT>3.98</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -31105,7 +31029,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Úroveň vibrací</NAME>
-        <VALUE>5,2 m/s2</VALUE>
+        <VALUE>5,7 m/s2</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Šířka</NAME>
@@ -33399,7 +33323,7 @@
       <DEPTH>31</DEPTH>
       <WIDTH>52</WIDTH>
       <HEIGHT>39</HEIGHT>
-      <WEIGHT>9.01</WEIGHT>
+      <WEIGHT>9.025</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
@@ -38873,7 +38797,7 @@
     <DESCRIPTION>&lt;p&gt;&lt;p&gt;Kombinované kladivo Procraft BH1800 je určeno k práci se stavebními materiály jako jsou cihly, beton nebo kámen. Tři přepínatelné funkce zajišťují všestranné využití kladiva: vrtání, vrtání s příklepem, sekací funkce. Protože kladivo má rukojeť tvaru „D“,chrání vaši ruku před zraněním a zajišťuje pohodlné držení. Jako příslušenství lze použít SDS Plus příklepové vrtáky do betonu, ploché - špičaté nebo tvarované sekáče na stavební materiály, hadovité (spitálové) vrtáky a dláta do dřeva. Balení karton&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je plochý a špičatý sekáč, tři vrtáky a přepravní kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6976174162377</EAN>
-    <SHORT_DESCRIPTION>Kombinované vrtací a sekací kladivo Procraft BH1800 Rychloupínací sklíčidlo SDS-plus, regulace otáček Příkon (W) 1050 Otáčky (ot./min) 0-930 Max. průměr vrtání: do dřeva / do betonu/ do oceli (mm) 42/32/13 Hmotnost (kg) 5,2</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Kombinované vrtací a sekací kladivo Procraft BH1800 Rychloupínací sklíčidlo SDS-plus, regulace otáček Příkon (W) 1500 Otáčky (ot./min) 0-930 Max. průměr vrtání: do dřeva / do betonu/ do oceli (mm) 42/32/13 Hmotnost (kg) 5,2</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>2165</PRICE>
     <STANDARD_PRICE>2165</STANDARD_PRICE>
@@ -38900,7 +38824,7 @@
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
         <NAME>Příkon</NAME>
-        <VALUE>1050 W</VALUE>
+        <VALUE>1500 W</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Otáčky</NAME>
@@ -39203,8 +39127,8 @@
       <HEIGHT>28.5</HEIGHT>
       <WEIGHT>4.02</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Vibrační čerpadlo Procraft VN-18">https://media.procraft.cz/goods/images/N4qvCnGqf1ukHQfVqCk2J1PSlL7GPNES9gy5l6RH.jpg</IMAGE>
       <IMAGE description="Vibrační čerpadlo Procraft VN-18 2">https://media.procraft.cz/goods/images/TDQ8giwiUlZ5Swj0MurKVMt02y2CyqZPHziZfKrR.jpg</IMAGE>
@@ -40578,8 +40502,8 @@
       <HEIGHT>1.5</HEIGHT>
       <WEIGHT>0.3</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Sada pilových řetězů a lišty S8 (2 řetězy a 1 lišta)">https://media.procraft.cz/goods/images/guxouHhEzxKDhhLmoe848hQ7uKxqelGul3ZG71dm.jpg</IMAGE>
       <IMAGE description="Sada pilových řetězů a lišty S8 (2 řetězy a 1 lišta) 2">https://media.procraft.cz/goods/images/UzWdsD77Lsm5faLpPartwdn01PYBEGk8S2NIIg37.jpg</IMAGE>
@@ -43368,8 +43292,8 @@
       <HEIGHT>29</HEIGHT>
       <WEIGHT>4.11</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Vibrační čerpadlo Procraft VN-72D">https://media.procraft.cz/goods/images/AG2XpUJG3rue6BxJW054FU8f2XLh3umaTj39mqrD.jpg</IMAGE>
       <IMAGE description="Vibrační čerpadlo Procraft VN-72D 2">https://media.procraft.cz/goods/images/uTJHhvEKREUq69sqYtMzzQgc5V2tSw7uVKx4h1bM.jpg</IMAGE>
@@ -44411,7 +44335,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Otáčky</NAME>
-        <VALUE>950 /min</VALUE>
+        <VALUE>0-820 /min</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Max. průměr vrtání: do dřeva / do betonu/ do oceli</NAME>
@@ -45828,8 +45752,8 @@
       <HEIGHT>29</HEIGHT>
       <WEIGHT>7.76</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Pokosová pila Procraft PGS2100">https://media.procraft.cz/goods/images/SykbbCBCxdStuakFEDCS6MMIpcuIQCIohg4uoezS.jpg</IMAGE>
       <IMAGE description="Pokosová pila Procraft PGS2100 2">https://media.procraft.cz/goods/images/86SCwU7b2QuMBi1EnZg7IghhBK8Sa7dVpUbLEB5H.jpg</IMAGE>
@@ -46105,8 +46029,8 @@
       <HEIGHT>23</HEIGHT>
       <WEIGHT>0.291</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Strunová hlava (hliníkový spodek) PROCRAFT MR-4">https://media.procraft.cz/goods/images/XhKEPcAc8ncvDOGaRZ21nP77JlxcZXuNEErUJuVb.jpg</IMAGE>
       <IMAGE description="Strunová hlava (hliníkový spodek) PROCRAFT MR-4 2">https://media.procraft.cz/goods/images/bOAzlidurFBqv8BMGcG23Clxz0BCMTE8msmnn859.jpg</IMAGE>
@@ -47835,7 +47759,6 @@
 &lt;p&gt;&lt;strong&gt;Bezuhl&amp;iacute;kov&amp;yacute; motor (Brushless): &lt;/strong&gt;modern&amp;iacute; motor poskytuje vy&amp;scaron;&amp;scaron;&amp;iacute; v&amp;yacute;kon, stabiln&amp;iacute; chod a dlouhou životnost bez nutnosti čast&amp;eacute; &amp;uacute;držby uhl&amp;iacute;ků. Nab&amp;iacute;z&amp;iacute; niž&amp;scaron;&amp;iacute; zahř&amp;iacute;v&amp;aacute;n&amp;iacute;, del&amp;scaron;&amp;iacute; provoz na jedno nabit&amp;iacute; a vy&amp;scaron;&amp;scaron;&amp;iacute; efektivitu při n&amp;aacute;ročn&amp;eacute; pr&amp;aacute;ci.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;V&amp;yacute;konn&amp;yacute; a tich&amp;yacute;, bezuhl&amp;iacute;kov&amp;yacute; motor:&lt;/strong&gt; S ot&amp;aacute;čkami &lt;strong&gt;až 5000 ot./min &lt;/strong&gt;a robustn&amp;iacute; konstrukc&amp;iacute; zaručuje motor dlouhou a bezprobl&amp;eacute;movou pr&amp;aacute;ci. Jeho tich&amp;yacute; chod přisp&amp;iacute;v&amp;aacute; k př&amp;iacute;jemněj&amp;scaron;&amp;iacute;mu pracovn&amp;iacute;mu prostřed&amp;iacute;.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&amp;Scaron;irok&amp;yacute; z&amp;aacute;běr:&lt;/strong&gt;&amp;nbsp;S pracovn&amp;iacute;m z&amp;aacute;běrem &lt;strong&gt;420 mm&lt;/strong&gt; rychle a efektivně pokryjete i vět&amp;scaron;&amp;iacute; plochy.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Děliteln&amp;aacute; tyč:&amp;nbsp;&lt;/strong&gt;děliteln&amp;aacute; konstrukce usnadňuje transport i skladov&amp;aacute;n&amp;iacute;. Křovinořez lze snadno rozložit bez složit&amp;eacute; demont&amp;aacute;že, což ocen&amp;iacute;te při přepravě v autě nebo při ukl&amp;aacute;d&amp;aacute;n&amp;iacute; mimo sez&amp;oacute;nu.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tři stupně ot&amp;aacute;ček:&lt;/strong&gt;&amp;nbsp;možnost volby ot&amp;aacute;ček&amp;nbsp;&lt;strong&gt;2500/3500/5000 ot./min&lt;/strong&gt; umožňuje přizpůsobit v&amp;yacute;kon konkr&amp;eacute;tn&amp;iacute;mu typu pr&amp;aacute;ce &amp;ndash; od jemn&amp;eacute;ho sečen&amp;iacute; tr&amp;aacute;vy až po hust&amp;scaron;&amp;iacute; porost.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Dva v&amp;yacute;konn&amp;eacute; akumul&amp;aacute;tory:&amp;nbsp;&lt;/strong&gt;Souč&amp;aacute;st&amp;iacute; balen&amp;iacute; jsou dvě &lt;strong&gt;20 V&lt;/strong&gt; &lt;strong&gt;4 Ah&lt;/strong&gt; Li-ion baterie, kter&amp;eacute; zajist&amp;iacute; dostatečnou energii pro del&amp;scaron;&amp;iacute; pr&amp;aacute;ci.&amp;nbsp;&lt;strong&gt;Doba nab&amp;iacute;jen&amp;iacute;:&lt;/strong&gt;&amp;nbsp;Pouh&amp;yacute;ch&amp;nbsp;&lt;strong&gt;2,0-2,5 hodiny na&amp;nbsp;&lt;/strong&gt;jednu baterie.&lt;/p&gt;
 &lt;p&gt;&lt;strong data-start="27" data-end="52"&gt;Provoz na dvě baterie:&lt;/strong&gt;&amp;nbsp;křovinořez je nap&amp;aacute;jen&amp;nbsp;&lt;strong data-start="77" data-end="118"&gt;dvěma &lt;strong&gt;20 V&lt;/strong&gt; Li-ion akumul&amp;aacute;tory současně&lt;/strong&gt;&amp;nbsp;(celkov&amp;eacute; napět&amp;iacute; &lt;strong&gt;40 V&lt;/strong&gt;), což zaji&amp;scaron;ťuje&amp;nbsp;&lt;strong data-start="156" data-end="189"&gt;vy&amp;scaron;&amp;scaron;&amp;iacute; v&amp;yacute;kon&lt;/strong&gt;&amp;nbsp;a efektivněj&amp;scaron;&amp;iacute; sečen&amp;iacute; i v n&amp;aacute;ročněj&amp;scaron;&amp;iacute;ch podm&amp;iacute;nk&amp;aacute;ch.&lt;/p&gt;
@@ -47852,7 +47775,7 @@
 &lt;p&gt;S křovinořezem Procraft ATA-40/2S z&amp;iacute;sk&amp;aacute;te spolehliv&amp;eacute;ho a univerz&amp;aacute;ln&amp;iacute;ho pomocn&amp;iacute;ka, kter&amp;yacute; v&amp;aacute;m umožn&amp;iacute; udržet zahradu v perfektn&amp;iacute;m stavu s minim&amp;aacute;ln&amp;iacute; n&amp;aacute;mahou.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6978880181222</EAN>
-    <SHORT_DESCRIPTION>Bezuhlíkový motor, obouruční rukojeť (řidítka), dělitelná tyč, na dva akumulátory. Regulace otáček Součástí balení: 2 baterie 4Ah, nabíječka, pilový kotouč, strunová hlava, popruh a montážní klíč Pracovní záběr (mm) 420 Průměr struny 2,4 Otáčky,/min: 5000</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Bezuhlíkový motor, obouruční rukojeť (řidítka), na dva akumulátory. Regulace otáček Součástí balení: 2 baterie 4Ah, nabíječka, pilový kotouč, strunová hlava, popruh a montážní klíč Pracovní záběr (mm) 420 Průměr struny 2,4 Otáčky,/min: 5000</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>2974</PRICE>
     <STANDARD_PRICE>2974</STANDARD_PRICE>
@@ -48516,7 +48439,7 @@
     <NAME>Baterie akumulátorová 20V Li-ion, 4000mAh Procraft 20/4</NAME>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934251562</EAN>
-    <SHORT_DESCRIPTION>Baterie akumulátorová Procraft 20/4: LI-ion 20V, 4Ah. Indikátor stavu nabití Ochrana proti přehřátí Ochrana proti nadměrnému vybití. Kompatibilní se všemi stroji 20V.</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Baterie akumulátorová Procraft 20/4: LI-ion 20V, 4Ah. Indikátor stavu nabití Ochrana proti přehřátí Ochrana proti nadměrnému vybití. Kompatibilní s nářadím Procraft 20V.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>784</PRICE>
     <STANDARD_PRICE>784</STANDARD_PRICE>
@@ -50806,33 +50729,7 @@
   <SHOPITEM>
     <CODE>Blade for thickness plan PD2300</CODE>
     <NAME>Nůž k hoblovce Procraft PD2300</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;div class="qMYqUG_convSearchResultHighlightRoot"&gt;
-&lt;div class="" data-turn-id-container="request-6a16c03b-2a94-83eb-ae18-578678f58bed-13" data-is-intersecting="true"&gt;
-&lt;section class="text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;amp;:has([data-writing-block])&amp;gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]" dir="auto" data-turn-id="request-6a16c03b-2a94-83eb-ae18-578678f58bed-13" data-turn-id-container="request-6a16c03b-2a94-83eb-ae18-578678f58bed-13" data-testid="conversation-turn-186" data-turn="assistant"&gt;
-&lt;div class="text-base my-auto mx-auto pb-8 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)"&gt;
-&lt;div class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn" data-conversation-screenshot-content=""&gt;
-&lt;div class="flex max-w-full flex-col gap-4 grow"&gt;
-&lt;div class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;amp;]:mt-1" dir="auto" tabindex="0" data-message-author-role="assistant" data-message-id="c7bdfce7-90de-4629-a08c-855b6fbbe45d" data-message-model-slug="gpt-5-6" data-turn-start-message="true"&gt;
-&lt;div class="flex w-full flex-col gap-1 empty:hidden"&gt;
-&lt;div class="markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling"&gt;
-&lt;p class="PDq2pG_selectionAnchorContainer" data-start="0" data-end="206" data-is-last-node="" data-is-only-node=""&gt;&lt;strong data-start="0" data-end="36" data-is-only-node=""&gt;Nůž k hoblovačce Procraft PD2300&lt;/strong&gt; je n&amp;aacute;hradn&amp;iacute; řezn&amp;yacute; nůž určen&amp;yacute; pro hoblovačku Procraft PD2300. Slouž&amp;iacute; k v&amp;yacute;měně opotřebovan&amp;eacute;ho nebo po&amp;scaron;kozen&amp;eacute;ho nože a zaji&amp;scaron;ťuje přesn&amp;eacute;, čist&amp;eacute; a rovnoměrn&amp;eacute; hoblov&amp;aacute;n&amp;iacute; dřeva.&lt;/p&gt;
-&lt;p class="PDq2pG_selectionAnchorContainer" data-start="0" data-end="206" data-is-last-node="" data-is-only-node=""&gt;V balen&amp;iacute; po &lt;strong&gt;2 kusech.&lt;/strong&gt;&lt;/p&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class="mt-3 w-full empty:hidden has-[&amp;gt;_:empty]:hidden"&gt;
-&lt;div class="text-center"&gt;&amp;nbsp;&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1" data-conversation-screenshot-content=""&gt;
-&lt;div&gt;&amp;nbsp;&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/section&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class="pointer-events-none -mt-px h-px translate-y-(--scroll-root-safe-area-inset-bottom)" aria-hidden="true"&gt;&amp;nbsp;&lt;/div&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;strong&gt;Nůž k hoblovačce Procraft PD2300&lt;/strong&gt; je náhradní řezný nůž určený pro hoblovačku Procraft PD2300.&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Slouží k výměně opotřebovaného nebo poškozeného nože a zajišťuje přesné, čisté a rovnoměrné hoblování dřeva.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;V balení po &lt;strong&gt;2 kusech.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6978880187361</EAN>
     <SHORT_DESCRIPTION>Nůž k hoblovce Procraft PD2300. 2 kus</SHORT_DESCRIPTION>
@@ -51926,8 +51823,8 @@
       <HEIGHT>28</HEIGHT>
       <WEIGHT>10.15</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Bruska stolní dvoukotoučová PROCRAFT PAE1350">https://media.procraft.cz/goods/images/Vzzzp1pQTQA7msDBEpQH1IyZYFgML3FbNWm6uBl8.jpg</IMAGE>
       <IMAGE description="Bruska stolní dvoukotoučová PROCRAFT PAE1350 2">https://media.procraft.cz/goods/images/llQfUCiaYpLJova8yVzDVsg3XizETtgAaweqrimG.jpg</IMAGE>
@@ -52508,7 +52405,7 @@
     <DESCRIPTION>&lt;p&gt;&lt;p&gt;AKU vrtací šroubovák Procraft PA18C je praktický pomocník pro hobby použití všude tam, kde při vrtání a šroubování nechcete být omezováni přívodním kabelem. Šroubovák s možností změny směru otáček pravý/levý chod a točivým momentem &lt;strong&gt;35 Nm&lt;/strong&gt; je vhodný ke šroubování vrutů, matic a šroubů s &lt;span style="color: rgb(0, 0, 0);"&gt;použitím&amp;nbsp;&lt;/span&gt;1/4" nástavců - bitů. Rychloupínací sklíčidlo umožňuje upnutí vrtáků a stopkových nástrojů do průměru &lt;strong&gt;10 mm&lt;/strong&gt;. Šroubování na 1. a vrtání na 2. rychlostní stupeň lze provádět s plynulou regulací otáček Stroj je vybaven integrovaným LED osvětlením pracovní plochy s funkcí dosvitu. Balení karton.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky jsou 2 akumulátory a nabíječka&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622487511</EAN>
-    <SHORT_DESCRIPTION>Součástí balení: 2 baterie 18V 1,5Ah, nabíječka Integrovaná LED svítilna, 2 rychlosti, plynulá regulací otaček Kroutící moment: 32Nm Otáčky: 0-350/0-1200min Použitelný průměr vrtáku: 10mm Hmotnost: 1,1kg</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Součástí balení: 2 baterie 18V 1,5Ah, nabíječka Integrovaná LED svítilna, 2 rychlosti, plynulá regulací otaček Kroutící moment: 32Nm Otáčky: 0-350/0-1200min Použitelný průměr vrtáku: 10mm Hmotnost: 1,7kg</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>945</PRICE>
     <STANDARD_PRICE>945</STANDARD_PRICE>
@@ -52559,7 +52456,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Hmotnost</NAME>
-        <VALUE>2,9 kg</VALUE>
+        <VALUE>1,7 kg</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Max. průměr vrtání dřevo</NAME>
@@ -53196,7 +53093,7 @@
 &lt;p&gt;&lt;strong&gt;Indikátor stavu nabití:&lt;/strong&gt; Integrovaný LED ukazatel umožňuje okamžitou kontrolu kapacity. Jedním stiskem zjistíte stav od 100 % až po 25 % bez nutnosti zapojení do stroje.&lt;/p&gt;
 &lt;p&gt;&lt;strong data-start="904" data-end="925"&gt;Vylepšený design:&lt;/strong&gt; moderní, odolné provedení odpovídající profesionálnímu použití.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ochranné systémy (BMS): &lt;/strong&gt;Baterie obsahuje inteligentní řídicí jednotku, která zajišťuje maximální bezpečnost:&lt;br&gt;Ochrana proti přehřátí&lt;br&gt;Ochrana proti přetížení&lt;br&gt;Ochrana proti nadměrnému vybití&lt;br&gt;Stabilizace napětí během provozu&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kompatibilita:&lt;/strong&gt; Plně kompatibilní se všemi nářadí Procraft &lt;strong&gt;20 V&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kompatibilita:&lt;/strong&gt; Kompatibilní s nářadím Procraft &lt;strong&gt;20 V&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;Baterie akumulátorová &lt;strong&gt;Procraft 20/4 Industrial&lt;/strong&gt; je spolehlivým zdrojem energie pro každého, kdo pracuje s aku nářadím na denní bázi a očekává vysoký výkon, bezpečnost a dlouhou životnost v jednom kompaktním balení.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6978880181277</EAN>
@@ -56918,7 +56815,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Výkon motoru</NAME>
-        <VALUE>2,2 HP</VALUE>
+        <VALUE>1,7 HP</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Objem motoru</NAME>
@@ -58166,7 +58063,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Velikost průzoru filtru</NAME>
-        <VALUE>90x34mm</VALUE>
+        <VALUE>93x43mm</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Stupeň ochrany v zatemněném stavu</NAME>
@@ -60557,11 +60454,11 @@
 &lt;p&gt;&lt;strong&gt;Indik&amp;aacute;tor stavu nabit&amp;iacute;: &lt;/strong&gt;Integrovan&amp;yacute; LED ukazatel umožňuje okamžitou kontrolu kapacity.&amp;nbsp;Jedn&amp;iacute;m stiskem zjist&amp;iacute;te stav od 100 % až po 25 % bez nutnosti zapojen&amp;iacute; do stroje.&lt;/p&gt;
 &lt;p&gt;&lt;strong data-start="0" data-end="34" data-is-only-node=""&gt;Maxim&amp;aacute;ln&amp;iacute; nab&amp;iacute;jec&amp;iacute; v&amp;yacute;kon &lt;strong&gt;80 W&lt;/strong&gt;:&lt;/strong&gt; Akumul&amp;aacute;tor podporuje nab&amp;iacute;jen&amp;iacute; v&amp;yacute;konem až &lt;strong data-start="76" data-end="84"&gt;&lt;strong&gt;80 W&lt;/strong&gt;&lt;/strong&gt;, což umožňuje rychl&amp;eacute; doplněn&amp;iacute; energie při použit&amp;iacute; kompatibiln&amp;iacute; nab&amp;iacute;ječky. Maxim&amp;aacute;ln&amp;iacute; rychlost nab&amp;iacute;jen&amp;iacute; je elektronicky omezena na &lt;strong data-start="214" data-end="222"&gt;&lt;strong&gt;80 W&lt;/strong&gt;&lt;/strong&gt;, což pom&amp;aacute;h&amp;aacute; zajistit bezpečn&amp;yacute; a stabiln&amp;iacute; průběh nab&amp;iacute;jen&amp;iacute; a chr&amp;aacute;nit čl&amp;aacute;nky akumul&amp;aacute;toru.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ochrann&amp;eacute; syst&amp;eacute;my (BMS): &lt;/strong&gt;Baterie obsahuje inteligentn&amp;iacute; ř&amp;iacute;dic&amp;iacute; jednotku, kter&amp;aacute; zaji&amp;scaron;ťuje maxim&amp;aacute;ln&amp;iacute; bezpečnost:&lt;br&gt;Ochrana proti přehř&amp;aacute;t&amp;iacute;&lt;br&gt;Ochrana proti přet&amp;iacute;žen&amp;iacute;&lt;br&gt;Ochrana proti nadměrn&amp;eacute;mu vybit&amp;iacute;&lt;br&gt;Stabilizace napět&amp;iacute; během provozu&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kompatibilita: &lt;/strong&gt;Plně kompatibiln&amp;iacute; se v&amp;scaron;emi stroji Procraft &lt;strong&gt;20 V&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kompatibilita: &lt;/strong&gt;Kompatibiln&amp;iacute; s n&amp;aacute;řad&amp;iacute;m Procraft &lt;strong&gt;20 V&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;Baterie Procraft 20/2 je modern&amp;iacute;, v&amp;yacute;konn&amp;aacute; a univerz&amp;aacute;ln&amp;iacute;.&lt;br&gt;&lt;strong&gt;D&amp;iacute;ky USB-C portu s podporou &lt;strong&gt;32 W&lt;/strong&gt;&lt;/strong&gt;, integrovan&amp;eacute;mu indik&amp;aacute;toru stavu nabit&amp;iacute;, chytr&amp;yacute;m ochrann&amp;yacute;m syst&amp;eacute;mům a ide&amp;aacute;ln&amp;iacute; &lt;strong&gt;2 Ah&lt;/strong&gt; kapacitě je perfektn&amp;iacute; volbou pro v&amp;scaron;echny uživatele &lt;strong&gt;20 V&lt;/strong&gt; n&amp;aacute;řad&amp;iacute; Procraft.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6978880185558</EAN>
-    <SHORT_DESCRIPTION>Baterie akumulátorová Procraft 20/2C: LI-ion 20V, 2Ah s type C portem pro snadné nabíjení. Indikátor stavu nabití. Ochrana proti přehřátí. Ochrana proti nadměrnému vybití. Kompatibilní se všemi stroji 20V.</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Baterie akumulátorová Procraft 20/2C: LI-ion 20V, 2Ah s type C portem pro snadné nabíjení. Indikátor stavu nabití. Ochrana proti přehřátí. Ochrana proti nadměrnému vybití. Kompatibilní s nářadím Procraft 20V.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>496</PRICE>
     <STANDARD_PRICE>496</STANDARD_PRICE>
@@ -62372,7 +62269,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický tlak LpA</NAME>
-        <VALUE>77 dB(A)</VALUE>
+        <VALUE>81,6 dB(A)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický výkon LwA</NAME>
@@ -62540,136 +62437,6 @@
       <INFORMATION_PARAMETER>
         <NAME>Délka</NAME>
         <VALUE>11,5 cm</VALUE>
-      </INFORMATION_PARAMETER>
-    </INFORMATION_PARAMETERS>
-    <VISIBILITY>visible</VISIBILITY>
-    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <CODE>SPWA220/CD125x1.0b</CODE>
-    <NAME>Aku úhlová bruska Procraft PWA220 + 10x řezný kotouč CD125x1.0</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;&lt;strong&gt;Bruska &amp;uacute;hlov&amp;aacute; Procraft PWA220 + 10x řezn&amp;yacute; kotouč CD125x1.0&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;&amp;Uacute;hlov&amp;aacute; bruska Procraft PWA220&lt;/strong&gt; je modern&amp;iacute; n&amp;aacute;řad&amp;iacute;, kter&amp;eacute; kombinuje v&amp;yacute;kon, mobilitu a ergonomii. Navržena pro profesion&amp;aacute;ln&amp;iacute; i dom&amp;aacute;c&amp;iacute; použit&amp;iacute;, bruska je ide&amp;aacute;ln&amp;iacute;m ře&amp;scaron;en&amp;iacute;m pro řez&amp;aacute;n&amp;iacute;, brou&amp;scaron;en&amp;iacute; i le&amp;scaron;těn&amp;iacute; &amp;scaron;irok&amp;eacute; &amp;scaron;k&amp;aacute;ly materi&amp;aacute;lů, jako jsou kov, k&amp;aacute;men či dřevo. D&amp;iacute;ky nap&amp;aacute;jen&amp;iacute; z akumul&amp;aacute;toru umožňuje pr&amp;aacute;ci bez omezen&amp;iacute; př&amp;iacute;vodn&amp;iacute;m kabelem, což je v&amp;yacute;hodn&amp;eacute; zejm&amp;eacute;na na m&amp;iacute;stech bez př&amp;iacute;stupu k elektrick&amp;eacute; s&amp;iacute;ti.&lt;/p&gt;
-&lt;h3&gt;&lt;strong&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/strong&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Bezuhl&amp;iacute;kov&amp;yacute; motor. &lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Bruska je vybavena bezuhl&amp;iacute;kov&amp;yacute;m motorem, kter&amp;yacute; nab&amp;iacute;z&amp;iacute; vy&amp;scaron;&amp;scaron;&amp;iacute; v&amp;yacute;kon, del&amp;scaron;&amp;iacute; životnost a niž&amp;scaron;&amp;iacute; n&amp;aacute;roky na &amp;uacute;držbu. Tento motor je efektivněj&amp;scaron;&amp;iacute; než tradičn&amp;iacute; kart&amp;aacute;čov&amp;eacute; motory a snižuje spotřebu energie, což prodlužuje dobu provozu na jedno nabit&amp;iacute;.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Regulace ot&amp;aacute;ček ve 3 rychlostech.&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Regulace ot&amp;aacute;ček umožňuje přizpůsoben&amp;iacute; rychlosti (3500, 6000 a 8500 ot/min) podle typu materi&amp;aacute;lu a povahy pr&amp;aacute;ce. Niž&amp;scaron;&amp;iacute; ot&amp;aacute;čky jsou vhodn&amp;eacute; pro jemněj&amp;scaron;&amp;iacute; pr&amp;aacute;ce a le&amp;scaron;těn&amp;iacute;, zat&amp;iacute;mco vy&amp;scaron;&amp;scaron;&amp;iacute; ot&amp;aacute;čky zajist&amp;iacute; rychl&amp;eacute; a přesn&amp;eacute; řez&amp;aacute;n&amp;iacute; nebo brou&amp;scaron;en&amp;iacute; tvrd&amp;scaron;&amp;iacute;ch materi&amp;aacute;lů.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Ergonomick&amp;aacute; konstrukce&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Bruska je navržena s ohledem na komfort a snadn&amp;eacute; ovl&amp;aacute;d&amp;aacute;n&amp;iacute;. D&amp;iacute;ky n&amp;iacute;zk&amp;eacute; hmotnosti a kompaktn&amp;iacute;m rozměrům je ide&amp;aacute;ln&amp;iacute; pro pr&amp;aacute;ci ve st&amp;iacute;sněn&amp;yacute;ch prostorech nebo ve v&amp;yacute;&amp;scaron;k&amp;aacute;ch. Př&amp;iacute;davnou rukojeť lze namontovat ve třech různ&amp;yacute;ch poloh&amp;aacute;ch, což zaručuje optim&amp;aacute;ln&amp;iacute; kontrolu nad strojem při jak&amp;eacute;koli operaci.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Prachov&amp;yacute; filtr a robustn&amp;iacute; konstrukce&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Prachov&amp;yacute; ventilačn&amp;iacute; filtr chr&amp;aacute;n&amp;iacute; motor a prodlužuje jeho životnost. Kromě toho jsou up&amp;iacute;nac&amp;iacute; matice vyrobeny z různ&amp;yacute;ch slitin, což eliminuje riziko zaseknut&amp;iacute; při v&amp;yacute;měně kotouče.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Bruska &amp;uacute;hlov&amp;aacute; Procraft PWA220&lt;/li&gt;
-&lt;li&gt;Baterie &lt;strong&gt;20 V&lt;/strong&gt; &lt;strong&gt;4 Ah&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;Nab&amp;iacute;ječka &lt;strong&gt;20 V&lt;/strong&gt; &lt;strong&gt;40 W&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;Mont&amp;aacute;žn&amp;iacute; kl&amp;iacute;č&lt;/li&gt;
-&lt;li&gt;Transportn&amp;iacute; plastov&amp;yacute; kufr&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;10x řezn&amp;eacute; kotouče Procraft CD125x1.0&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;Řezn&amp;eacute; kotouče Procraft CD125x1.0:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Maxim&amp;aacute;ln&amp;iacute; přesnost řezu&lt;/strong&gt; s minim&amp;aacute;ln&amp;iacute;m otřepem a jiskřen&amp;iacute;m&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Průměr:&lt;/strong&gt; &lt;strong&gt;125 mm&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Tlou&amp;scaron;ťka:&lt;/strong&gt; &lt;strong&gt;1,0 mm&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Průměr otvoru:&lt;/strong&gt; &lt;strong&gt;22,23 mm&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Maxim&amp;aacute;ln&amp;iacute; ot&amp;aacute;čky:&lt;/strong&gt; 12200 ot/min&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Maxim&amp;aacute;ln&amp;iacute; pracovn&amp;iacute; rychlost:&lt;/strong&gt; 80 m/s&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt;V&amp;yacute;hody:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Mobilita&lt;/strong&gt; &amp;ndash; ide&amp;aacute;ln&amp;iacute; pro pr&amp;aacute;ci na stavb&amp;aacute;ch nebo v d&amp;iacute;ln&amp;aacute;ch bez př&amp;iacute;stupu k elektřině.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Univerz&amp;aacute;lnost&lt;/strong&gt; &amp;ndash; vhodn&amp;aacute; pro různ&amp;eacute; druhy materi&amp;aacute;lů a aplikac&amp;iacute;.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Odolnost&lt;/strong&gt; &amp;ndash; robustn&amp;iacute; konstrukce a kvalitn&amp;iacute; komponenty zaji&amp;scaron;ťuj&amp;iacute; dlouhou životnost stroje.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&amp;Uacute;hlov&amp;aacute; bruska Procraft PWA220 je spolehliv&amp;yacute; stroj, kter&amp;yacute; spln&amp;iacute; oček&amp;aacute;v&amp;aacute;n&amp;iacute; i n&amp;aacute;ročněj&amp;scaron;&amp;iacute;ch uživatelů. S touto bruskou budete m&amp;iacute;t vždy po ruce v&amp;yacute;konn&amp;eacute;ho pomocn&amp;iacute;ka pro rychl&amp;eacute; a přesn&amp;eacute; v&amp;yacute;sledky.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Procraft</MANUFACTURER>
-    <EAN>6977694794888</EAN>
-    <SHORT_DESCRIPTION>Bruska úhlová Procraft PWA220 s bezuhlíkovým motorem, regulací otáček (3500/6000/8500 ot/min) a průměrem kotouče 125 mm. V balení: baterie 20V 4Ah, nabíječka, kufr a 10x řezné kotouče CD125x1.0. Výkonný a lehký stroj pro řezání, broušení a leštění.</SHORT_DESCRIPTION>
-    <CURRENCY>CZK</CURRENCY>
-    <PRICE>1893</PRICE>
-    <STANDARD_PRICE>1893</STANDARD_PRICE>
-    <PURCHASE_PRICE>1451.10</PURCHASE_PRICE>
-    <VAT>21</VAT>
-    <CATEGORIES>
-      <CATEGORY>Nezařazeno</CATEGORY>
-    </CATEGORIES>
-    <LOGISTIC>
-      <DEPTH>38</DEPTH>
-      <WIDTH>10</WIDTH>
-      <HEIGHT>29.5</HEIGHT>
-      <WEIGHT>3.9</WEIGHT>
-    </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
-    <IMAGES>
-      <IMAGE description="Aku úhlová bruska Procraft PWA220 + 10x řezný kotouč CD125x1.0">https://media.procraft.cz/goods/images/5bClI1NFj0VmuP0vyygo7JPIWtUcTej9K1Kd2NtL.jpg</IMAGE>
-      <IMAGE description="Aku úhlová bruska Procraft PWA220 + 10x řezný kotouč CD125x1.0 2">https://media.procraft.cz/goods/images/xYUGN2t9BMI5X8fMZfRJuzWXyEISbuQKLvXV4lCD.jpg</IMAGE>
-      <IMAGE description="Aku úhlová bruska Procraft PWA220 + 10x řezný kotouč CD125x1.0 3">https://media.procraft.cz/goods/images/CRM4V9TKgIKSt44fc7rK6MhdRUFxdHhnsimQh4DM.jpg</IMAGE>
-      <IMAGE description="Aku úhlová bruska Procraft PWA220 + 10x řezný kotouč CD125x1.0 4">https://media.procraft.cz/goods/images/ogx9ly6ofixgKhgX1mWmYOtybsyvsrqZa6tOgkzr.jpg</IMAGE>
-      <IMAGE description="Aku úhlová bruska Procraft PWA220 + 10x řezný kotouč CD125x1.0 5">https://media.procraft.cz/goods/images/r2BOdD9V9fBXmGuOWpIwsegBJj0tpSB8Iid7zxmV.jpg</IMAGE>
-      <IMAGE description="Aku úhlová bruska Procraft PWA220 + 10x řezný kotouč CD125x1.0 6">https://media.procraft.cz/goods/images/LVT5XH3hJBsbAZ2MEDYqIt3y5zN3GLxxbDbwUBWv.jpg</IMAGE>
-      <IMAGE description="Aku úhlová bruska Procraft PWA220 + 10x řezný kotouč CD125x1.0 7">https://media.procraft.cz/goods/images/hhH9hIDp9742cTZaEvoGG4ph22lb7EtJ5jG7aHZP.jpg</IMAGE>
-      <IMAGE description="Aku úhlová bruska Procraft PWA220 + 10x řezný kotouč CD125x1.0 8">https://media.procraft.cz/goods/images/SYQkg8hjJwPW0ty9cxvamQrTcq75ruq6Y7YU4uAL.jpg</IMAGE>
-      <IMAGE description="Aku úhlová bruska Procraft PWA220 + 10x řezný kotouč CD125x1.0 9">https://media.procraft.cz/goods/images/ToNRCTwoZ2IZ0CW7wCheMkBil6SfzERIsBoT5dw9.jpg</IMAGE>
-    </IMAGES>
-    <INFORMATION_PARAMETERS>
-      <INFORMATION_PARAMETER>
-        <NAME>Napětí akumulátoru</NAME>
-        <VALUE>20 V</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Otáčky</NAME>
-        <VALUE>3500/6000/8000 /min</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Průměr kotouče</NAME>
-        <VALUE>125 mm</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Závit vřetena</NAME>
-        <VALUE>M14</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Hmotnost</NAME>
-        <VALUE>1,25 kg</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Typ baterie</NAME>
-        <VALUE>LI-ion</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Kapacita akumulátoru</NAME>
-        <VALUE>4 Ah</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Typ</NAME>
-        <VALUE>Sada</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Stupeň krytí</NAME>
-        <VALUE>IPX0</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Šířka</NAME>
-        <VALUE>10 cm</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Výška</NAME>
-        <VALUE>29,5 cm</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Délka</NAME>
-        <VALUE>38 cm</VALUE>
       </INFORMATION_PARAMETER>
     </INFORMATION_PARAMETERS>
     <VISIBILITY>visible</VISIBILITY>
@@ -63639,7 +63406,7 @@
     <DESCRIPTION>&lt;p&gt;&lt;p&gt;Kombinované kladivo Procraft BH1600M SDS Max je určeno k práci se stavebními materiály jako jsou cihly, beton nebo kámen. &lt;span style="color: rgb(0, 0, 0);"&gt;Dvě přepínatelné funkce umožňuje všestranné využití kladiva: vrtání s příklepem, sekací funkce.&lt;/span&gt; Regulace otáček a příklepů umožňuje nastavení optimálních parametrů při práci s různými materiály. Protože kladivo má rukojeť tvaru „D“, chrání vaši ruku před zraněním a zajišťuje pohodlné držení. Jako příslušenství lze použít SDS příklepové vrtáky do betonu, ploché - špičaté nebo tvarované sekáče na stavební materiály, hadovité (spitálové) vrtáky a dláta do dřeva. Balení karton.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je špičatý sekáč, tuba na mazivo vrták a přepravní kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934250435</EAN>
-    <SHORT_DESCRIPTION>Součástí balení: uhlíkové kartáče, přídavná rukojeť Rychloupínací sklíčidlo SDS-MAX, regulace otáček Příkon (W) 1600 Otáčky (ot./min) 0-850 Síla jednotlivého úderů (J) 9 Počet příklepů (min.-1) 0-5500 Hmotnost (kg) 7,2</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Součástí balení: uhlíkové kartáče, přídavná rukojeť Rychloupínací sklíčidlo SDS-MAX, regulace otáček Příkon (W) 1600 Otáčky (ot./min) 0-850 Síla jednotlivého úderů (J) 9 Počet příklepů (min.-1) 0-5500 Hmotnost (kg) 7,3</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>3554</PRICE>
     <STANDARD_PRICE>3554</STANDARD_PRICE>
@@ -63705,7 +63472,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Hmotnost</NAME>
-        <VALUE>11,65 kg</VALUE>
+        <VALUE>7,3 kg</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Šířka</NAME>
@@ -77344,8 +77111,8 @@
       <HEIGHT>30</HEIGHT>
       <WEIGHT>3.75</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Vibrační čerpadlo Procraft VN-18 sada s hadicí 3/4&quot;">https://media.procraft.cz/goods/images/7ycExThDlOXCsph5O72yKdxDTFeHaHwAyL2e9kio.jpg</IMAGE>
       <IMAGE description="Vibrační čerpadlo Procraft VN-18 sada s hadicí 3/4&quot; 2">https://media.procraft.cz/goods/images/lhnxQFAmXBiNdfyBffjxYyWMY6FVdy3RxUzCYSHl.jpg</IMAGE>
@@ -80249,8 +80016,8 @@
       <HEIGHT>34</HEIGHT>
       <WEIGHT>10.8</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Nabíječka autobaterií se startovacím zdrojem Procraft PZ280A">https://media.procraft.cz/goods/images/bYI2qlwBdPsPVCKXXNW1yRHEdHvw1MJcny5Is1Lk.jpg</IMAGE>
       <IMAGE description="Nabíječka autobaterií se startovacím zdrojem Procraft PZ280A 2">https://media.procraft.cz/goods/images/eDWZKgtNKQO0wa76qgDkMKOCckhy04uBshXgxSKN.jpg</IMAGE>
@@ -80298,8 +80065,8 @@
       <HEIGHT>11</HEIGHT>
       <WEIGHT>2.73</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Bruska úhlová Procraft PW2700, 125mm">https://media.procraft.cz/goods/images/j3raaXycdbbOVXPRN530EiT2SG5MkYqNSSpGLBJz.jpg</IMAGE>
       <IMAGE description="Bruska úhlová Procraft PW2700, 125mm 2">https://media.procraft.cz/goods/images/wTBl9x466X5qlCAonjYWr2pcwluZkgqmmioRxdSz.jpg</IMAGE>
