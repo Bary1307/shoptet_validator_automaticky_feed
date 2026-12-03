@@ -765,6 +765,7 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
 
     n_price_missing = n_img = n_marketing = n_technical = n_size = n_video = n_video_skipped = 0
     n_measure_params = 0
+    n_av_rule = 0
     measures_resolved = resolve_measures(profile)
     measure_found = {k: 0 for k in MEASURE_KEYS}
 
@@ -853,6 +854,17 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
                 if target in measure_vals:
                     etree.SubElement(logistic, target).text = fmt_measure(target, measure_vals[target]["value"])
                     measure_found[target] += 1
+
+        # dostupnost a nákup do mínusu podle stavu u dodavatele (např. availability 1/0)
+        av_rules = (profile.get("availability") or {}).get("rules") or {}
+        if av_rules.get("source"):
+            rule = availability_rule_for(gtext_deep(src, av_rules["source"]), av_rules)
+            if rule:
+                n_av_rule += 1
+                if rule.get("negative") in ("0", "1"):
+                    etree.SubElement(item, "NEGATIVE_AMOUNT").text = rule["negative"]
+                if (rule.get("out_of_stock") or "").strip():
+                    etree.SubElement(item, "AVAILABILITY_OUT_OF_STOCK").text = rule["out_of_stock"].strip()
 
         # obrázky
         icfg = profile["images"]
@@ -1086,6 +1098,8 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
             total = len(shop.findall("SHOPITEM"))
             log.append("📏 Hmotnost a rozměry nalezeny u: " + ", ".join(f"{MEASURE_LABELS[k]} {measure_found[k]}/{total}" for k in cfgd)
                        + (f"; {n_measure_params} hodnot doplněno i do INFORMATION_PARAMETERS." if n_measure_params else "."))
+    if n_av_rule:
+        log.append(f"📦 Pravidla dostupnosti podle dodavatele použita u {n_av_rule} produktů.")
     apply_text_tools(shop, profile)
     return shop, log
 
@@ -1107,26 +1121,63 @@ OUT_OF_STOCK_OPTIONS = [
     "Produkt již není v prodeji",
     "Předprodej",
     "Na dotaz",
-]
+    "Momentálně nedostupné",
+    "Objednáno",
+    "na objednávku",
+]  # předdefinované a vlastní dostupnosti na e-shopu naradibartos.cz (seznam z Shoptet API)
+
+
+def norm_av_value(v):
+    v = (v or "").strip().lower()
+    try:
+        f = float(v.replace(",", "."))
+        return f"{f:g}"
+    except ValueError:
+        return v
+
+
+def availability_rule_for(raw_value, rules):
+    """Pravidlo dostupnosti pro hodnotu ze zdrojového pole dodavatele (např. availability = 1/0).
+    rules = {"source": tag, "map": [{"value": "1", "negative": "1"|"0"|"", "out_of_stock": text}], "default": {...}}"""
+    if not rules or not rules.get("source"):
+        return None
+    key = norm_av_value(raw_value)
+    for r in rules.get("map") or []:
+        if norm_av_value(r.get("value")) == key:
+            return r
+    d = rules.get("default")
+    return d if d and (d.get("negative") or d.get("out_of_stock")) else None
+
+
+def feed_value_counts(root, profile, source, limit=40):
+    """Různé hodnoty zdrojového pole a jejich počty (pro nastavení pravidel dostupnosti)."""
+    counts = {}
+    for it in product_items(root, profile):
+        v = (gtext_deep(it, source) or "").strip()
+        counts[v] = counts.get(v, 0) + 1
+    return dict(sorted(counts.items(), key=lambda x: -x[1])[:limit])
 
 
 def apply_availability(shop_root, cfg):
     """Hromadně nastaví text dostupnosti skladem/nedostupné pro všechny produkty."""
     if not cfg or not (cfg.get("enabled") or cfg.get("negative_amount")):
         return shop_root
+    keep_rules = bool((cfg.get("rules") or {}).get("source"))  # hodnoty podle pravidel dodavatele se nepřepisují
     in_stock = (cfg.get("in_stock") or "").strip() if cfg.get("enabled") else ""
     out_of_stock = (cfg.get("out_of_stock") or "").strip() if cfg.get("enabled") else ""
     for item in shop_root.xpath("./*[local-name()='SHOPITEM']"):
         if cfg.get("negative_amount"):
             # Shoptet (export z e-shopu): NEGATIVE_AMOUNT je přímo pod SHOPITEM, 1 = nákup do mínusu povolen
             el = item.xpath("./*[local-name()='NEGATIVE_AMOUNT']")
-            (el[0] if el else etree.SubElement(item, "NEGATIVE_AMOUNT")).text = "1"
+            if not (el and keep_rules):
+                (el[0] if el else etree.SubElement(item, "NEGATIVE_AMOUNT")).text = "1"
         if in_stock:
             el = item.xpath("./*[local-name()='AVAILABILITY_IN_STOCK']")
             (el[0] if el else etree.SubElement(item, "AVAILABILITY_IN_STOCK")).text = in_stock
         if out_of_stock:
             el = item.xpath("./*[local-name()='AVAILABILITY_OUT_OF_STOCK']")
-            (el[0] if el else etree.SubElement(item, "AVAILABILITY_OUT_OF_STOCK")).text = out_of_stock
+            if not (el and keep_rules):
+                (el[0] if el else etree.SubElement(item, "AVAILABILITY_OUT_OF_STOCK")).text = out_of_stock
     return shop_root
 
 

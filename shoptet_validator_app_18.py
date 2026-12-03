@@ -1049,6 +1049,40 @@ elif step == 4:
                     "Text, když NENÍ skladem (AVAILABILITY_OUT_OF_STOCK) - musí být jedna z předdefinovaných Shoptet hodnot",
                     OUT_OF_STOCK_OPTIONS, index=idx,
                 )
+        st.markdown("**Podle stavu u dodavatele**")
+        st.caption("Pole dodavatele (např. `availability` s hodnotami 1/0) určí pro každý produkt, jestli jde nakupovat "
+                   "do mínusu a jaká dostupnost se zobrazí, když ho nemáš na svém skladě. Hodnoty z pravidel mají "
+                   "přednost před hromadným nastavením výše.")
+        rules = av.get("rules") or {}
+        root_av = ss.raw_root
+        av_tags = ["-- bez pravidel --"] + (aggregate_descendant_tags(
+            root_av.xpath(f"//*[local-name()='{prof['item_tag']}']")) if root_av is not None and prof.get("item_tag") else [])
+        cur_src = rules.get("source", "")
+        src_sel = st.selectbox("Pole dodavatele se stavem skladu", av_tags,
+                               index=av_tags.index(cur_src) if cur_src in av_tags else 0, key="avr_src")
+        if src_sel == "-- bez pravidel --":
+            av.pop("rules", None)
+        else:
+            counts = feed_value_counts(root_av, prof, src_sel)
+            saved = {norm_av_value(r.get("value")): r for r in rules.get("map", [])} if rules.get("source") == src_sel else {}
+            neg_opts = {"": "neměnit", "1": "ANO - nakupovat do mínusu", "0": "NE - nenakupovat do mínusu"}
+            txt_opts = [""] + OUT_OF_STOCK_OPTIONS
+            st.caption("Dostupnost se zobrazí, když produkt není skladem u tebe (AVAILABILITY_OUT_OF_STOCK).")
+            new_map = []
+            h0, h1, h2, h3 = st.columns([2, 3, 3, 1])
+            h0.markdown("**Hodnota ve feedu**"); h1.markdown("**Nákup do mínusu**"); h2.markdown("**Dostupnost**")
+            for i, (val, cnt) in enumerate(counts.items()):
+                prev = saved.get(norm_av_value(val), {})
+                c0, c1, c2, c3 = st.columns([2, 3, 3, 1])
+                c0.write(f"`{val if val else '(prázdné)'}`")
+                neg = c1.selectbox("Nákup do mínusu", list(neg_opts), index=list(neg_opts).index(prev.get("negative", "")) if prev.get("negative", "") in neg_opts else 0,
+                                   format_func=neg_opts.get, key=f"avr_neg_{i}_{val}", label_visibility="collapsed")
+                cur_t = prev.get("out_of_stock", "")
+                txt = c2.selectbox("Dostupnost", txt_opts, index=txt_opts.index(cur_t) if cur_t in txt_opts else 0,
+                                   format_func=lambda x: x or "neměnit", key=f"avr_txt_{i}_{val}", label_visibility="collapsed")
+                c3.caption(f"{cnt}×")
+                new_map.append({"value": val, "negative": neg, "out_of_stock": txt})
+            av["rules"] = {"source": src_sel, "map": new_map, "default": rules.get("default") or {}}
         prof["availability"] = av
 
     render_live_preview()
