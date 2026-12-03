@@ -1032,7 +1032,11 @@ elif step == 4:
     with st.expander("📦 Viditelnost zásoby (dostupnost)", expanded=False):
         st.caption("Aplikuje se hromadně na všechny produkty.")
         av = prof.get("availability", {"enabled": False, "in_stock": "Skladem", "out_of_stock": "2-3 dny"})
-        av["enabled"] = st.checkbox("Nastavit dostupnost hromadně", value=av.get("enabled", False))
+        av["negative_amount"] = st.checkbox(
+            "Povolit nákup do mínusu (NEGATIVE_AMOUNT = 1 u všech produktů)", value=bool(av.get("negative_amount", False)),
+            help="Zákazník může objednat i produkt, který není skladem. Funguje jen při zapnutém skladovém hospodářství "
+                 "v Shoptetu. Hodnota 1 = ano.")
+        av["enabled"] = st.checkbox("Nastavit text dostupnosti hromadně", value=av.get("enabled", False))
         if av["enabled"]:
             c1, c2 = st.columns(2)
             with c1:

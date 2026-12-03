@@ -1112,11 +1112,15 @@ OUT_OF_STOCK_OPTIONS = [
 
 def apply_availability(shop_root, cfg):
     """Hromadně nastaví text dostupnosti skladem/nedostupné pro všechny produkty."""
-    if not cfg or not cfg.get("enabled"):
+    if not cfg or not (cfg.get("enabled") or cfg.get("negative_amount")):
         return shop_root
-    in_stock = (cfg.get("in_stock") or "").strip()
-    out_of_stock = (cfg.get("out_of_stock") or "").strip()
+    in_stock = (cfg.get("in_stock") or "").strip() if cfg.get("enabled") else ""
+    out_of_stock = (cfg.get("out_of_stock") or "").strip() if cfg.get("enabled") else ""
     for item in shop_root.xpath("./*[local-name()='SHOPITEM']"):
+        if cfg.get("negative_amount"):
+            # Shoptet (export z e-shopu): NEGATIVE_AMOUNT je přímo pod SHOPITEM, 1 = nákup do mínusu povolen
+            el = item.xpath("./*[local-name()='NEGATIVE_AMOUNT']")
+            (el[0] if el else etree.SubElement(item, "NEGATIVE_AMOUNT")).text = "1"
         if in_stock:
             el = item.xpath("./*[local-name()='AVAILABILITY_IN_STOCK']")
             (el[0] if el else etree.SubElement(item, "AVAILABILITY_IN_STOCK")).text = in_stock
