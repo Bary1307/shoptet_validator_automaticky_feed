@@ -1030,7 +1030,7 @@
 &lt;p&gt;&lt;strong&gt;Použit&amp;iacute;:&lt;/strong&gt; Tento řetěz je ide&amp;aacute;ln&amp;iacute; pro řez&amp;aacute;n&amp;iacute; dřeva, větv&amp;iacute; a jin&amp;yacute;ch materi&amp;aacute;lů, kde je vyžadov&amp;aacute;na vysok&amp;aacute; přesnost a efektivita. Jeho robustn&amp;iacute; konstrukce a spolehliv&amp;eacute; vlastnosti čin&amp;iacute; tento pilov&amp;yacute; řetěz nepostradateln&amp;yacute;m doplňkem pro profesion&amp;aacute;ln&amp;iacute; i dom&amp;aacute;c&amp;iacute; uživatele, kteř&amp;iacute; chtěj&amp;iacute; dos&amp;aacute;hnout nejlep&amp;scaron;&amp;iacute;ch v&amp;yacute;sledků při pr&amp;aacute;ci se dřevem.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6978880185152</EAN>
-    <SHORT_DESCRIPTION>Pilový řetěz Procraft L.1/4.62 pro 12" lišty a rozteč 1/4". Ideální pro řezání. Obsahuje 62 článků, šířku drážky 0,43 mm. Vysoce odolný a efektivní. Pro PKA33</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Pilový řetěz Procraft L.1/4.62 pro 12" lišty a rozteč 1/4". Ideální pro řezání. Obsahuje 62 článků, šířku drážky 1,1 mm. Vysoce odolný a efektivní. Pro PKA33</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>173</PRICE>
     <STANDARD_PRICE>173</STANDARD_PRICE>
@@ -15963,7 +15963,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>52</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>7.58</WEIGHT>
+      <WEIGHT>7.57</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -17495,7 +17495,7 @@
       <DEPTH>150</DEPTH>
       <WIDTH>18</WIDTH>
       <HEIGHT>42</HEIGHT>
-      <WEIGHT>5.29</WEIGHT>
+      <WEIGHT>5.285</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -28751,7 +28751,7 @@
       <DEPTH>23</DEPTH>
       <WIDTH>42</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>3.98</WEIGHT>
+      <WEIGHT>3.97</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -33487,7 +33487,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>103</WIDTH>
       <HEIGHT>106</HEIGHT>
-      <WEIGHT>62.898</WEIGHT>
+      <WEIGHT>62.9</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -43695,7 +43695,7 @@
       <DEPTH>36.5</DEPTH>
       <WIDTH>19</WIDTH>
       <HEIGHT>65.5</HEIGHT>
-      <WEIGHT>3.614</WEIGHT>
+      <WEIGHT>3.824</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
@@ -55019,8 +55019,8 @@
       <HEIGHT>18</HEIGHT>
       <WEIGHT>2.82</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Aku válcová (satinovací) bruska Procraft Industrial BM100A (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/zWdirrws2wwqftKTosTvl4ZBazRpM9TFFcdQLD1D.jpg</IMAGE>
       <IMAGE description="Aku válcová (satinovací) bruska Procraft Industrial BM100A (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/BniAMPRi8lJUTYYl1WRYt88bvkyCPwi2dV8xsOdE.jpg</IMAGE>
@@ -55324,8 +55324,8 @@
       <HEIGHT>23</HEIGHT>
       <WEIGHT>1.35</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Aku fukar Procraft PB24 (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/o9BIGxs4uzn3pogfrrouweQxxD0nUuYUi8UcnlSc.jpg</IMAGE>
       <IMAGE description="Aku fukar Procraft PB24 (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/C4on3IsSS1CLXWiOdDShbRqUTUOuxK38rLe9eE08.jpg</IMAGE>
