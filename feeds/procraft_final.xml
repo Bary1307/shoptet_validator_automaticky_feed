@@ -7826,8 +7826,8 @@
       <HEIGHT>64</HEIGHT>
       <WEIGHT>19.65</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Nabíječka autobaterií se startovacím zdrojem Procraft PZ550A">https://media.procraft.cz/goods/images/Et5nps6Um8g3ruUA53KdLc11ljuNrEFX5Fa3KU91.jpg</IMAGE>
       <IMAGE description="Nabíječka autobaterií se startovacím zdrojem Procraft PZ550A 2">https://media.procraft.cz/goods/images/2bUQbGeab0hVPV7oxJ5awx5GwWSFdqPaxUl9wsKs.jpg</IMAGE>
@@ -16065,7 +16065,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>52</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>7.58</WEIGHT>
+      <WEIGHT>7.57</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -17597,7 +17597,7 @@
       <DEPTH>150</DEPTH>
       <WIDTH>18</WIDTH>
       <HEIGHT>42</HEIGHT>
-      <WEIGHT>5.29</WEIGHT>
+      <WEIGHT>5.285</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
@@ -22641,7 +22641,7 @@
       <DEPTH>33</DEPTH>
       <WIDTH>44</WIDTH>
       <HEIGHT>15</HEIGHT>
-      <WEIGHT>5.173</WEIGHT>
+      <WEIGHT>4.8</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -28955,7 +28955,7 @@
       <DEPTH>23</DEPTH>
       <WIDTH>42</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>3.98</WEIGHT>
+      <WEIGHT>3.97</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -33691,7 +33691,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>103</WIDTH>
       <HEIGHT>106</HEIGHT>
-      <WEIGHT>62.898</WEIGHT>
+      <WEIGHT>62.9</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -34794,8 +34794,8 @@
       <HEIGHT>10</HEIGHT>
       <WEIGHT>2.4</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Bruska úhlová Procraft PW1050 + 10x řezný kotouč, 2x lamelový">https://media.procraft.cz/goods/images/5vzU7IZlNoVMd5pqExFwI1m49ER9CNpr1TDWQ7dg.jpg</IMAGE>
       <IMAGE description="Bruska úhlová Procraft PW1050 + 10x řezný kotouč, 2x lamelový 2">https://media.procraft.cz/goods/images/S68iTic9tdazmxXRdsIAj34RP6xVvveO4h3qhBFt.jpg</IMAGE>
@@ -37416,7 +37416,7 @@
       <DEPTH>53</DEPTH>
       <WIDTH>49</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>6.89</WEIGHT>
+      <WEIGHT>6.885</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
