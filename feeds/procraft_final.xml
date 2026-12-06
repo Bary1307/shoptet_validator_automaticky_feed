@@ -246,8 +246,8 @@
       <HEIGHT>27</HEIGHT>
       <WEIGHT>0.83</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Kukla svářečská samostmívací Procraft SHP100-90">https://media.procraft.cz/goods/images/4cIwE6xPM8uIz3HK5uYlbpBJgezqBNaMsYYke1NJ.jpg</IMAGE>
       <IMAGE description="Kukla svářečská samostmívací Procraft SHP100-90 2">https://media.procraft.cz/goods/images/k4zKSgi0yTHM8mwqEsPEK3rjvReUu1qsz7WgGkD9.jpg</IMAGE>
