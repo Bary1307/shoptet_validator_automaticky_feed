@@ -33527,7 +33527,7 @@
       <DEPTH>31</DEPTH>
       <WIDTH>52</WIDTH>
       <HEIGHT>39</HEIGHT>
-      <WEIGHT>9.01</WEIGHT>
+      <WEIGHT>9.025</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
@@ -33691,7 +33691,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>103</WIDTH>
       <HEIGHT>106</HEIGHT>
-      <WEIGHT>62.898</WEIGHT>
+      <WEIGHT>62.9</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -38951,6 +38951,13 @@
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <IMAGES>
+      <IMAGE description="Nabíjecí LED čelovka Procraft LL12">https://media.procraft.cz/goods/images/51sulqCG0qWIgFI8aJ8yCSbvAThtoEYYqypSrRgU.jpg</IMAGE>
+      <IMAGE description="Nabíjecí LED čelovka Procraft LL12 2">https://media.procraft.cz/goods/images/A7XyCqrvvRJLx2vXuBcM0p332NHFelHGr2CQRzen.jpg</IMAGE>
+      <IMAGE description="Nabíjecí LED čelovka Procraft LL12 3">https://media.procraft.cz/goods/images/eMvvqB8xLm23nYEtkVhtubrYVIhR7ito3AAMq1ct.jpg</IMAGE>
+      <IMAGE description="Nabíjecí LED čelovka Procraft LL12 4">https://media.procraft.cz/goods/images/0cOdTbZ8Xs8HCGVQbj4xmXfVbVDSCGB3A6pJpMUw.jpg</IMAGE>
+      <IMAGE description="Nabíjecí LED čelovka Procraft LL12 5">https://media.procraft.cz/goods/images/QYQfeepTWz7Le4XvdCZe3tQ3jssexpiOys69bkWP.jpg</IMAGE>
+    </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
         <NAME>Světelný tok</NAME>
@@ -67750,8 +67757,8 @@
       <HEIGHT>9.5</HEIGHT>
       <WEIGHT>1.329</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Aku rázový utahovák Procraft Industrial ID20Abb (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/I2g3W63cskLMnB3LVECdW5T8QvfHMxBH7wFUmosH.jpg</IMAGE>
       <IMAGE description="Aku rázový utahovák Procraft Industrial ID20Abb (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/JECV4RgdZkMqqMom0AETOl29wVrnMrDPVQ1F3SsP.jpg</IMAGE>
@@ -69519,8 +69526,8 @@
       <HEIGHT>28</HEIGHT>
       <WEIGHT>1.79</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Zelená zahradní hadice Procraft PR-4GH1315 4 vrstvy, 1/2&quot; 15 m">https://media.procraft.cz/goods/images/F98QM6RYEfVca9El8UB1kteBrIUOElI7ZlLEYDEr.jpg</IMAGE>
       <IMAGE description="Zelená zahradní hadice Procraft PR-4GH1315 4 vrstvy, 1/2&quot; 15 m 2">https://media.procraft.cz/goods/images/Dwxb0kwH5KaezzIWcqykR05dyiDDMh86Ct5zx5VM.jpg</IMAGE>
