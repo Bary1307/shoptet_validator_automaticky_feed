@@ -486,8 +486,8 @@
       <HEIGHT>9</HEIGHT>
       <WEIGHT>0.015</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
         <NAME>Šířka</NAME>
@@ -3223,8 +3223,8 @@
       <HEIGHT>45</HEIGHT>
       <WEIGHT>28.85</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Hoblovka s protahem Procraft PD2100">https://media.procraft.cz/goods/images/yu4I2Yko7P1nhzbnRaT6fS8AKH0f8GCHxwpHnKls.jpg</IMAGE>
       <IMAGE description="Hoblovka s protahem Procraft PD2100 2">https://media.procraft.cz/goods/images/YqetgQUni0KcLBtE5MAT3Biglr2poYnZyNDMJWRu.jpg</IMAGE>
@@ -5314,8 +5314,8 @@
       <HEIGHT>39.5</HEIGHT>
       <WEIGHT>18.95</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Vřetenová a pásová bruska Procraft OSS500">https://media.procraft.cz/goods/images/smBMbGZgp6WZ0xQr8pQfNDem0UkqwDSOMeqSuHYe.jpg</IMAGE>
       <IMAGE description="Vřetenová a pásová bruska Procraft OSS500 2">https://media.procraft.cz/goods/images/1sljsFL2unpQLJMXs1Qfno4b1EE7e1YZnEjW2D9n.jpg</IMAGE>
@@ -8141,6 +8141,107 @@
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>ES32Li-BB</CODE>
+    <NAME>Aku nůžky na větve Procraft ES32Li (bez baterie a nabíječky)</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Aku nůžky na větve Procraft ES32Li (bez baterie a nabíječky)&lt;/h3&gt;
+&lt;p&gt;Aku nůžky na větve Procraft ES32Li stříhají větve ovocných stromů, keřů a vinné révy do průměru &lt;strong&gt;35 mm&lt;/strong&gt;. Bezuhlíkový motor a čtyři šířky rozevření čepele 7, 15, 23 a &lt;strong&gt;35 mm&lt;/strong&gt; zvládnou tenké výhony i silnější větve. Displej ukazuje stav baterie, zvolenou šířku a počet provedených střihů. Nůžky váží &lt;strong&gt;0,85 kg&lt;/strong&gt; bez baterie, pracují s akumulátory Procraft &lt;strong&gt;20 V&lt;/strong&gt; a dodávají se bez baterie a nabíječky.&lt;/p&gt;
+&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Bezuhlíkový motor (Brushless):&lt;/strong&gt; Bezuhlíkový motor nabízí vyšší účinnost, delší životnost a stabilní výkon i při dlouhodobém zatížení. Oproti klasickým motorům se &lt;strong&gt;méně zahřívá a nevyžaduje výměnu uhlíků&lt;/strong&gt;, takže z jednoho nabití baterie vytěžíte více práce.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Průměr střihu až &lt;strong&gt;35 mm&lt;/strong&gt;:&lt;/strong&gt; Nůžky přestřihnou větve do průměru &lt;strong&gt;35 mm&lt;/strong&gt;. &lt;strong&gt;Silnější větve tak zvládnete bez sahání po pilce&lt;/strong&gt;, což při řezu ovocných stromů ušetří spoustu času.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Čtyři šířky rozevření čepele 7/15/23/&lt;strong&gt;35 mm&lt;/strong&gt;:&lt;/strong&gt; Každým stisknutím tlačítka na ovládacím panelu se rozevření čepele zvětší o jeden stupeň: 7, 15, 23 a &lt;strong&gt;35 mm&lt;/strong&gt;. U tenkých výhonů nastavíte malé rozevření, &lt;strong&gt;čepel se zavírá rychleji a střih je rychlejší&lt;/strong&gt;, na silné větve přepnete na &lt;strong&gt;35 mm&lt;/strong&gt;. Po každém zapnutí se nůžky z bezpečnostních důvodů vrátí na výchozí šířku.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Displej se stavem baterie a počítadlem střihů:&lt;/strong&gt; Displej ukazuje úroveň nabití baterie v procentech, zvolenou šířku rozevření a počet provedených střihů. &lt;strong&gt;Víte, kdy baterii dobít&lt;/strong&gt;, a vidíte, kolik střihů jste od zapnutí udělali. Po vypnutí nůžek se počítadlo vynuluje.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ovládání spouští:&lt;/strong&gt; Čepel se zavírá, dokud držíte spoušť, a po jejím uvolnění se znovu otevře. &lt;strong&gt;Každý střih tak máte pod kontrolou&lt;/strong&gt; a můžete ho zastavit v kterémkoli okamžiku.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bezpečnostní pojistka proti neúmyslnému spuštění:&lt;/strong&gt; Po zapnutí hlavním vypínačem se nůžky uvedou do provozu až dvojím stisknutím spouště. Před vypnutím spoušť podržíte 5 sekund, čepele se zavřou a nůžky můžete bezpečně uložit.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Hmotnost &lt;strong&gt;0,85 kg&lt;/strong&gt; bez baterie:&lt;/strong&gt; Samotné nůžky váží &lt;strong&gt;0,85 kg&lt;/strong&gt;, s baterií &lt;strong&gt;2 Ah&lt;/strong&gt; &lt;strong&gt;1,15 kg&lt;/strong&gt;. I přes průměr střihu &lt;strong&gt;35 mm&lt;/strong&gt; se s nimi dobře pracuje jednou rukou.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Provozní teplota od −&lt;strong&gt;10 °C&lt;/strong&gt;:&lt;/strong&gt; Nůžky pracují v rozsahu teplot od −10 do +&lt;strong&gt;60 °C&lt;/strong&gt;, takže je využijete i při &lt;strong&gt;předjarním řezu ovocných stromů a vinné révy&lt;/strong&gt;, kdy jsou rána ještě chladná.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Náhradní nože k dokoupení:&lt;/strong&gt; Když se nože opotřebují, vyměníte je. Můžete dokoupit &lt;a href="https://procraft.cz/products/nahradni-horni-nuz-na-aku-nuzky-procraft-es32li-es32li-moving-blade"&gt;náhradní horní nůž&lt;/a&gt; a &lt;a href="https://procraft.cz/products/nahradni-spodni-nuz-na-aku-nuzky-procraft-es32li-es32li-fixed-blade"&gt;náhradní spodní nůž&lt;/a&gt; pro ES32Li.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Akumulátorová platforma Procraft &lt;strong&gt;20 V&lt;/strong&gt;:&lt;/strong&gt; Nůžky pracují s akumulátory Procraft &lt;strong&gt;20 V&lt;/strong&gt; o kapacitě 2, 4 nebo &lt;strong&gt;8 Ah&lt;/strong&gt;. Baterie &lt;strong&gt;sdílíte s ostatním aku nářadím Procraft&lt;/strong&gt;, takže při koupi verze bez akumulátoru platíte jen za samotný stroj.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kompatibilita s nástavci EP2.0R a EP3.0R:&lt;/strong&gt; Nůžky nasadíte na prodlužovací nástavec Procraft &lt;a href="https://procraft.cz/products/prodluzovaci-nastavec-pro-retezove-pily-otocny-akumulatorovy-procraft-ep20r"&gt;EP2.0R&lt;/a&gt; (1,2–2 m) nebo &lt;a href="https://procraft.cz/products/prodluzovaci-nastavec-pro-retezove-pily-otocny-akumulatorovy-procraft-ep30r"&gt;EP3.0R&lt;/a&gt; (1,2–3 m) a &lt;strong&gt;stříháte vyšší větve bez žebříku&lt;/strong&gt;. Díky verzi bez akumulátoru zaplatíte jen za samotný stroj a baterie Procraft &lt;strong&gt;20 V&lt;/strong&gt; využijete napříč celým nářadím.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Na tyči je ovládáte spouští dole u rukojeti.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Řez ovocných stromů a sadů&lt;br&gt;Řez vinné révy a keřů&lt;br&gt;Prořezávání stromů a silnějších větví do 35 mm&lt;br&gt;Rozsáhlejší řez, kde se hodí počítadlo střihů a přehled o stavu baterie&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Který model vybrat?&lt;/strong&gt;&lt;br&gt;Pokud chcete nůžky rovnou s baterií 20 V 2 Ah, nabíječkou a kufrem, podívejte se na sadu &lt;a href="https://procraft.cz/products/aku-nuzky-na-vetve-procraft-es32li"&gt;ES32Li&lt;/a&gt;.&lt;br&gt;Pokud vám stačí průměr střihu do 25 mm, podívejte se na model &lt;a href="https://procraft.cz/products/aku-nuzky-na-vetve-procraft-es28li-1b-c"&gt;ES28Li&lt;/a&gt; se šířkami 10/15/20/25 mm nebo &lt;a href="https://procraft.cz/products/aku-nuzky-na-vetve-procraft-es25li"&gt;ES25Li&lt;/a&gt; se šířkami 15/25 mm.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku nůžky na větve Procraft ES32Li&lt;br&gt;Nástrčný klíč&lt;br&gt;Imbusový klíč&lt;br&gt;Lahvička s mazivem&lt;br&gt;Návod&lt;br&gt;Balení karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Baterie a nabíječka nejsou součástí balení.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku nůžky na větve ES32Li jsou praktickou volbou pro zahrádkáře, majitele sadů a vinaře, kteří hledají zahradní nůžky na baterii i na silnější větve do 35 mm a chtějí mít přehled o práci na displeji&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <MANUFACTURER>Procraft</MANUFACTURER>
+    <EAN>6980200414736</EAN>
+    <SHORT_DESCRIPTION>Bezuhlíkový motor 150 W, max. průměr střihu 35 mm, čtyři šířky rozevření čepele 7/15/23/35 mm, displej se stavem baterie a počítadlem střihů. Hmotnost 0,85 kg bez baterie, provoz při −10 až +60 °C. Platforma Procraft 20 V. Bez baterie a nabíječky.</SHORT_DESCRIPTION>
+    <CURRENCY>CZK</CURRENCY>
+    <PRICE>1239</PRICE>
+    <STANDARD_PRICE>1239</STANDARD_PRICE>
+    <PURCHASE_PRICE>918.00</PURCHASE_PRICE>
+    <VAT>21</VAT>
+    <CATEGORIES>
+      <CATEGORY>Nezařazeno</CATEGORY>
+    </CATEGORIES>
+    <LOGISTIC>
+      <DEPTH>9</DEPTH>
+      <WIDTH>34</WIDTH>
+      <HEIGHT>26.5</HEIGHT>
+      <WEIGHT>1.75</WEIGHT>
+    </LOGISTIC>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Příkon</NAME>
+        <VALUE>150 W</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Typ motoru</NAME>
+        <VALUE>bezuhlíkový</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální průměr střihu</NAME>
+        <VALUE>35 (7/15/23/35) mm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Doporučená baterie</NAME>
+        <VALUE>20 V 2, 4, 8 Ah</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Pracovní teplota</NAME>
+        <VALUE>-10 až +60 ℃</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Třída ochrany</NAME>
+        <VALUE>III</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Akustický tlak LpA</NAME>
+        <VALUE>62 dB(A)</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Akustický výkon LwA</NAME>
+        <VALUE>72 dB(A)</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Úroveň vibrací</NAME>
+        <VALUE>2,5 m/s2</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Hmotnost</NAME>
+        <VALUE>0,85 kg</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Stupeň krytí</NAME>
+        <VALUE>IP20</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Napětí akumulátoru</NAME>
+        <VALUE>20 V</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Šířka</NAME>
+        <VALUE>34 cm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Výška</NAME>
+        <VALUE>26,5 cm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Délka</NAME>
+        <VALUE>9 cm</VALUE>
+      </INFORMATION_PARAMETER>
+    </INFORMATION_PARAMETERS>
+    <VISIBILITY>visible</VISIBILITY>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>PW2450</CODE>
     <NAME>Bruska úhlová Procraft PW2450, 125mm</NAME>
     <DESCRIPTION>&lt;p&gt;&lt;h4&gt;Bruska &amp;uacute;hlov&amp;aacute; Procraft PW2450&lt;/h4&gt;
@@ -8992,6 +9093,96 @@
       <INFORMATION_PARAMETER>
         <NAME>Délka</NAME>
         <VALUE>51 cm</VALUE>
+      </INFORMATION_PARAMETER>
+    </INFORMATION_PARAMETERS>
+    <VISIBILITY>visible</VISIBILITY>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>SPKA32Li/ES28Libb</CODE>
+    <NAME>Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb&lt;/h3&gt;
+&lt;p&gt;Sada Procraft PKA32Li + ES28Libb obsahuje dvě aku nářadí na prořezávání zahrady: ruční řetězovou pilku PKA32Li a aku nůžky na větve ES28Li. Nůžky stříhají větve do průměru &lt;strong&gt;25 mm&lt;/strong&gt;, silnější větve uříznete pilkou. V sadě je baterie &lt;strong&gt;20 V&lt;/strong&gt; &lt;strong&gt;4 Ah&lt;/strong&gt; a nabíječka, baterii přendáváte mezi pilkou a nůžkami.&lt;/p&gt;
+&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Aku ruční pilka PKA32Li s bezuhlíkovým motorem:&lt;/strong&gt; Motor &lt;strong&gt;20 V&lt;/strong&gt; má 4700 ot./min naprázdno a pohání řetěz 1/4" (tloušťka článku &lt;strong&gt;1,1 mm&lt;/strong&gt;) rychlostí 7 m/s. Pilka váží &lt;strong&gt;1,4 kg&lt;/strong&gt; bez baterie a &lt;strong&gt;2 kg&lt;/strong&gt; s baterií &lt;strong&gt;4 Ah&lt;/strong&gt;. Kratší lišta se lépe vejde do husté koruny, delší použijete na silnější větve.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Automatické mazání a napínání bez nářadí:&lt;/strong&gt; Olej z nádržky se na řetěz dávkuje automaticky a řetěz napnete otočným knoflíkem, bez klíče a šroubováku.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Aku nůžky na větve ES28Li s bezuhlíkovým motorem:&lt;/strong&gt; Nůžky stříhají větve do průměru &lt;strong&gt;&lt;strong&gt;25 mm&lt;/strong&gt;&lt;/strong&gt;, silnější větve uříznete pilkou. Motor &lt;strong&gt;20 V&lt;/strong&gt; má příkon &lt;strong&gt;150 W&lt;/strong&gt;, nůžky váží &lt;strong&gt;0,7 kg&lt;/strong&gt; bez baterie.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Čtyři šířky otevření čepele:&lt;/strong&gt; Tlačítkem na ovládacím panelu přepínáte otevření čepele 10, 15, 20 nebo &lt;strong&gt;25 mm&lt;/strong&gt; podle tloušťky větve. Podržením spouště čepel sevřete, po puštění se otevře, takže &lt;strong&gt;každý střih řídíte spouští&lt;/strong&gt;. Po vypnutí se nůžky z bezpečnostních důvodů vrátí na výchozí šířku.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Jedna baterie pro obě nářadí:&lt;/strong&gt; Pilka i nůžky pracují s bateriemi Procraft &lt;strong&gt;20 V&lt;/strong&gt; o kapacitě 2, 4 nebo &lt;strong&gt;8 Ah&lt;/strong&gt;. Tenké větve stříháte nůžkami, silnější řežete pilkou a obě nářadí napájí stejná baterie Procraft &lt;strong&gt;20 V&lt;/strong&gt;.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Na delší práci se hodí druhá baterie 20 V.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku ruční pilka Procraft PKA32Li&lt;br&gt;Vodicí lišta 152 mm s řetězem a krytem&lt;br&gt;Vodicí lišta 203 mm s řetězem a krytem&lt;br&gt;Baterie 20 V 4 Ah&lt;br&gt;Nabíječka&lt;br&gt;Plastový kufr&lt;br&gt;Textilní pouzdro na opasek&lt;br&gt;Aku nůžky na větve Procraft ES28Li (bez baterie a nabíječky)&lt;br&gt;Montážní klíče&lt;br&gt;Tuba na mazivo&lt;br&gt;Návody&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Sada Procraft PKA32Li + ES28Libb je určená pro kutily a chalupáře, kteří prořezávají ovocné stromy, keře a živé ploty kolem domu&lt;/li&gt;&lt;li&gt;Baterie 4 Ah a nabíječka jsou v balení pilky, nůžky ES28Libb se dodávají bez baterie, &lt;strong&gt;takže neplatíte za druhou baterii&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;Podle návodu ji při řezání držte oběma rukama.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Dvě lišty v balení, 152 a 203 mm:&lt;/strong&gt; Na pilku nasadíte lištu 152 mm (6") nebo 203 mm (8"), každá má vlastní řetěz a kryt&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <MANUFACTURER>Procraft</MANUFACTURER>
+    <EAN>6978880180126</EAN>
+    <SHORT_DESCRIPTION>Aku ruční pilka PKA32Li: bezuhlíkový motor, řetěz 7 m/s, lišty 152 a 203 mm, 1,4 kg. Aku nůžky na větve ES28Li: střih až 25 mm, 4 šířky otevření čepele, 0,7 kg. V sadě baterie 20 V 4 Ah a nabíječka, pasují do obou nářadí.</SHORT_DESCRIPTION>
+    <CURRENCY>CZK</CURRENCY>
+    <PRICE>2147</PRICE>
+    <STANDARD_PRICE>2147</STANDARD_PRICE>
+    <PURCHASE_PRICE>1628.00</PURCHASE_PRICE>
+    <VAT>21</VAT>
+    <CATEGORIES>
+      <CATEGORY>Nezařazeno</CATEGORY>
+    </CATEGORIES>
+    <LOGISTIC>
+      <DEPTH>28</DEPTH>
+      <WIDTH>10</WIDTH>
+      <HEIGHT>45.5</HEIGHT>
+      <WEIGHT>3.6</WEIGHT>
+    </LOGISTIC>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <IMAGES>
+      <IMAGE description="Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb">https://media.procraft.cz/goods/images/vB8FRuxBaNEphjIHCvFKz7BA8Tlc6RZGP0ET5lDp.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb 2">https://media.procraft.cz/goods/images/9EfaaKoMfXqp8v8VEYLoZCcRnaAnGyfiQ2JNmRW6.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb 3">https://media.procraft.cz/goods/images/NFT7lwjTk26dWlNS1kqrLjUXd6ImeSYBnho2N9n7.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb 4">https://media.procraft.cz/goods/images/pa1s5C7lRHk927n6kveQrqC2EobalSrlqyWCzSnx.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb 5">https://media.procraft.cz/goods/images/QWxteABjldmTmYi0ReRF0WJl8pX6NMG9pcJsB5um.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb 6">https://media.procraft.cz/goods/images/u1MzSIy7S2dkAlDKWXqxEM9klFrZBRXwO2ZrXdzE.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb 7">https://media.procraft.cz/goods/images/sOCndWoTRAlccdBWDt7jCBAwLT5W2HqeHGW6Akwr.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb 8">https://media.procraft.cz/goods/images/EO7PLLg0yihvm3wEkrovvPQMamwOYLbeFyzvDnML.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka PKA32Li a nůžky na větve ES28Libb 9">https://media.procraft.cz/goods/images/4V5qaxraJKKz0Gyi6EloWuTqLtuHqd4HOYGaHeEQ.png</IMAGE>
+    </IMAGES>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Rychlost řetězu</NAME>
+        <VALUE>7 m/s</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Délka lišty</NAME>
+        <VALUE>203 mm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Rozteč řetězu</NAME>
+        <VALUE>1/4"</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Typ motoru</NAME>
+        <VALUE>bezuhlíkový</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Příkon</NAME>
+        <VALUE>250 W</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální průměr střihu</NAME>
+        <VALUE>10/15/20/25 mm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Typ</NAME>
+        <VALUE>Sada</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Napětí akumulátoru</NAME>
+        <VALUE>20 V</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Šířka</NAME>
+        <VALUE>10 cm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Výška</NAME>
+        <VALUE>45,5 cm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Délka</NAME>
+        <VALUE>28 cm</VALUE>
       </INFORMATION_PARAMETER>
     </INFORMATION_PARAMETERS>
     <VISIBILITY>visible</VISIBILITY>
@@ -11671,8 +11862,8 @@
       <HEIGHT>10</HEIGHT>
       <WEIGHT>1.951</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Bruska úhlová Procraft PW1050, 125mm">https://media.procraft.cz/goods/images/Zba8q0lzVHiR7FI0zXaWVIIsixfRXBNvAmBfIOzd.jpg</IMAGE>
       <IMAGE description="Bruska úhlová Procraft PW1050, 125mm 2">https://media.procraft.cz/goods/images/tx3vtWSsX2R0guMTqY88649IXFzmPR8zkEsiSjmX.jpg</IMAGE>
@@ -12598,8 +12789,8 @@
       <HEIGHT>41.5</HEIGHT>
       <WEIGHT>1.88</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Aku postřikovač Procraft AS2-5">https://media.procraft.cz/goods/images/gHoxiVjVx4J3nmC3umtcgDGerFuGpIpHpT9DcjSx.jpg</IMAGE>
       <IMAGE description="Aku postřikovač Procraft AS2-5 2">https://media.procraft.cz/goods/images/dmR4cOtoSA7zMnJ2rY10Ie3jvPHF6ElVHNqYtLop.jpg</IMAGE>
@@ -17510,9 +17701,9 @@
   </SHOPITEM>
   <SHOPITEM>
     <CODE>SPKA32LiP/EP2.0R</CODE>
-    <NAME>Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Sada aku ručn&amp;iacute; pilka s pouzdrem Procraft PKA32Li-P a prodlužovac&amp;iacute; n&amp;aacute;stavec EP2.0R&lt;/h3&gt;
-&lt;p&gt;Aku ručn&amp;iacute; pilka s pouzdrem Procraft PKA32Li-P je v&amp;yacute;konn&amp;aacute; a kompaktn&amp;iacute; pila určen&amp;aacute; pro přesn&amp;eacute; řez&amp;aacute;n&amp;iacute; dřeva, větv&amp;iacute; a drobn&amp;yacute;ch konstrukc&amp;iacute;. D&amp;iacute;ky bezuhl&amp;iacute;kov&amp;eacute;mu motoru, automatick&amp;eacute;mu syst&amp;eacute;mu maz&amp;aacute;n&amp;iacute; a snadn&amp;eacute;mu nap&amp;iacute;n&amp;aacute;n&amp;iacute; řetězu bez použit&amp;iacute; n&amp;aacute;řad&amp;iacute; je ide&amp;aacute;ln&amp;iacute; volbou pro profesion&amp;aacute;ln&amp;iacute; i dom&amp;aacute;c&amp;iacute; využit&amp;iacute;.&lt;/p&gt;
+    <NAME>Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Sada aku ručn&amp;iacute; pilka s pouzdrem Procraft PKA32Li a prodlužovac&amp;iacute; n&amp;aacute;stavec EP2.0R&lt;/h3&gt;
+&lt;p&gt;Aku ručn&amp;iacute; pilka s pouzdrem Procraft PKA32Li je v&amp;yacute;konn&amp;aacute; a kompaktn&amp;iacute; pila určen&amp;aacute; pro přesn&amp;eacute; řez&amp;aacute;n&amp;iacute; dřeva, větv&amp;iacute; a drobn&amp;yacute;ch konstrukc&amp;iacute;. D&amp;iacute;ky bezuhl&amp;iacute;kov&amp;eacute;mu motoru, automatick&amp;eacute;mu syst&amp;eacute;mu maz&amp;aacute;n&amp;iacute; a snadn&amp;eacute;mu nap&amp;iacute;n&amp;aacute;n&amp;iacute; řetězu bez použit&amp;iacute; n&amp;aacute;řad&amp;iacute; je ide&amp;aacute;ln&amp;iacute; volbou pro profesion&amp;aacute;ln&amp;iacute; i dom&amp;aacute;c&amp;iacute; využit&amp;iacute;.&lt;/p&gt;
 &lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;Bezuhl&amp;iacute;kov&amp;yacute; motor:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
@@ -17582,13 +17773,13 @@
 &lt;li&gt;&lt;strong&gt;Stavebn&amp;iacute; pr&amp;aacute;ce:&lt;/strong&gt;&amp;nbsp;Přesn&amp;eacute; řez&amp;aacute;n&amp;iacute; dřevěn&amp;yacute;ch prvků pro konstrukce.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Kutilstv&amp;iacute;:&lt;/strong&gt;&amp;nbsp;Pr&amp;aacute;ce na drobn&amp;yacute;ch dřevěn&amp;yacute;ch projektech.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Procraft PKA32Li-P nab&amp;iacute;z&amp;iacute; vysok&amp;yacute; v&amp;yacute;kon, snadnou manipulaci a praktick&amp;eacute; funkce, kter&amp;eacute; zaji&amp;scaron;ťuj&amp;iacute; efektivitu a pohodl&amp;iacute; při každodenn&amp;iacute; pr&amp;aacute;ci.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+&lt;p&gt;Procraft PKA32Li nab&amp;iacute;z&amp;iacute; vysok&amp;yacute; v&amp;yacute;kon, snadnou manipulaci a praktick&amp;eacute; funkce, kter&amp;eacute; zaji&amp;scaron;ťuj&amp;iacute; efektivitu a pohodl&amp;iacute; při každodenn&amp;iacute; pr&amp;aacute;ci.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
-    <SHORT_DESCRIPTION>Sada aku ruční pilka PKA32LiP s nástavcem EP2.0R s bezuhlíkovým motorem, pouzdrem, automatickým mazáním a snadným napínáním řetězu. Rychlost řetězu 7 m/s, délky lišt 152/203 mm. Lehká (1,95 kg). Součástí je baterie 20v 4 Ah, nabíječka a příslušenství.</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Sada aku ruční pilka PKA32Li s nástavcem EP2.0R s bezuhlíkovým motorem, pouzdrem, automatickým mazáním a snadným napínáním řetězu. Rychlost řetězu 7 m/s, délky lišt 152/203 mm. Lehká (1,95 kg). Součástí je baterie 20v 4 Ah, nabíječka a příslušenství.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
-    <PRICE>2309</PRICE>
-    <STANDARD_PRICE>2309</STANDARD_PRICE>
-    <PURCHASE_PRICE>1735.00</PURCHASE_PRICE>
+    <PRICE>2064</PRICE>
+    <STANDARD_PRICE>2064</STANDARD_PRICE>
+    <PURCHASE_PRICE>1546.00</PURCHASE_PRICE>
     <VAT>21</VAT>
     <CATEGORIES>
       <CATEGORY>Nezařazeno</CATEGORY>
@@ -17599,30 +17790,30 @@
       <HEIGHT>42</HEIGHT>
       <WEIGHT>5.285</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R">https://media.procraft.cz/goods/images/gYAtm6hUNSCGmMWZwV6QDWee3m4i72IGvR3OdQu2.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 2">https://media.procraft.cz/goods/images/Qqyd9TLDEJSZnVRufaBO9o2bSO0Z7laSwd99qqYU.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 3">https://media.procraft.cz/goods/images/Mx7CFesRVzo4sIb059FomOVpuJi63zbDxafxnlIE.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 4">https://media.procraft.cz/goods/images/ZB4sB0PoIlopuRQfx9lg4B6rhhkyc2aKWq4z5UNJ.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 5">https://media.procraft.cz/goods/images/i9fq7Ew8GhztOTex7feWrSyBFpfeEFWtrc32eQ9H.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 6">https://media.procraft.cz/goods/images/dYGNmuJ1sf7TLvosgr3FTnFPgmh9O5lFpPlTcEeY.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 7">https://media.procraft.cz/goods/images/G2PADp18zT7UQHFPwZ9j0Q65N5osndsX1qdwmRSt.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 8">https://media.procraft.cz/goods/images/UaLp4KP9aTspoftOlJ9C1KN0H8oNKQ8jh9pgdhBz.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 9">https://media.procraft.cz/goods/images/hHqxAo9x6Wex9ADerqeyTSKyZAuBjHsIVz7qo1sy.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 10">https://media.procraft.cz/goods/images/xactJBPk1CSyVnRR6YOTFXoqb9acxMnZiOhYhiT1.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 11">https://media.procraft.cz/goods/images/DiCaI5YjJNhdjXvWIKI758IPaOEVldstlI4T414I.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 12">https://media.procraft.cz/goods/images/YnygywXdvUgy7D9QrIPrHr5o1MUlguJcZlkq0LsO.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 13">https://media.procraft.cz/goods/images/EaHmBrHUY7dVo1vOujKcC5oL6WQmpL90jcG75fEy.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 14">https://media.procraft.cz/goods/images/oUk4167irbOaa1c6bXHPssCrthbMR5NDgjYhvoGI.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 15">https://media.procraft.cz/goods/images/6T9N6OzkwTLaGoA8Kwc1At2vAFhP2jFfhRvtLdU0.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 16">https://media.procraft.cz/goods/images/WBnZmRfQVjUwS3Rujse35JYCJOIGGTxIKwNwehJ6.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 17">https://media.procraft.cz/goods/images/1qwGhl3cr11JvJNxZQ5XjV6J3BGzFzFjkzSiWDkT.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 18">https://media.procraft.cz/goods/images/6rKVEM7OwAo5y9rnREkNT20fu0qFJg9toaXvNxxH.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 19">https://media.procraft.cz/goods/images/rPfWPDE5UKeJsaBINPCRsVnj0rFzDUZwUUREBAZr.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 20">https://media.procraft.cz/goods/images/yLrVpPdlq2gMst27V8wKS56pkNuTDp655ECVAdgJ.jpg</IMAGE>
-      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li-P a prodlužovací nástavec EP2.0R 21">https://media.procraft.cz/goods/images/DdfbatfTvvYCZLhxauLhwRMp50yBpEtmkkickIog.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R">https://media.procraft.cz/goods/images/gYAtm6hUNSCGmMWZwV6QDWee3m4i72IGvR3OdQu2.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 2">https://media.procraft.cz/goods/images/Qqyd9TLDEJSZnVRufaBO9o2bSO0Z7laSwd99qqYU.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 3">https://media.procraft.cz/goods/images/Mx7CFesRVzo4sIb059FomOVpuJi63zbDxafxnlIE.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 4">https://media.procraft.cz/goods/images/ZB4sB0PoIlopuRQfx9lg4B6rhhkyc2aKWq4z5UNJ.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 5">https://media.procraft.cz/goods/images/i9fq7Ew8GhztOTex7feWrSyBFpfeEFWtrc32eQ9H.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 6">https://media.procraft.cz/goods/images/dYGNmuJ1sf7TLvosgr3FTnFPgmh9O5lFpPlTcEeY.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 7">https://media.procraft.cz/goods/images/G2PADp18zT7UQHFPwZ9j0Q65N5osndsX1qdwmRSt.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 8">https://media.procraft.cz/goods/images/UaLp4KP9aTspoftOlJ9C1KN0H8oNKQ8jh9pgdhBz.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 9">https://media.procraft.cz/goods/images/hHqxAo9x6Wex9ADerqeyTSKyZAuBjHsIVz7qo1sy.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 10">https://media.procraft.cz/goods/images/xactJBPk1CSyVnRR6YOTFXoqb9acxMnZiOhYhiT1.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 11">https://media.procraft.cz/goods/images/DiCaI5YjJNhdjXvWIKI758IPaOEVldstlI4T414I.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 12">https://media.procraft.cz/goods/images/YnygywXdvUgy7D9QrIPrHr5o1MUlguJcZlkq0LsO.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 13">https://media.procraft.cz/goods/images/EaHmBrHUY7dVo1vOujKcC5oL6WQmpL90jcG75fEy.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 14">https://media.procraft.cz/goods/images/oUk4167irbOaa1c6bXHPssCrthbMR5NDgjYhvoGI.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 15">https://media.procraft.cz/goods/images/6T9N6OzkwTLaGoA8Kwc1At2vAFhP2jFfhRvtLdU0.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 16">https://media.procraft.cz/goods/images/WBnZmRfQVjUwS3Rujse35JYCJOIGGTxIKwNwehJ6.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 17">https://media.procraft.cz/goods/images/1qwGhl3cr11JvJNxZQ5XjV6J3BGzFzFjkzSiWDkT.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 18">https://media.procraft.cz/goods/images/6rKVEM7OwAo5y9rnREkNT20fu0qFJg9toaXvNxxH.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 19">https://media.procraft.cz/goods/images/rPfWPDE5UKeJsaBINPCRsVnj0rFzDUZwUUREBAZr.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 20">https://media.procraft.cz/goods/images/yLrVpPdlq2gMst27V8wKS56pkNuTDp655ECVAdgJ.jpg</IMAGE>
+      <IMAGE description="Sada aku ruční pilka s pouzdrem Procraft PKA32Li a prodlužovací nástavec EP2.0R 21">https://media.procraft.cz/goods/images/DdfbatfTvvYCZLhxauLhwRMp50yBpEtmkkickIog.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -20017,8 +20208,8 @@
       <HEIGHT>44</HEIGHT>
       <WEIGHT>2.2</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Aku vytlačovací pistole Procraft PC20bb (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/599esm6amUTNcFVN2B4y4jIUVnPJJWvW3v4iMJx8.jpg</IMAGE>
       <IMAGE description="Aku vytlačovací pistole Procraft PC20bb (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/MxMuHGV3Fezltn4rxEdvTXqzqtAHNqyzAkGDSl6u.jpg</IMAGE>
@@ -22641,7 +22832,7 @@
       <DEPTH>33</DEPTH>
       <WIDTH>44</WIDTH>
       <HEIGHT>15</HEIGHT>
-      <WEIGHT>4.8</WEIGHT>
+      <WEIGHT>5.173</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -23871,8 +24062,8 @@
       <HEIGHT>16</HEIGHT>
       <WEIGHT>7.7</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Svěrák s kovadlinou Procraft PBV125">https://media.procraft.cz/goods/images/FfXt0pHbviWBOgVliYSgdiY6ilsyjFc9fzk4wrKg.jpg</IMAGE>
       <IMAGE description="Svěrák s kovadlinou Procraft PBV125 2">https://media.procraft.cz/goods/images/Ef9BBaJTZ1qdGycPj78kOZe0KIzXLskKr42HMjAs.jpg</IMAGE>
@@ -25735,7 +25926,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Hmotnost</NAME>
-        <VALUE>5,2 kg</VALUE>
+        <VALUE>3,5 kg</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Rozsah regulace proudu</NAME>
@@ -25743,7 +25934,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Pracovní cyklus při maximálním proudu (%)</NAME>
-        <VALUE>40 % při 40 ℃</VALUE>
+        <VALUE>30 % při 40 ℃</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Průměr svařovacího drátu</NAME>
@@ -25755,15 +25946,11 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Účinnost (%)</NAME>
-        <VALUE>80 %</VALUE>
+        <VALUE>85</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Max. proud</NAME>
-        <VALUE>300 A</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Délka kabelu svařovacího hořáku</NAME>
-        <VALUE>2,2 m</VALUE>
+        <VALUE>140 A</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Maximální proud držáku elektrody</NAME>
@@ -25774,16 +25961,12 @@
         <VALUE>2,9</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
-        <NAME>Zatěžovatel 40%</NAME>
-        <VALUE>140A / 25,6V</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
         <NAME>Zatěžovatel 60%</NAME>
         <VALUE>99A / 24V</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Zatěžovatel 100%</NAME>
-        <VALUE>76A / 22,1V</VALUE>
+        <VALUE>76,7A / 23,1V</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Příkon</NAME>
@@ -28037,6 +28220,18 @@
     </LOGISTIC>
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <IMAGES>
+      <IMAGE description="Kotoučová, rozbrušovací pila na kov Procraft AM3600">https://media.procraft.cz/goods/images/B4Xq7ZVFOwtu6hOl7anPy48pG4zaLOLNzewlcgXZ.jpg</IMAGE>
+      <IMAGE description="Kotoučová, rozbrušovací pila na kov Procraft AM3600 2">https://media.procraft.cz/goods/images/5ACzJ61b24PTyoNny9WN5x7bnFzNWSn9wRjs19jm.jpg</IMAGE>
+      <IMAGE description="Kotoučová, rozbrušovací pila na kov Procraft AM3600 3">https://media.procraft.cz/goods/images/C2za3N3lEWN73IuMrwkzWg0cHmXIqwxHa4H9VxUo.jpg</IMAGE>
+      <IMAGE description="Kotoučová, rozbrušovací pila na kov Procraft AM3600 4">https://media.procraft.cz/goods/images/sRhy7553LvX8qAhPENWQU5pik2KFopsh5sKUPAKB.jpg</IMAGE>
+      <IMAGE description="Kotoučová, rozbrušovací pila na kov Procraft AM3600 5">https://media.procraft.cz/goods/images/USI9TaBg8kAEwjIO8LexF1jWatfqITEuKZdIeppu.jpg</IMAGE>
+      <IMAGE description="Kotoučová, rozbrušovací pila na kov Procraft AM3600 6">https://media.procraft.cz/goods/images/ihxiZGwjLXkswtCnITcObbOI98HjwbpZr8n3lrQL.jpg</IMAGE>
+      <IMAGE description="Kotoučová, rozbrušovací pila na kov Procraft AM3600 7">https://media.procraft.cz/goods/images/WLlLHo9Klq2AjqG2qBgWK2OiSLWi2NfCHwDaKwiX.jpg</IMAGE>
+      <IMAGE description="Kotoučová, rozbrušovací pila na kov Procraft AM3600 8">https://media.procraft.cz/goods/images/cZOnKvPseCv76asrtdexh0oxzDYwEP6slAFNRNVw.jpg</IMAGE>
+      <IMAGE description="Kotoučová, rozbrušovací pila na kov Procraft AM3600 9">https://media.procraft.cz/goods/images/Yy8CV9psSwa4CwhLqnLv1UgWSZhjC41VINAi8Q5Y.jpg</IMAGE>
+      <IMAGE description="Kotoučová, rozbrušovací pila na kov Procraft AM3600 10">https://media.procraft.cz/goods/images/MQbOK68ki9YmQTB5QJZBkpytVNAY2I38cPmw4MRk.jpg</IMAGE>
+    </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
         <NAME>Příkon</NAME>
@@ -29500,8 +29695,8 @@
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>PA18Pro DFR-2B-C</CODE>
-    <NAME>Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi</NAME>
+    <CODE>PA18ProDFR-2B-C</CODE>
+    <NAME>Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi</NAME>
     <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Aku vrtac&amp;iacute; &amp;scaron;roubov&amp;aacute;k Procraft PA18Pro DFR-2B-C s dvěma bateriemi&lt;/h3&gt;
 &lt;p&gt;Aku &amp;scaron;roubov&amp;aacute;k Procraft PA18Pro DFR-2B-C je kompaktn&amp;iacute; a spolehliv&amp;eacute; n&amp;aacute;řad&amp;iacute; vhodn&amp;eacute; pro vrt&amp;aacute;n&amp;iacute; i &amp;scaron;roubov&amp;aacute;n&amp;iacute;. D&amp;iacute;ky celokovov&amp;eacute;mu skl&amp;iacute;čidlu, dvěma rychlostem a integrovan&amp;eacute; LED sv&amp;iacute;tilně nab&amp;iacute;z&amp;iacute; flexibilitu a pohodl&amp;iacute; při pr&amp;aacute;ci v různ&amp;yacute;ch podm&amp;iacute;nk&amp;aacute;ch.&lt;/p&gt;
 &lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
@@ -29542,21 +29737,21 @@
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi">https://media.procraft.cz/goods/images/UU6z1i0BGqPBmC59V7P9Kd4jUYrNqkv4o5SeFyrs.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 2">https://media.procraft.cz/goods/images/fXU9UNrMeEYCiKqa99v19UVW0wfrcpRvIUUQnrxH.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 3">https://media.procraft.cz/goods/images/9z21xpYBbfPqmuIeXGRnaUxsHhgFYqoGSBRIy2oc.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 4">https://media.procraft.cz/goods/images/TOHCMk9uEx9Y54kYM3izrM1NdXX0OgZnYKQ4G86l.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 5">https://media.procraft.cz/goods/images/4PQg0DAYIACPbA6G5icgsqxTAHAzqcy5nJduxsd7.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 6">https://media.procraft.cz/goods/images/aIUJxxlxfQ34l34rsu7sKFl6Q9KL3cpad9BanqLc.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 7">https://media.procraft.cz/goods/images/8Shs98mg8WTPZQ3HqO6FGPPR8QeLDzNTw3kvFaoe.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 8">https://media.procraft.cz/goods/images/AhS0A8g7zcvd4LTP9fL5uILHMlcBi5FZAKI7zU1l.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 9">https://media.procraft.cz/goods/images/uLuRPVqOkDTaR4BtjPPdzgLEZ9Ffyj87w6SsJboK.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 10">https://media.procraft.cz/goods/images/Lx8DFGdmM7m0AQvSk9F0op9PqHlJwjAl0JBaj1lD.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 11">https://media.procraft.cz/goods/images/eWV6CcU1b3NbCP8Q0pIC0g1xGp67IpRy3gdXVVOD.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 12">https://media.procraft.cz/goods/images/BbUODGUNzm9rZButnkeaud6kDRTGYC0q4xOeP9cR.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 13">https://media.procraft.cz/goods/images/UsdTqvmo8jutR5nrdgEMKRKE7KlNAO9n51d7usM2.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 14">https://media.procraft.cz/goods/images/2IOe2Hmr0kQaEG3AAHF09VzjmjjwNgHUxsUPrzPd.jpg</IMAGE>
-      <IMAGE description="Aku vrtací šroubovák Procraft PA18Pro DFR-2B-C s dvěma bateriemi 15">https://media.procraft.cz/goods/images/HXLEiSzQTcRhMRM6vNXfq3i8Fgq7caYsx9xsKFs8.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi">https://media.procraft.cz/goods/images/UU6z1i0BGqPBmC59V7P9Kd4jUYrNqkv4o5SeFyrs.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 2">https://media.procraft.cz/goods/images/fXU9UNrMeEYCiKqa99v19UVW0wfrcpRvIUUQnrxH.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 3">https://media.procraft.cz/goods/images/9z21xpYBbfPqmuIeXGRnaUxsHhgFYqoGSBRIy2oc.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 4">https://media.procraft.cz/goods/images/TOHCMk9uEx9Y54kYM3izrM1NdXX0OgZnYKQ4G86l.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 5">https://media.procraft.cz/goods/images/4PQg0DAYIACPbA6G5icgsqxTAHAzqcy5nJduxsd7.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 6">https://media.procraft.cz/goods/images/aIUJxxlxfQ34l34rsu7sKFl6Q9KL3cpad9BanqLc.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 7">https://media.procraft.cz/goods/images/8Shs98mg8WTPZQ3HqO6FGPPR8QeLDzNTw3kvFaoe.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 8">https://media.procraft.cz/goods/images/AhS0A8g7zcvd4LTP9fL5uILHMlcBi5FZAKI7zU1l.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 9">https://media.procraft.cz/goods/images/uLuRPVqOkDTaR4BtjPPdzgLEZ9Ffyj87w6SsJboK.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 10">https://media.procraft.cz/goods/images/Lx8DFGdmM7m0AQvSk9F0op9PqHlJwjAl0JBaj1lD.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 11">https://media.procraft.cz/goods/images/eWV6CcU1b3NbCP8Q0pIC0g1xGp67IpRy3gdXVVOD.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 12">https://media.procraft.cz/goods/images/BbUODGUNzm9rZButnkeaud6kDRTGYC0q4xOeP9cR.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 13">https://media.procraft.cz/goods/images/UsdTqvmo8jutR5nrdgEMKRKE7KlNAO9n51d7usM2.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 14">https://media.procraft.cz/goods/images/2IOe2Hmr0kQaEG3AAHF09VzjmjjwNgHUxsUPrzPd.jpg</IMAGE>
+      <IMAGE description="Aku vrtací šroubovák Procraft PA18ProDFR-2B-C s dvěma bateriemi 15">https://media.procraft.cz/goods/images/HXLEiSzQTcRhMRM6vNXfq3i8Fgq7caYsx9xsKFs8.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -33691,7 +33886,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>103</WIDTH>
       <HEIGHT>106</HEIGHT>
-      <WEIGHT>62.9</WEIGHT>
+      <WEIGHT>62.898</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -35760,7 +35955,7 @@
     <DESCRIPTION>&lt;p&gt;&lt;p&gt;Svářecí invertor Procraft SPI-320 je určen k ručnímu svařování metodami MIG a MAG. Výkonové tranzistory IGBT zaručují dlouhou bezporuchovou práci. Regulace svařovacího proudu v rozsahu 20-160 A umožňuje nastavení optimálních parametrů při práci s různými kovy. Lze použit svařovací drát s průměrem 0,6 až &lt;strong&gt;1,0 mm&lt;/strong&gt;. umožňuje svařování s inertními nebo aktivními plyny. Pomocí LCD Displeje je zobrazován aktuální svařovací proud. Balení karton.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Pro svařovací metody:&lt;/p&gt;&lt;p&gt;• MMA (obalovaná elektroda)&lt;/p&gt;&lt;p&gt;• MIG/MAG (CO2 atd., svařovaní s plynem)&lt;/p&gt;&lt;p&gt;• FCAW-Flux (plněný trubičkový drát, bez použití plynu)&lt;/p&gt;&lt;p&gt;• TIG-Lift (nespotřebitelná elektroda – Vyžaduje nákup TIG hořáku)&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Funkce:&lt;/p&gt;&lt;p&gt;&lt;strong&gt;HOT START&lt;/strong&gt; - usnadňuje zapálení oblouku tím, že dojde k počátečnímu automatickému navýšení zapalovacího proudu oproti původně nastavené hodnotě svářecího proudu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ARC FORCE&lt;/strong&gt; - stabilizace zapáleného svařovacího oblouku v průběhu sváření v závislosti na délce svařovacího oblouku. Pokud se elektroda lepí při zkrácení oblouku, invertor zvýší proud. V případě dlouhého oblouku invertor sníží proud, čímž se vytvoří čas na přiblížení elektrody k materiálu, aniž by oblouk zhasnul&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ANTI STICK&lt;/strong&gt; - automatické snížení svařovacího proudu na minimum, pokud by došlo k přilepení elektrody, čímž elektroda zchladne a lze ji pak snadno odtrhnout&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je &lt;span style="color: rgb(0, 0, 0)&lt;/li&gt;&lt;li&gt;"&gt;svařovací drát 0,8mm (5 kg buben), &lt;/span&gt;MIG hořák s kabelem, svářečský štít, kabel s držákem elektrod, kabel se zemnícími kleštěmi a drátěný kartáč kombinovaný s kladivem na strusku&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934253054</EAN>
-    <SHORT_DESCRIPTION>Součástí balení: MIG hořák, svářečský štít, kabely, svařovací drát 0,8mm (5 kg cívka). LCD Displej Regulační rozsah proudů (A) 20-160 Zatěžovatel: 40% 160A/22V, 60% 113A/19,65V, 100% 88A/13,4V. Průměr drátu (mm) 0,6-1,0 Hmotnost (kg) 14</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Součástí balení: MIG hořák, svářečský štít, kabely, svařovací drát 0,8mm (5 kg cívka). LCD Displej Regulační rozsah proudů (A) 20-160 Zatěžovatel: 30% 160A/22V, 60% 113A/19,65V, 100% 88A/13,4V. Průměr drátu (mm) 0,6-1,0 Hmotnost (kg) 13</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>5136</PRICE>
     <STANDARD_PRICE>5136</STANDARD_PRICE>
@@ -35807,7 +36002,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Hmotnost</NAME>
-        <VALUE>14 kg</VALUE>
+        <VALUE>13 kg</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Rozsah regulace proudu</NAME>
@@ -35815,7 +36010,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Pracovní cyklus při maximálním proudu (%)</NAME>
-        <VALUE>40 % při 40 °C</VALUE>
+        <VALUE>30 % při 40 °C</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Průměr svařovacího drátu</NAME>
@@ -35852,10 +36047,6 @@
       <INFORMATION_PARAMETER>
         <NAME>Rychlost podávání</NAME>
         <VALUE>13 m/min</VALUE>
-      </INFORMATION_PARAMETER>
-      <INFORMATION_PARAMETER>
-        <NAME>Zatěžovatel 40%</NAME>
-        <VALUE>160A</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Zatěžovatel 60%</NAME>
@@ -43920,7 +44111,7 @@
       <DEPTH>36.5</DEPTH>
       <WIDTH>19</WIDTH>
       <HEIGHT>65.5</HEIGHT>
-      <WEIGHT>3.824</WEIGHT>
+      <WEIGHT>3.614</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
@@ -45513,6 +45704,94 @@
       <INFORMATION_PARAMETER>
         <NAME>Délka</NAME>
         <VALUE>20 cm</VALUE>
+      </INFORMATION_PARAMETER>
+    </INFORMATION_PARAMETERS>
+    <VISIBILITY>visible</VISIBILITY>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>LP30-BB</CODE>
+    <NAME>LED svítilna (reflektor) aku/220V Procraft LP30bb (bez baterie a nabíječky)</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Aku LED reflektor Procraft LP30 s napájením ze sítě (bez baterie a nabíječky)&lt;/h3&gt;
+&lt;p&gt;Aku LED reflektor Procraft LP30 je pracovní světlo pro dílnu, garáž, stavbu a další špatně osvětlená místa. Tři LED panely s příkonem &lt;strong&gt;30 W&lt;/strong&gt; dávají světelný tok až 3500 lm a jas nastavíte ve třech úrovních. Reflektor napájíte z baterie Procraft &lt;strong&gt;20 V&lt;/strong&gt;, nebo ho přiloženým kabelem připojíte do sítě &lt;strong&gt;230 V&lt;/strong&gt;, takže poslouží jako přenosné i stálé osvětlení. Dodává se bez baterie a nabíječky.&lt;/p&gt;
+&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Napájení z baterie, nebo ze sítě &lt;strong&gt;230 V&lt;/strong&gt;:&lt;/strong&gt; Reflektor pracuje s bateriemi Procraft &lt;strong&gt;20 V&lt;/strong&gt; o kapacitě 2, 4 nebo &lt;strong&gt;8 Ah&lt;/strong&gt;. V dílně ho napájecím kabelem o délce 1,7 m připojíte do zásuvky a &lt;strong&gt;svítí nepřetržitě, bez ohledu na nabití baterie&lt;/strong&gt;. Baterii a kabel nelze používat současně: reflektor napájíte vždy buď baterií, nebo ze sítě.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dvě tlačítka a tři úrovně jasu:&lt;/strong&gt; Jedním tlačítkem reflektor zapnete a vypnete, druhým přepínáte jas 25 %, 50 % nebo 100 %, tedy 900, 1800 nebo 3500 lm. Na nižší jas &lt;strong&gt;svítí z baterie déle&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Až 6 hodin svícení na baterii &lt;strong&gt;2 Ah&lt;/strong&gt;:&lt;/strong&gt; S baterií &lt;strong&gt;2 Ah&lt;/strong&gt; svítí reflektor 6 hodin na 25 % jasu, 3 hodiny na 50 % a 1,5 hodiny na plný výkon. Baterie &lt;strong&gt;4 Ah&lt;/strong&gt; nebo &lt;strong&gt;8 Ah&lt;/strong&gt; dobu svícení prodlouží.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tři LED panely, boční natočíte až o 330°:&lt;/strong&gt; Kromě předního panelu má reflektor dva boční, které natáčíte až o 330°. Světlo tak &lt;strong&gt;nasměrujete tam, kde je potřeba&lt;/strong&gt;, a rovnoměrně osvětlíte širší prostor.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Sklon až 100°:&lt;/strong&gt; Tělo reflektoru nakloníte až o 100° a polohu zajistíte otočným knoflíkem pro nastavení sklonu.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Světlo 5000 K, CRI ≥80:&lt;/strong&gt; Neutrální bílé světlo s teplotou barev 5000 K a indexem podání barev CRI ≥80.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Stojan s podložkami, rukojeť a háček:&lt;/strong&gt; Na spodku stojanu jsou silikonové podložky, díky kterým &lt;strong&gt;reflektor stojí stabilněji na stole&lt;/strong&gt;. Přenášíte ho za rukojeť a zavěsit ho můžete na plastový háček.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ochrana baterie proti hlubokému vybití:&lt;/strong&gt; Když napětí baterie klesne na &lt;strong&gt;13,5 V&lt;/strong&gt;, reflektor se vypne a chrání tak baterii před hlubokým vybitím.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pracovní teplota −15 až +&lt;strong&gt;40 °C&lt;/strong&gt;:&lt;/strong&gt; Reflektor můžete používat při teplotě od −15 do +&lt;strong&gt;40 °C&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Akumulátorová platforma Procraft &lt;strong&gt;20 V&lt;/strong&gt;:&lt;/strong&gt; Reflektor používá stejné baterie &lt;strong&gt;20 V&lt;/strong&gt; jako ostatní aku nářadí Procraft. Pokud už baterii a nabíječku máte, &lt;strong&gt;zaplatíte jen za samotné světlo&lt;/strong&gt;.&lt;/p&gt;
+&lt;h3&gt;Který model vybrat?&lt;/h3&gt;
+&lt;p&gt;Pokud vám stačí menší reflektor s příkonem &lt;strong&gt;20 W&lt;/strong&gt;, podívejte se na model &lt;a href="https://procraft.cz/products/led-svitilna-reflektor-aku220v-procraft-bez-akumulatoru-a-nabijecky-lp20"&gt;LP20&lt;/a&gt;. Kombinace tří natáčecích panelů, světelného toku až 3500 lm a napájení z baterie nebo ze sítě z něj dělá univerzální LED reflektor pro běžnou práci i delší rekonstrukci. Díky verzi bez akumulátoru zaplatíte jen za samotné světlo, baterie ze systému Procraft &lt;strong&gt;20 V&lt;/strong&gt; využijete napříč celým nářadím.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Ten nabízíme také &lt;a href="https://procraft.cz/products/sada-led-svitilna-procraft-lp20-baterie-procraft-202a-a-nabijecka-procraft-2024a-slp2020-2a20-24a-slp2020-2a20-24a"&gt;v sadě s baterií a nabíječkou&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Pracovní světlo do dílny, garáže a skladu&lt;br&gt;Stavební světlo při rekonstrukci a dokončovacích pracích&lt;br&gt;Osvětlení montážních a servisních prací&lt;br&gt;Přenosné světlo na baterii tam, kde není zásuvka&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;LED reflektor Procraft LP30&lt;br&gt;Napájecí kabel 1,7 m&lt;br&gt;Návod&lt;br&gt;Balení karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Baterie a nabíječka nejsou součástí balení.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku LED reflektor Procraft LP30 je praktickou volbou pro kutily a chalupáře, kteří potřebují silné pracovní světlo do dílny, garáže nebo na stavbu&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <MANUFACTURER>Procraft</MANUFACTURER>
+    <EAN>6978880189525</EAN>
+    <SHORT_DESCRIPTION>Příkon 30 W, až 3500 lm, 3 úrovně jasu 900/1800/3500 lm, 3 LED panely (boční natočíte o 330°, sklon až 100°), 5000 K, až 6 h svícení na baterii 2 Ah. Napájení z baterie Procraft 20 V nebo ze sítě 230 V (kabel 1,7 m). Bez baterie a nabíječky.</SHORT_DESCRIPTION>
+    <CURRENCY>CZK</CURRENCY>
+    <PRICE>1239</PRICE>
+    <STANDARD_PRICE>1239</STANDARD_PRICE>
+    <PURCHASE_PRICE>918.00</PURCHASE_PRICE>
+    <VAT>21</VAT>
+    <CATEGORIES>
+      <CATEGORY>Nezařazeno</CATEGORY>
+    </CATEGORIES>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Napětí akumulátoru</NAME>
+        <VALUE>20 V</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Počet akumulátorů v balení</NAME>
+        <VALUE>Bez akumulátoru</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Nabíječka v balení</NAME>
+        <VALUE>Ne</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Napájení</NAME>
+        <VALUE>baterie 20 V nebo síť 230 V</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Příkon</NAME>
+        <VALUE>30 W</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Světelný tok</NAME>
+        <VALUE>3500 lm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Úhel nastavení</NAME>
+        <VALUE>100 (°)</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Stupeň krytí</NAME>
+        <VALUE>IP20</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Třída ochrany</NAME>
+        <VALUE>I</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Materiál</NAME>
+        <VALUE>Nylon PA6</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Obsah balení</NAME>
+        <VALUE>LED reflektor LP30, napájecí kabel 1,7 m, návod</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Hmotnost</NAME>
+        <VALUE>1,65 kg</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Délka síťového kabelu</NAME>
+        <VALUE>1,7 m</VALUE>
       </INFORMATION_PARAMETER>
     </INFORMATION_PARAMETERS>
     <VISIBILITY>visible</VISIBILITY>
@@ -67346,6 +67625,110 @@
     <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>ES34Li-BB</CODE>
+    <NAME>Aku nůžky na větve Procraft ES34Libb (bez baterie a nabíječky)</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Aku nůžky na větve Procraft ES34Libb (bez baterie a nab&amp;iacute;ječky)&lt;/h3&gt;
+&lt;p&gt;Aku nůžky na větve Procraft ES34Li maj&amp;iacute; bezuhl&amp;iacute;kov&amp;yacute; motor o v&amp;yacute;konu &lt;strong&gt;400 W&lt;/strong&gt; a přestřihnou větve až do průměru &lt;strong&gt;40 mm&lt;/strong&gt;. &amp;Scaron;&amp;iacute;řku rozevřen&amp;iacute; čepel&amp;iacute; 15, 25, 35 nebo &lt;strong&gt;40 mm&lt;/strong&gt; přep&amp;iacute;n&amp;aacute;te tlač&amp;iacute;tkem podle s&amp;iacute;ly větve a displej ukazuje zvolen&amp;yacute; průměr, počet střihů i stav baterie. Čepele z oceli SK5 s teflonov&amp;yacute;m povlakem stř&amp;iacute;haj&amp;iacute; čistě a m&amp;eacute;ně se na ně lep&amp;iacute; m&amp;iacute;za. Nůžky pracuj&amp;iacute; s akumul&amp;aacute;tory Procraft &lt;strong&gt;20 V&lt;/strong&gt;, lze je nasadit na prodlužovac&amp;iacute; n&amp;aacute;stavec EP2.0R nebo EP3.0R pro řez ve v&amp;yacute;&amp;scaron;ce a dod&amp;aacute;vaj&amp;iacute; se bez baterie a nab&amp;iacute;ječky.&lt;/p&gt;
+&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Bezuhl&amp;iacute;kov&amp;yacute; motor &lt;strong&gt;400 W&lt;/strong&gt;:&lt;/strong&gt; V&amp;yacute;konn&amp;yacute; bezuhl&amp;iacute;kov&amp;yacute; motor &lt;strong&gt;přestřihne i tvrd&amp;eacute; a silněj&amp;scaron;&amp;iacute; větve&lt;/strong&gt; ovocn&amp;yacute;ch stromů bez zav&amp;aacute;h&amp;aacute;n&amp;iacute;. M&amp;eacute;ně se zahř&amp;iacute;v&amp;aacute;, nevyžaduje v&amp;yacute;měnu uhl&amp;iacute;ků a efektivně využ&amp;iacute;v&amp;aacute; energii akumul&amp;aacute;toru.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Průměr střihu až &lt;strong&gt;40 mm&lt;/strong&gt;:&lt;/strong&gt; Nůžky zvl&amp;aacute;dnou &lt;strong&gt;větve do průměru &lt;strong&gt;40 mm&lt;/strong&gt;&lt;/strong&gt;, takže vět&amp;scaron;inu řezu v sadu uděl&amp;aacute;te bez pilky.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Čtyři &amp;scaron;&amp;iacute;řky rozevřen&amp;iacute; 15 / 25 / 35 / &lt;strong&gt;40 mm&lt;/strong&gt;:&lt;/strong&gt; &amp;Scaron;&amp;iacute;řku přep&amp;iacute;n&amp;aacute;te tlač&amp;iacute;tkem na ovl&amp;aacute;dac&amp;iacute;m panelu podle s&amp;iacute;ly větve. U tenk&amp;yacute;ch v&amp;yacute;honů stač&amp;iacute; men&amp;scaron;&amp;iacute; rozevřen&amp;iacute; a &lt;strong&gt;každ&amp;yacute; střih je rychlej&amp;scaron;&amp;iacute;&lt;/strong&gt;. V&amp;iacute;te, kdy baterii vyměnit, a vid&amp;iacute;te, kolik střihů jste od zapnut&amp;iacute; udělali. Po vypnut&amp;iacute; nůžek se poč&amp;iacute;tadlo vynuluje.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Čepele z oceli SK5 s teflonov&amp;yacute;m povlakem:&lt;/strong&gt; Pevn&amp;aacute; a ostr&amp;aacute; ocel SK5 &lt;strong&gt;stř&amp;iacute;h&amp;aacute; čistě a větve nedrt&amp;iacute;&lt;/strong&gt;. Teflonov&amp;yacute; povlak snižuje třen&amp;iacute; a omezuje ulp&amp;iacute;v&amp;aacute;n&amp;iacute; m&amp;iacute;zy a rostlinn&amp;yacute;ch zbytků.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bezpečn&amp;eacute; spu&amp;scaron;těn&amp;iacute; a uzavřen&amp;iacute; čepel&amp;iacute;:&lt;/strong&gt; Při prvn&amp;iacute;m zapnut&amp;iacute; se nůžky aktivuj&amp;iacute; stiskem vyp&amp;iacute;nače a &lt;strong&gt;dvojit&amp;yacute;m stiskem spou&amp;scaron;tě&lt;/strong&gt;, takže se nespust&amp;iacute; n&amp;aacute;hodně. Před vypnut&amp;iacute;m podrž&amp;iacute;te spou&amp;scaron;ť 5 sekund a čepele se zavřou.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pr&amp;aacute;ce od &amp;minus;10 &amp;deg;C do +60 &amp;deg;C:&lt;/strong&gt; Nůžky zvl&amp;aacute;dnou i &lt;strong&gt;zimn&amp;iacute; a předjarn&amp;iacute; řez ovocn&amp;yacute;ch stromů&lt;/strong&gt;, kdy je na prořez&amp;aacute;v&amp;aacute;n&amp;iacute; nejlep&amp;scaron;&amp;iacute; doba.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Až 8&amp;ndash;10&amp;times; rychlej&amp;scaron;&amp;iacute; pr&amp;aacute;ce než ručn&amp;iacute; nůžky:&lt;/strong&gt; Elektrick&amp;yacute; střih &amp;scaron;etř&amp;iacute; ruce i čas, takže &lt;strong&gt;zvl&amp;aacute;dnete velk&amp;yacute; sad nebo vinici&lt;/strong&gt; bez &amp;uacute;navy z&amp;aacute;pěst&amp;iacute;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Hmotnost &lt;strong&gt;1,05 kg&lt;/strong&gt; bez baterie:&lt;/strong&gt; S &lt;strong&gt;2 Ah&lt;/strong&gt; bateri&amp;iacute; v&amp;aacute;ž&amp;iacute; nůžky &lt;strong&gt;1,35 kg&lt;/strong&gt; a &lt;strong&gt;pohodlně se drž&amp;iacute; jednou rukou&lt;/strong&gt; i při dlouh&amp;eacute;m prořez&amp;aacute;v&amp;aacute;n&amp;iacute;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Akumul&amp;aacute;torov&amp;aacute; platforma Procraft &lt;strong&gt;20 V&lt;/strong&gt;:&lt;/strong&gt; Nůžky pracuj&amp;iacute; s akumul&amp;aacute;tory Procraft &lt;strong&gt;20 V&lt;/strong&gt; o kapacitě 2, 4 nebo &lt;strong&gt;8 Ah&lt;/strong&gt;, kter&amp;eacute; &lt;strong&gt;sd&amp;iacute;l&amp;iacute;te s ostatn&amp;iacute;m aku n&amp;aacute;řad&amp;iacute;m Procraft&lt;/strong&gt;. Ve verzi bez baterie a nab&amp;iacute;ječky plat&amp;iacute;te jen za samotn&amp;yacute; stroj.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kompatibilita s n&amp;aacute;stavci EP2.0R a EP3.0R:&lt;/strong&gt; Nůžky nasad&amp;iacute;te na prodlužovac&amp;iacute; n&amp;aacute;stavec Procraft &lt;a href="https://procraft.cz/products/prodluzovaci-nastavec-pro-retezove-pily-otocny-akumulatorovy-procraft-ep20r"&gt;EP2.0R&lt;/a&gt; (1,2&amp;ndash;2 m) nebo &lt;a href="https://procraft.cz/products/prodluzovaci-nastavec-pro-retezove-pily-otocny-akumulatorovy-procraft-ep30r"&gt;EP3.0R&lt;/a&gt; (1,2&amp;ndash;3 m) a &lt;strong&gt;stř&amp;iacute;h&amp;aacute;te vy&amp;scaron;&amp;scaron;&amp;iacute; větve bez žebř&amp;iacute;ku&lt;/strong&gt;. Na tyči je ovl&amp;aacute;d&amp;aacute;te spou&amp;scaron;t&amp;iacute; dole u rukojeti.&lt;/p&gt;
+&lt;h3&gt;Jak zprovoznit nůžky na prodlužovac&amp;iacute;m n&amp;aacute;stavci:&lt;/h3&gt;
+&lt;p&gt;Nasaďte baterii na tyč n&amp;aacute;stavce a pot&amp;eacute; připojte nůžky&lt;br&gt;Na nůžk&amp;aacute;ch stiskněte tlač&amp;iacute;tko zapnut&amp;iacute;, ozve se p&amp;iacute;pnut&amp;iacute;&lt;br&gt;Podržte kulat&amp;eacute; bezpečnostn&amp;iacute; tlač&amp;iacute;tko na tyči a dvakr&amp;aacute;t rychle stiskněte spou&amp;scaron;ť dole na tyči, p&amp;iacute;pnut&amp;iacute; potvrd&amp;iacute; aktivaci&lt;br&gt;D&amp;aacute;l stř&amp;iacute;hejte jen spou&amp;scaron;t&amp;iacute; na tyči, na nůžk&amp;aacute;ch už nic nemačkejte&lt;/p&gt;
+&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
+&lt;p&gt;Řez ovocn&amp;yacute;ch stromů v sadu a na zahradě&lt;br&gt;Prořez&amp;aacute;v&amp;aacute;n&amp;iacute; vinn&amp;eacute; r&amp;eacute;vy a keřů&lt;br&gt;Odstraňov&amp;aacute;n&amp;iacute; silněj&amp;scaron;&amp;iacute;ch větv&amp;iacute; do průměru &lt;strong&gt;40 mm&lt;/strong&gt;&lt;br&gt;Zimn&amp;iacute; a předjarn&amp;iacute; řez od &amp;minus;10 &amp;deg;C&lt;br&gt;Řez ve v&amp;yacute;&amp;scaron;ce s n&amp;aacute;stavcem EP2.0R nebo EP3.0R&lt;br&gt;&amp;Uacute;prava živ&amp;yacute;ch plotů a okrasn&amp;yacute;ch dřevin&lt;/p&gt;
+&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
+&lt;p&gt;Aku nůžky na větve Procraft ES34Li&lt;br&gt;N&amp;aacute;strčn&amp;yacute; kl&amp;iacute;č&lt;br&gt;2 imbusov&amp;eacute; kl&amp;iacute;če&lt;br&gt;Lahvička s mazivem&lt;br&gt;N&amp;aacute;vod&lt;br&gt;Balen&amp;iacute; karton&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Baterie a nab&amp;iacute;ječka nejsou souč&amp;aacute;st&amp;iacute; balen&amp;iacute;.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;ES34Li jsou nůžky pro sady, vinice a zahrady, kde je potřeba přestřihnout i silněj&amp;scaron;&amp;iacute; větve: motor &lt;strong&gt;400 W&lt;/strong&gt;, průměr střihu až &lt;strong&gt;40 mm&lt;/strong&gt; a čtyři &amp;scaron;&amp;iacute;řky rozevřen&amp;iacute; zvl&amp;aacute;dnou v&amp;yacute;hony i větve do &lt;strong&gt;4 cm&lt;/strong&gt;, zat&amp;iacute;mco displej hl&amp;iacute;d&amp;aacute; baterii a počet střihů. S n&amp;aacute;stavcem EP2.0R nebo EP3.0R dos&amp;aacute;hnete i na vy&amp;scaron;&amp;scaron;&amp;iacute; větve bez žebř&amp;iacute;ku a d&amp;iacute;ky verzi bez akumul&amp;aacute;toru využijete baterie Procraft &lt;strong&gt;20 V&lt;/strong&gt;, kter&amp;eacute; už m&amp;aacute;te.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Procraft</MANUFACTURER>
+    <EAN>6978880189013</EAN>
+    <SHORT_DESCRIPTION>Bezuhlíkový motor 400 W, průměr střihu až 40 mm, 4 šířky rozevření 15/25/35/40 mm, displej se stavem baterie, počtem střihů a zvoleným průměrem, čepele SK5 s teflonem. Lze nasadit na nástavec EP2.0R a EP3.0R. Platforma Procraft 20 V.</SHORT_DESCRIPTION>
+    <CURRENCY>CZK</CURRENCY>
+    <PRICE>1570</PRICE>
+    <STANDARD_PRICE>1570</STANDARD_PRICE>
+    <PURCHASE_PRICE>1163.00</PURCHASE_PRICE>
+    <VAT>21</VAT>
+    <CATEGORIES>
+      <CATEGORY>Nezařazeno</CATEGORY>
+    </CATEGORIES>
+    <LOGISTIC>
+      <DEPTH>34</DEPTH>
+      <WIDTH>12</WIDTH>
+      <HEIGHT>9</HEIGHT>
+      <WEIGHT>1.421</WEIGHT>
+    </LOGISTIC>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Typ motoru</NAME>
+        <VALUE>bezuhlíkový</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Příkon</NAME>
+        <VALUE>400 W</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální průměr střihu</NAME>
+        <VALUE>40 mm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Hmotnost</NAME>
+        <VALUE>1,05 kg</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Pracovní teplota</NAME>
+        <VALUE>-10 až +60 °C ℃</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Akustický tlak LpA</NAME>
+        <VALUE>77 dB(A)</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Akustický výkon LwA</NAME>
+        <VALUE>80 dB(A)</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Úroveň vibrací</NAME>
+        <VALUE>2 m/s2</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Třída ochrany</NAME>
+        <VALUE>III</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Stupeň krytí</NAME>
+        <VALUE>IP20</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Napětí akumulátoru</NAME>
+        <VALUE>20 V</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Šířka</NAME>
+        <VALUE>12 cm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Výška</NAME>
+        <VALUE>9 cm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Délka</NAME>
+        <VALUE>34 cm</VALUE>
+      </INFORMATION_PARAMETER>
+    </INFORMATION_PARAMETERS>
+    <VISIBILITY>visible</VISIBILITY>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>CS60-BB</CODE>
     <NAME>Aku pájecí stanice Procraft CS60bb (bez baterie a nabíječky)</NAME>
     <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Aku p&amp;aacute;jec&amp;iacute; stanice Procraft CS60bb (bez baterie a nab&amp;iacute;ječky)&lt;/h3&gt;
@@ -70067,8 +70450,8 @@
       <HEIGHT>25.5</HEIGHT>
       <WEIGHT>0.48</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Sada rázových bitů Procraft IBS-41, S2">https://media.procraft.cz/goods/images/qnvHLSGji4z7b2no0gw6GYcJzv9tQ1Uj0HJSbbjy.jpg</IMAGE>
       <IMAGE description="Sada rázových bitů Procraft IBS-41, S2 2">https://media.procraft.cz/goods/images/ZNbHxGVOTcFV08P2dBBMTtEnQ99sG4249Pge9RIq.jpg</IMAGE>
@@ -80128,16 +80511,13 @@
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/74SAkkfJV1gVAwVSHu8UzNGR4BTroWM3hXKDYuLE.jpg</IMAGE>
-      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/V8nUldPyfVbfCZtzWVp5elHbQ5xl9VFXOWoFXQfW.jpg</IMAGE>
-      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 3">https://media.procraft.cz/goods/images/q2yghxSGE69Yym57OadjiVbfYWLohojICaAec31P.jpg</IMAGE>
-      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 4">https://media.procraft.cz/goods/images/xs3ycY4f7P9D6uytIpvDh5A2EB8xaRnzo3LlcfM7.jpg</IMAGE>
-      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 5">https://media.procraft.cz/goods/images/WHO6UoVhLiQQEaVRyoS89plPyanMlPvnF6fPv3Sy.jpg</IMAGE>
-      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 6">https://media.procraft.cz/goods/images/EcmDNum0sX3keN2sdxHgyFAf25aTa2i7oIOBIxiL.jpg</IMAGE>
-      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 7">https://media.procraft.cz/goods/images/JH1phCdkP9JgvX67rfx4tlZPNNxF3lCcJm8yBzXk.jpg</IMAGE>
-      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 8">https://media.procraft.cz/goods/images/5Yy9lu7kXZQjiu8JeUQ9GsunR4mksEDwKwDfCeTc.jpg</IMAGE>
-      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 9">https://media.procraft.cz/goods/images/hWpgxrYgLjN0eoFTMIYLRTVTc5MwRcmjVQrVJmya.jpg</IMAGE>
-      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 10">https://media.procraft.cz/goods/images/BfRZnB8xVbAigbYKgkApDAOPUW01PLKuV3hQqMLq.jpg</IMAGE>
+      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/BfRZnB8xVbAigbYKgkApDAOPUW01PLKuV3hQqMLq.jpg</IMAGE>
+      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/vxH0rjx872cxD3W9uvbnay3etPhjyJxWPwZ6L8AX.jpg</IMAGE>
+      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 3">https://media.procraft.cz/goods/images/jrLcfTuwOO8uf6wqnvcuuux5ulzD9raK3RHmxRPN.jpg</IMAGE>
+      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 4">https://media.procraft.cz/goods/images/v0ZFqzbMXq1lHkrEkV9C64NHRjSxsFpT3iBW1FKC.jpg</IMAGE>
+      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 5">https://media.procraft.cz/goods/images/k7CBv2DIQAoeJgFCsHeztUBcDMmsuQhP3Y2cxWoL.jpg</IMAGE>
+      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 6">https://media.procraft.cz/goods/images/5kos7G5AwM0nIJP5Uutqg2Ur5hKqxJQCyg9okPCl.jpg</IMAGE>
+      <IMAGE description="Aku excentrická bruska Procraft PX20BL (bez baterie a nabíječky) 7">https://media.procraft.cz/goods/images/d0ZWwylxibld3025y8jMrx118YpJyNxlkc935C38.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
