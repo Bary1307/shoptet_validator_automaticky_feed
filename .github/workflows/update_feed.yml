@@ -34,7 +34,7 @@ jobs:
 
       - name: Převod feedů podle úloh v jobs/
         env:
-          ALL_SECRETS: ${{ toJSON(secrets) }}
+          FEED_URL: ${{ secrets.FEED_URL }}
         run: python run_feed.py --all jobs ${{ inputs.force && '--force' || '' }}
 
       - name: Uložení změněných feedů do repozitáře
