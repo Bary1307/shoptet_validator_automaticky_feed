@@ -20119,8 +20119,8 @@
       <HEIGHT>73</HEIGHT>
       <WEIGHT>32</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Průmyslový odvlhčovač Procraft DH50">https://media.procraft.cz/goods/images/jYtsvKPTnfEMYn9jrfgSQ2CgtlXOi2fxfrByMK7K.jpg</IMAGE>
       <IMAGE description="Průmyslový odvlhčovač Procraft DH50 2">https://media.procraft.cz/goods/images/ILtTZvmqR1VuDvt6GzCMFFEwjg10ZD3c9lZm9FtX.jpg</IMAGE>
