@@ -9315,7 +9315,7 @@
       <DEPTH>28</DEPTH>
       <WIDTH>10</WIDTH>
       <HEIGHT>45.5</HEIGHT>
-      <WEIGHT>3.6</WEIGHT>
+      <WEIGHT>4.634</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -49697,8 +49697,8 @@
       <HEIGHT>25</HEIGHT>
       <WEIGHT>4.7</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Frézka Procraft POB1700">https://media.procraft.cz/goods/images/U4mbmweqvRZRGDfNgLDVFOtxUWPOURridPcaA753.jpg</IMAGE>
       <IMAGE description="Frézka Procraft POB1700 2">https://media.procraft.cz/goods/images/dsuB6kcdlusXm50d8nRJBSSLmwO8xPRDRlEnEwDn.jpg</IMAGE>
@@ -62428,8 +62428,8 @@
       <HEIGHT>21</HEIGHT>
       <WEIGHT>4.07</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Frézka horní Procraft POB1200H">https://media.procraft.cz/goods/images/nCoDm6UxTlAre6kZY1hLVUPAikWLe6MvF865txrM.jpg</IMAGE>
       <IMAGE description="Frézka horní Procraft POB1200H 2">https://media.procraft.cz/goods/images/WXNba0jy5jSmamPpwI6eerh6Eoin1zxcx38M6noO.jpg</IMAGE>
@@ -65392,8 +65392,8 @@
       <HEIGHT>29</HEIGHT>
       <WEIGHT>5.7</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Ostřička pilových kotoučů Procraft SS350">https://media.procraft.cz/goods/images/EpMNIXyoSxxeOKttK0FU7RcxVqbIixzhqURzCwUe.jpg</IMAGE>
       <IMAGE description="Ostřička pilových kotoučů Procraft SS350 2">https://media.procraft.cz/goods/images/RGYfalPRSsg1H6LZjF8APTJ5C0ItYIrYAHoXgFwK.jpg</IMAGE>
