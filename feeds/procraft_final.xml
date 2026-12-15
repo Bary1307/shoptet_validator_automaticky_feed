@@ -9315,7 +9315,7 @@
       <DEPTH>28</DEPTH>
       <WIDTH>10</WIDTH>
       <HEIGHT>45.5</HEIGHT>
-      <WEIGHT>4.634</WEIGHT>
+      <WEIGHT>3.6</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -11925,8 +11925,8 @@
       <HEIGHT>33</HEIGHT>
       <WEIGHT>24.7</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP35">https://media.procraft.cz/goods/images/GcVJOIwsjNeFOIcRSTIWgzXn1opQZYNRED59PRVg.jpg</IMAGE>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP35 2">https://media.procraft.cz/goods/images/Skya8OOWJH9LViQA73vzQmTgAktyPtSrfiV9lzEN.jpg</IMAGE>
@@ -16556,7 +16556,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>52</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>7.57</WEIGHT>
+      <WEIGHT>7.58</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -17213,8 +17213,8 @@
       <HEIGHT>48</HEIGHT>
       <WEIGHT>46.6</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP45">https://media.procraft.cz/goods/images/X4xkt1gk6TpplVBPnxDNLh3akvN6ue2pemiL8cMg.jpg</IMAGE>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP45 2">https://media.procraft.cz/goods/images/NrDi0ZCtqqbefALIua7loeKdbsd5C5A1o45zlXZt.jpg</IMAGE>
@@ -18101,7 +18101,7 @@
       <DEPTH>150</DEPTH>
       <WIDTH>18</WIDTH>
       <HEIGHT>42</HEIGHT>
-      <WEIGHT>5.285</WEIGHT>
+      <WEIGHT>5.29</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -19730,8 +19730,8 @@
       <HEIGHT>44</HEIGHT>
       <WEIGHT>46.15</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP55">https://media.procraft.cz/goods/images/UQ3EJpoSItTbqDHtQMfUcMt1qGX52qEmtxRHZS9z.jpg</IMAGE>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP55 2">https://media.procraft.cz/goods/images/COh7csksbgzEFnQIPyC1RvGH6TaEpR0orfH6xmcT.jpg</IMAGE>
@@ -23206,33 +23206,23 @@
   </SHOPITEM>
   <SHOPITEM>
     <CODE>SCW20</CODE>
-    <NAME>Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Sada aku tlakov&amp;aacute; myčka Procraft + baterie 20/&lt;strong&gt;4 Ah&lt;/strong&gt; a nab&amp;iacute;ječka 20/2.4A&lt;/h3&gt;
-&lt;p&gt;Aku tlakov&amp;aacute; myčka Procraft &lt;strong&gt;CW20&lt;/strong&gt; s baterie a nab&amp;iacute;ječkou nab&amp;iacute;z&amp;iacute; mobiln&amp;iacute; a efektivn&amp;iacute; či&amp;scaron;těn&amp;iacute; s tlakem až 30 bar a třemi &amp;uacute;rovněmi v&amp;yacute;konu. D&amp;iacute;ky bezuhl&amp;iacute;kov&amp;eacute;mu motoru, trojit&amp;eacute;mu p&amp;iacute;stov&amp;eacute;mu čerpadlu a možnosti čerpat vodu z libovoln&amp;eacute;ho zdroje je ide&amp;aacute;ln&amp;iacute; pro myt&amp;iacute; vozidel, zahradn&amp;iacute; techniky, teras či vybaven&amp;iacute; na chatě nebo v ter&amp;eacute;nu.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Absolutn&amp;iacute; mobilita&lt;/strong&gt; (Aku provoz): D&amp;iacute;ky nap&amp;aacute;jen&amp;iacute; z &lt;strong&gt;20 V&lt;/strong&gt; &lt;strong&gt;4 Ah&lt;/strong&gt; akumul&amp;aacute;toru umožňuje myčka efektivn&amp;iacute; či&amp;scaron;těn&amp;iacute; &lt;strong&gt;kdekoli&lt;/strong&gt;, bez nutnosti připojen&amp;iacute; k elektrick&amp;eacute; s&amp;iacute;ti. Ide&amp;aacute;ln&amp;iacute; pro použit&amp;iacute; na zahradě, chatě, nebo v ter&amp;eacute;nu.&lt;br&gt;Je kompatibiln&amp;iacute; se na&amp;scaron;imi bateriemi.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bezuhl&amp;iacute;kov&amp;yacute; motor:&lt;/strong&gt; Zaji&amp;scaron;ťuje del&amp;scaron;&amp;iacute; životnost zař&amp;iacute;zen&amp;iacute;, vy&amp;scaron;&amp;scaron;&amp;iacute; v&amp;yacute;kon, optimalizovanou spotřebu energie a ti&amp;scaron;&amp;scaron;&amp;iacute; provoz.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tři nastaviteln&amp;eacute; &amp;uacute;rovně v&amp;yacute;konu:&lt;/strong&gt; S možnost&amp;iacute; volby n&amp;iacute;zk&amp;eacute;, středn&amp;iacute; a vysok&amp;eacute; &amp;uacute;rovně (s v&amp;yacute;konem&lt;strong&gt; 154/198/&lt;strong&gt;260 W&lt;/strong&gt;&lt;/strong&gt;) a nastaviteln&amp;yacute;m tlakem (&lt;strong&gt;22/27/30 barů&lt;/strong&gt;) můžete přizpůsobit &lt;strong&gt;s&amp;iacute;lu&lt;/strong&gt; či&amp;scaron;těn&amp;iacute; konkr&amp;eacute;tn&amp;iacute;mu povrchu a m&amp;iacute;ře zneči&amp;scaron;těn&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;Nav&amp;iacute;c jsou zde &lt;strong&gt;světeln&amp;eacute; indik&amp;aacute;tory s jasn&amp;yacute;m a srozumiteln&amp;yacute;m označen&amp;iacute;m&lt;/strong&gt;, takže vždy snadno pozn&amp;aacute;te, jak&amp;yacute; &lt;strong&gt;režim&lt;/strong&gt; je pr&amp;aacute;vě nastaven, a tak&amp;eacute; &lt;strong&gt;stav nabit&amp;iacute; &lt;/strong&gt;baterie.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dostatečn&amp;yacute; tlak a průtok:&lt;/strong&gt; Maxim&amp;aacute;ln&amp;iacute; tlak &lt;strong&gt;30 bar&lt;/strong&gt; a průtok až &lt;strong&gt;&lt;strong&gt;180 l&lt;/strong&gt;/h&lt;/strong&gt; zaji&amp;scaron;ťuj&amp;iacute; efektivn&amp;iacute; odstraněn&amp;iacute; nečistot i bez př&amp;iacute;m&amp;eacute;ho napojen&amp;iacute; na vodovodn&amp;iacute; řad.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Trojit&amp;eacute; p&amp;iacute;stov&amp;eacute; čerpadlo:&lt;/strong&gt; Tato technologie zaručuje spolehliv&amp;yacute; provoz a efektivn&amp;iacute; tvorbu tlaku vody.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Flexibiln&amp;iacute; př&amp;iacute;vod vody&lt;/strong&gt;: D&amp;iacute;ky 5metrov&amp;eacute; hadici můžete čerpat vodu z jak&amp;eacute;hokoli zdroje, jako je sud s de&amp;scaron;ťovou vodou, k&amp;yacute;bl.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Způsob nap&amp;aacute;jen&amp;iacute; vodou:&lt;/strong&gt; Tato aku myčka je prim&amp;aacute;rně konstruov&amp;aacute;na jako samonas&amp;aacute;vac&amp;iacute; (&lt;strong&gt;z kybl&amp;iacute;ku, barelu nebo PET lahve&lt;/strong&gt;).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Připojen&amp;iacute; na vodovodn&amp;iacute; ř&amp;aacute;d:&lt;/strong&gt; Myčku nedoporučujeme připojovat př&amp;iacute;mo na vodovodn&amp;iacute; ř&amp;aacute;d bez dodatečn&amp;eacute;ho př&amp;iacute;slu&amp;scaron;enstv&amp;iacute;. &lt;strong&gt;Př&amp;iacute;stroj nedisponuje funkc&amp;iacute; "Aqua Stop"&lt;/strong&gt;, což znamen&amp;aacute;, že při připojen&amp;iacute; na tlakovou vodu bude voda samovolně prot&amp;eacute;kat tryskou, i když nen&amp;iacute; myčka zapnut&amp;aacute;. Pro plnohodnotn&amp;eacute; použ&amp;iacute;v&amp;aacute;n&amp;iacute; s vodovodn&amp;iacute;m ř&amp;aacute;dem je nutn&amp;eacute; dokoupit speci&amp;aacute;ln&amp;iacute; adapt&amp;eacute;r s regulac&amp;iacute; tlaku/ventilem.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&amp;Scaron;irok&amp;yacute; rozsah teploty vody:&lt;/strong&gt; Myčka je schopna pracovat s vodou o teplotě &lt;strong&gt;od 0&amp;deg;C do 40&amp;deg;C&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ergonomick&amp;aacute; rukojeť:&lt;/strong&gt; &amp;nbsp;kter&amp;aacute; zaji&amp;scaron;ťuje pohodln&amp;yacute; a bezpečn&amp;yacute; &amp;uacute;chop i při del&amp;scaron;&amp;iacute; pr&amp;aacute;ci s n&amp;aacute;řad&amp;iacute;m.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Souč&amp;aacute;st&amp;iacute; je tak&amp;eacute; bezpečnostn&amp;iacute; tlač&amp;iacute;tko&lt;/strong&gt;, kter&amp;eacute; chr&amp;aacute;n&amp;iacute; uživatele před &lt;strong&gt;ne&amp;uacute;mysln&amp;yacute;m&lt;/strong&gt; spu&amp;scaron;těn&amp;iacute;m př&amp;iacute;stroje.&lt;/p&gt;
-&lt;p&gt;Myčka je dod&amp;aacute;v&amp;aacute;na v &lt;strong&gt;odoln&amp;eacute;m plastov&amp;eacute;m&lt;/strong&gt; kufru, kter&amp;yacute; zaji&amp;scaron;ťuje snadn&amp;eacute; přen&amp;aacute;&amp;scaron;en&amp;iacute; i bezpečn&amp;eacute; uložen&amp;iacute; cel&amp;eacute;ho př&amp;iacute;slu&amp;scaron;enstv&amp;iacute;. Je vybaven&amp;aacute; multifunkčn&amp;iacute; tryskou s &lt;strong&gt;6&lt;/strong&gt; nastaviteln&amp;yacute;mi&lt;strong&gt; typy paprsků&lt;/strong&gt;.&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Či&amp;scaron;těn&amp;iacute; vozidel: Perfektn&amp;iacute; pro myt&amp;iacute; automobilů, motocyklů, j&amp;iacute;zdn&amp;iacute;ch kol, čtyřkolek a karavanů, a to i v m&amp;iacute;stech &lt;strong&gt;bez př&amp;iacute;stupu k vodovodn&amp;iacute;mu kohoutku&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&amp;Uacute;klid zahradn&amp;iacute; techniky: &lt;strong&gt;Snadno vyčist&amp;iacute;&lt;/strong&gt; sekačky, zahradn&amp;iacute; n&amp;aacute;řad&amp;iacute;, kolečka a dal&amp;scaron;&amp;iacute; vybaven&amp;iacute; od bl&amp;aacute;ta a nečistot.&lt;/p&gt;
-&lt;p&gt;Terasy, balkony a zahradn&amp;iacute; n&amp;aacute;bytek: Ide&amp;aacute;ln&amp;iacute; pro &lt;strong&gt;rychl&amp;eacute; či&amp;scaron;těn&amp;iacute;&lt;/strong&gt; zahradn&amp;iacute;ho n&amp;aacute;bytku, men&amp;scaron;&amp;iacute;ch teras, balkonů nebo schodů.&lt;/p&gt;
-&lt;p&gt;Kempov&amp;aacute;n&amp;iacute; a outdoorov&amp;eacute; aktivity: Nezbytn&amp;yacute; pomocn&amp;iacute;k pro &amp;uacute;klid vybaven&amp;iacute;, obuvi nebo i sprchov&amp;aacute;n&amp;iacute; v ter&amp;eacute;nu.&lt;/p&gt;
-&lt;p&gt;Chaty a pozemky bez inžen&amp;yacute;rsk&amp;yacute;ch s&amp;iacute;t&amp;iacute;: Poskytuje možnost efektivn&amp;iacute;ho či&amp;scaron;těn&amp;iacute; tam, kde nen&amp;iacute; k dispozici elektrick&amp;aacute; energie ani pevn&amp;yacute; př&amp;iacute;vod vody.&lt;/p&gt;
-&lt;p&gt;Jemn&amp;eacute; či&amp;scaron;těn&amp;iacute;: D&amp;iacute;ky regulaci v&amp;yacute;konu lze s niž&amp;scaron;&amp;iacute;mi tlaky &lt;strong&gt;čistit i citlivěj&amp;scaron;&amp;iacute; povrchy.&lt;/strong&gt;&lt;/p&gt;
-&lt;h3&gt;Obsah Balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Aku tlakov&amp;aacute; myčka Procraft CW20&lt;br&gt;Baterie &lt;strong&gt;20 V&lt;/strong&gt;/&lt;strong&gt;4 Ah&lt;/strong&gt;&amp;nbsp;&lt;br&gt;Nab&amp;iacute;ječka &lt;strong&gt;20 V&lt;/strong&gt;/2.4A&lt;br&gt;Tryska 6 v 1&lt;br&gt;Prodlužovac&amp;iacute; n&amp;aacute;stavec&lt;br&gt;Rychlospojka&lt;br&gt;5m vodn&amp;iacute; hadice&lt;br&gt;N&amp;aacute;stavec na lahev s čistic&amp;iacute;m prostředkem&lt;br&gt;Drž&amp;aacute;k na vodn&amp;iacute; hadici&lt;br&gt;Tlakově nastaviteln&amp;aacute; pěnovac&amp;iacute; n&amp;aacute;doba&lt;br&gt;Filtr&lt;br&gt;Odoln&amp;yacute; kufr&lt;/p&gt;
-&lt;p&gt;Aku tlakov&amp;aacute; myčka Procraft &lt;strong&gt;SCW20&lt;/strong&gt; představuje revolučn&amp;iacute; ře&amp;scaron;en&amp;iacute; pro každ&amp;eacute;ho, kdo hled&amp;aacute; efektivn&amp;iacute; a flexibiln&amp;iacute; způsob či&amp;scaron;těn&amp;iacute; bez omezen&amp;iacute;. D&amp;iacute;ky bezdr&amp;aacute;tov&amp;eacute;mu provozu, třem &amp;uacute;rovn&amp;iacute;m v&amp;yacute;konu a schopnosti čerpat vodu z jak&amp;eacute;hokoli zdroje je ide&amp;aacute;ln&amp;iacute;m pomocn&amp;iacute;kem pro rychl&amp;eacute; a důkladn&amp;eacute; myt&amp;iacute; vozidel, zahradn&amp;iacute; techniky, teras či vybaven&amp;iacute; v m&amp;iacute;stech, kde je př&amp;iacute;stup k elektřině a vodě omezen&amp;yacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <NAME>Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Sada aku tlaková myčka Procraft + baterie 20/&lt;strong&gt;4 Ah&lt;/strong&gt; a nabíječka 20/2.4A&lt;/h3&gt;
+&lt;p&gt;Aku tlaková myčka Procraft &lt;strong&gt;CW20&lt;/strong&gt; s baterie a nabíječkou nabízí mobilní a efektivní čištění s tlakem až 30 bar a třemi úrovněmi výkonu. Díky bezuhlíkovému motoru, trojitému pístovému čerpadlu a možnosti čerpat vodu z libovolného zdroje je ideální pro mytí vozidel, zahradní techniky, teras či vybavení na chatě nebo v terénu.&lt;/p&gt;
+&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Absolutní mobilita&lt;/strong&gt; (Aku provoz): Díky napájení z &lt;strong&gt;20 V&lt;/strong&gt; &lt;strong&gt;4 Ah&lt;/strong&gt; akumulátoru umožňuje myčka efektivní čištění &lt;strong&gt;kdekoli&lt;/strong&gt;, bez nutnosti připojení k elektrické síti. Ideální pro použití na zahradě, chatě, nebo v terénu.&lt;br&gt;Je kompatibilní se našimi bateriemi.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bezuhlíkový motor:&lt;/strong&gt; Zajišťuje delší životnost zařízení, vyšší výkon, optimalizovanou spotřebu energie a tišší provoz.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tři nastavitelné úrovně výkonu:&lt;/strong&gt; S možností volby nízké, střední a vysoké úrovně (s výkonem&lt;strong&gt; 154/198/&lt;strong&gt;260 W&lt;/strong&gt;&lt;/strong&gt;) a nastavitelným tlakem (&lt;strong&gt;22/27/30 barů&lt;/strong&gt;) můžete přizpůsobit &lt;strong&gt;sílu&lt;/strong&gt; čištění konkrétnímu povrchu a míře znečištění.&lt;/p&gt;
+&lt;p&gt;Navíc jsou zde &lt;strong&gt;světelné indikátory s jasným a srozumitelným označením&lt;/strong&gt;, takže vždy snadno poznáte, jaký &lt;strong&gt;režim&lt;/strong&gt; je právě nastaven, a také &lt;strong&gt;stav nabití &lt;/strong&gt;baterie.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dostatečný tlak a průtok:&lt;/strong&gt; Maximální tlak &lt;strong&gt;30 bar&lt;/strong&gt; a průtok až &lt;strong&gt;&lt;strong&gt;180 l&lt;/strong&gt;/h&lt;/strong&gt; zajišťují efektivní odstranění nečistot i bez přímého napojení na vodovodní řad.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Trojité pístové čerpadlo:&lt;/strong&gt; Tato technologie zaručuje spolehlivý provoz a efektivní tvorbu tlaku vody.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Flexibilní přívod vody&lt;/strong&gt;: Díky 5metrové hadici můžete čerpat vodu z jakéhokoli zdroje, jako je sud s dešťovou vodou, kýbl.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Způsob napájení vodou:&lt;/strong&gt; Tato aku myčka je primárně konstruována jako samonasávací (&lt;strong&gt;z kyblíku, barelu nebo PET lahve&lt;/strong&gt;).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Připojení na vodovodní řád:&lt;/strong&gt; Myčku nedoporučujeme připojovat přímo na vodovodní řád bez dodatečného příslušenství. &lt;strong&gt;Přístroj nedisponuje funkcí "Aqua Stop"&lt;/strong&gt;, což znamená, že při připojení na tlakovou vodu bude voda samovolně protékat tryskou, i když není myčka zapnutá. Pro plnohodnotné používání s vodovodním řádem je nutné dokoupit speciální adaptér s regulací tlaku/ventilem.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Široký rozsah teploty vody:&lt;/strong&gt; Myčka je schopna pracovat s vodou o teplotě &lt;strong&gt;od &lt;strong&gt;0 °C&lt;/strong&gt; do &lt;strong&gt;40 °C&lt;/strong&gt;&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ergonomická rukojeť:&lt;/strong&gt; která zajišťuje pohodlný a bezpečný úchop i při delší práci s nářadím.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Součástí je také bezpečnostní tlačítko&lt;/strong&gt;, které chrání uživatele před &lt;strong&gt;neúmyslným&lt;/strong&gt; spuštěním přístroje.&lt;/p&gt;
+&lt;p&gt;Myčka je dodávána v &lt;strong&gt;odolném plastovém&lt;/strong&gt; kufru, který zajišťuje snadné přenášení i bezpečné uložení celého příslušenství. Díky bezdrátovému provozu, třem úrovním výkonu a schopnosti čerpat vodu z jakéhokoli zdroje je ideálním pomocníkem pro rychlé a důkladné mytí vozidel, zahradní techniky, teras či vybavení v místech, kde je přístup k elektřině a vodě omezený.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Je vybavená multifunkční tryskou s &lt;strong&gt;6&lt;/strong&gt; nastavitelnými&lt;strong&gt; typy paprsků&lt;/strong&gt;.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Čištění vozidel: Perfektní pro mytí automobilů, motocyklů, jízdních kol, čtyřkolek a karavanů, a to i v místech &lt;strong&gt;bez přístupu k vodovodnímu kohoutku&lt;/strong&gt;.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Úklid zahradní techniky: &lt;strong&gt;Snadno vyčistí&lt;/strong&gt; sekačky, zahradní nářadí, kolečka a další vybavení od bláta a nečistot.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Terasy, balkony a zahradní nábytek: Ideální pro &lt;strong&gt;rychlé čištění&lt;/strong&gt; zahradního nábytku, menších teras, balkonů nebo schodů.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Kempování a outdoorové aktivity: Nezbytný pomocník pro úklid vybavení a obuvi.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Chaty a pozemky bez inženýrských sítí: Poskytuje možnost efektivního čištění tam, kde není k dispozici elektrická energie ani pevný přívod vody.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Jemné čištění: Díky regulaci výkonu lze s nižšími tlaky &lt;strong&gt;čistit i citlivější povrchy.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah Balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku tlaková myčka Procraft CW20&lt;br&gt;Baterie 20V/4Ah &lt;br&gt;Nabíječka 20V/2.4A&lt;br&gt;Tryska 6 v 1&lt;br&gt;Prodlužovací nástavec&lt;br&gt;Rychlospojka&lt;br&gt;5m vodní hadice&lt;br&gt;Nástavec na lahev s čisticím prostředkem&lt;br&gt;Držák na vodní hadici&lt;br&gt;Tlakově nastavitelná pěnovací nádoba&lt;br&gt;Filtr&lt;br&gt;Odolný kufr&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku tlaková myčka Procraft &lt;strong&gt;SCW20&lt;/strong&gt; představuje revoluční řešení pro každého, kdo hledá efektivní a flexibilní způsob čištění bez omezení&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6978880181864</EAN>
     <SHORT_DESCRIPTION>Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/2.4A 30 bar 20V, tři úrovně výkonu (W) 154/198/260, Jmenovitý tlak (bar) 22/27/30, Jmenovitý průtok (l/h) 100/150/180, Délka hadice(m) 5, teplota vody (°C) 0-40</SHORT_DESCRIPTION>
@@ -23248,36 +23238,36 @@
       <DEPTH>33</DEPTH>
       <WIDTH>44</WIDTH>
       <HEIGHT>15</HEIGHT>
-      <WEIGHT>4.8</WEIGHT>
+      <WEIGHT>5.173</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1">https://media.procraft.cz/goods/images/PXfAqH96PZVWIhiz2Y9HhiuonpvFcsoscB2BUjkD.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 2">https://media.procraft.cz/goods/images/MaVdqHL0Yo0YnhCZMCSlkNRoFioC2RYNnYW6AbhC.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 3">https://media.procraft.cz/goods/images/wVSMLEJZFLH4VorXUCHYK2AKUkJMPvT8UcsQIABn.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 4">https://media.procraft.cz/goods/images/ggNwqELPRsATWsNQqQD26LjRmwd6FrvXIMM0VL1D.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 5">https://media.procraft.cz/goods/images/HKWZS2xJZiLj6JG0PhUUF3l3eQAnlSR7YegCHPAv.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 6">https://media.procraft.cz/goods/images/QTOOtyE3OoHHqZeNbEMGcPgkPFUu35UAJKM84rKr.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 7">https://media.procraft.cz/goods/images/y97Iih7vjYocMImDDUxCHi1PsVPZBGgyg4jyHKzk.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 8">https://media.procraft.cz/goods/images/seRhc2OFU985hjfG8LA1OlN1kqfSwyLvyJOdiqUr.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 9">https://media.procraft.cz/goods/images/YkKujoH1CHwE6ckIxzYgo6BvTBGg1QuYu7uYtsjT.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 10">https://media.procraft.cz/goods/images/DzfUvJXzVoA8w0rplONoOibh7kDZonNEb5yEtHo5.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 11">https://media.procraft.cz/goods/images/PPliU5jFDOz7EqumcoaAiLuoO7XrtMZ98CYOh4go.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 12">https://media.procraft.cz/goods/images/pGXmoXS4yrrwHK0hvteEg5rMxCeAN6juBDxgq4et.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 13">https://media.procraft.cz/goods/images/ta9da3IQihlIm0spDjUFcH2Z897viPK9iH7zyElT.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 14">https://media.procraft.cz/goods/images/7aNpWQRV6cOSGJPLA7HsiP8NsyHJTTesRDxKfajZ.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 15">https://media.procraft.cz/goods/images/CsppEB2qyEyx17AvI0qpiuX5TMMUm0POPf91zGLE.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 16">https://media.procraft.cz/goods/images/tZXXY3W8U3DU0vY50EGMcZZl797sWNlrte4GPrf3.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 17">https://media.procraft.cz/goods/images/eQWG6db7RnqfbePtFdhqxbFRU4cIhwWJVoAs3qyI.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 18">https://media.procraft.cz/goods/images/f8rRz7ckjLuFXAW0qxYbcxcbqsxBEe4T46B6krnz.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 19">https://media.procraft.cz/goods/images/uw1DJDovOECVtwkktN6c4dspFEXAwuPXjcW1zJPQ.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 20">https://media.procraft.cz/goods/images/Q4DnpkuUec4CZERlHQruOLLmBSd9SMMIsHfgbXqs.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 21">https://media.procraft.cz/goods/images/IKCcahHdSnaGv88En5y2WC5OcotedrlSxdkzpMne.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 22">https://media.procraft.cz/goods/images/rf5CxPKQptTlj3mejiy4SylnSg71ESBbxmj5STkg.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 23">https://media.procraft.cz/goods/images/yL1pXLPPXds4EBPDzXoexERm8PXc8PoXBf7WU1IY.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 24">https://media.procraft.cz/goods/images/u49jxrgBjK7Esiw2Sq64ZWON8tCpOoXrgTOKEkUp.jpg</IMAGE>
-      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20/1 25">https://media.procraft.cz/goods/images/zLrVoEV41dZwna8Su44exqJ4PxHjBapJnSftkIVB.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka">https://media.procraft.cz/goods/images/PXfAqH96PZVWIhiz2Y9HhiuonpvFcsoscB2BUjkD.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 2">https://media.procraft.cz/goods/images/MaVdqHL0Yo0YnhCZMCSlkNRoFioC2RYNnYW6AbhC.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 3">https://media.procraft.cz/goods/images/wVSMLEJZFLH4VorXUCHYK2AKUkJMPvT8UcsQIABn.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 4">https://media.procraft.cz/goods/images/ggNwqELPRsATWsNQqQD26LjRmwd6FrvXIMM0VL1D.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 5">https://media.procraft.cz/goods/images/HKWZS2xJZiLj6JG0PhUUF3l3eQAnlSR7YegCHPAv.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 6">https://media.procraft.cz/goods/images/QTOOtyE3OoHHqZeNbEMGcPgkPFUu35UAJKM84rKr.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 7">https://media.procraft.cz/goods/images/y97Iih7vjYocMImDDUxCHi1PsVPZBGgyg4jyHKzk.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 8">https://media.procraft.cz/goods/images/seRhc2OFU985hjfG8LA1OlN1kqfSwyLvyJOdiqUr.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 9">https://media.procraft.cz/goods/images/YkKujoH1CHwE6ckIxzYgo6BvTBGg1QuYu7uYtsjT.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 10">https://media.procraft.cz/goods/images/DzfUvJXzVoA8w0rplONoOibh7kDZonNEb5yEtHo5.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 11">https://media.procraft.cz/goods/images/PPliU5jFDOz7EqumcoaAiLuoO7XrtMZ98CYOh4go.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 12">https://media.procraft.cz/goods/images/pGXmoXS4yrrwHK0hvteEg5rMxCeAN6juBDxgq4et.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 13">https://media.procraft.cz/goods/images/ta9da3IQihlIm0spDjUFcH2Z897viPK9iH7zyElT.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 14">https://media.procraft.cz/goods/images/7aNpWQRV6cOSGJPLA7HsiP8NsyHJTTesRDxKfajZ.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 15">https://media.procraft.cz/goods/images/CsppEB2qyEyx17AvI0qpiuX5TMMUm0POPf91zGLE.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 16">https://media.procraft.cz/goods/images/tZXXY3W8U3DU0vY50EGMcZZl797sWNlrte4GPrf3.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 17">https://media.procraft.cz/goods/images/eQWG6db7RnqfbePtFdhqxbFRU4cIhwWJVoAs3qyI.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 18">https://media.procraft.cz/goods/images/f8rRz7ckjLuFXAW0qxYbcxcbqsxBEe4T46B6krnz.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 19">https://media.procraft.cz/goods/images/uw1DJDovOECVtwkktN6c4dspFEXAwuPXjcW1zJPQ.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 20">https://media.procraft.cz/goods/images/Q4DnpkuUec4CZERlHQruOLLmBSd9SMMIsHfgbXqs.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 21">https://media.procraft.cz/goods/images/IKCcahHdSnaGv88En5y2WC5OcotedrlSxdkzpMne.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 22">https://media.procraft.cz/goods/images/rf5CxPKQptTlj3mejiy4SylnSg71ESBbxmj5STkg.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 23">https://media.procraft.cz/goods/images/yL1pXLPPXds4EBPDzXoexERm8PXc8PoXBf7WU1IY.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 24">https://media.procraft.cz/goods/images/u49jxrgBjK7Esiw2Sq64ZWON8tCpOoXrgTOKEkUp.jpg</IMAGE>
+      <IMAGE description="Sada aku tlaková myčka Procraft CW20 + baterie 20/4 a nabíječka 25">https://media.procraft.cz/goods/images/zLrVoEV41dZwna8Su44exqJ4PxHjBapJnSftkIVB.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -26228,24 +26218,15 @@
   <SHOPITEM>
     <CODE>T4350</CODE>
     <NAME>Benzínový křovinořez Procraft T4350</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benz&amp;iacute;nov&amp;yacute; křovinořez Procraft T4350&lt;/h3&gt;
-&lt;p&gt;Benz&amp;iacute;nov&amp;yacute; křovinořez Procraft T4350 je robustn&amp;iacute; a v&amp;yacute;konn&amp;yacute; pomocn&amp;iacute;k, navržen&amp;yacute; pro n&amp;aacute;ročn&amp;eacute; &amp;uacute;koly při &amp;uacute;držbě zahrady a pozemků. S t&amp;iacute;mto strojem si snadno porad&amp;iacute;te se sečen&amp;iacute;m travnat&amp;yacute;ch ploch, vyž&amp;iacute;n&amp;aacute;n&amp;iacute;m odoln&amp;eacute;ho plevele a dokonce i s odstraňov&amp;aacute;n&amp;iacute;m dřevit&amp;yacute;ch n&amp;aacute;letů do s&amp;iacute;ly &lt;strong&gt;2 cm&lt;/strong&gt;.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Siln&amp;yacute; dvoutaktn&amp;iacute; motor:&lt;/strong&gt; S objemem 52 ccm a v&amp;yacute;konem 2,9 HP (&lt;strong&gt;2100 W&lt;/strong&gt;) dosahuj&amp;iacute;c&amp;iacute;m až 9000 ot./min zaručuje motor spolehliv&amp;yacute; chod a vysok&amp;yacute; v&amp;yacute;kon pro efektivn&amp;iacute; pr&amp;aacute;ci i v n&amp;aacute;ročn&amp;eacute;m ter&amp;eacute;nu.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Velk&amp;yacute; objem palivov&amp;eacute; n&amp;aacute;drže:&lt;/strong&gt; N&amp;aacute;drž o objemu &lt;strong&gt;1,2 l&lt;/strong&gt; umožňuje del&amp;scaron;&amp;iacute; pracovn&amp;iacute; intervaly bez nutnosti čast&amp;eacute;ho doplňov&amp;aacute;n&amp;iacute; paliva. Doporučen&amp;aacute; směs paliva je 1:40 (běžn&amp;yacute; provoz) a 1:25 (během z&amp;aacute;běhu), což zaji&amp;scaron;ťuje optim&amp;aacute;ln&amp;iacute; maz&amp;aacute;n&amp;iacute; a životnost motoru.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;V&amp;scaron;estrann&amp;yacute; žac&amp;iacute; syst&amp;eacute;m:&lt;/strong&gt; Křovinořez je dod&amp;aacute;v&amp;aacute;n s poloautomatickou strunovou hlavou pro sečen&amp;iacute; tr&amp;aacute;vy a nav&amp;iacute;c s dvěma pilov&amp;yacute;mi kotouči na dřeviny a tř&amp;iacute;zub&amp;yacute;m nožem pro sek&amp;aacute;n&amp;iacute; hust&amp;eacute;ho porostu a dřevnat&amp;yacute;ch n&amp;aacute;letů.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Robustn&amp;iacute; konstrukce:&lt;/strong&gt; D&amp;iacute;ky průměru tyče &lt;strong&gt;28 mm&lt;/strong&gt; a 9hvězdicov&amp;eacute; ose v jednom kuse je zaji&amp;scaron;těna del&amp;scaron;&amp;iacute; životnost převodů a celkov&amp;aacute; odolnost stroje i při intenzivn&amp;iacute;m použ&amp;iacute;v&amp;aacute;n&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&amp;Scaron;irok&amp;yacute; z&amp;aacute;běr sečen&amp;iacute;:&lt;/strong&gt; S pracovn&amp;iacute;m z&amp;aacute;běrem &lt;strong&gt;415 mm&lt;/strong&gt; rychle a efektivně pokryjete i vět&amp;scaron;&amp;iacute; travnat&amp;eacute; plochy.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Komfortn&amp;iacute; ovl&amp;aacute;d&amp;aacute;n&amp;iacute; a př&amp;iacute;slu&amp;scaron;enstv&amp;iacute;:&lt;/strong&gt; S hmotnost&amp;iacute; &lt;strong&gt;10,46 kg&lt;/strong&gt; a dvouramenn&amp;yacute;m popruhem je zaji&amp;scaron;těno pohodln&amp;eacute; rozložen&amp;iacute; v&amp;aacute;hy a men&amp;scaron;&amp;iacute; &amp;uacute;nava při pr&amp;aacute;ci. Souč&amp;aacute;st&amp;iacute; balen&amp;iacute; je tak&amp;eacute; žac&amp;iacute; struna, n&amp;aacute;doba na př&amp;iacute;pravu palivov&amp;eacute; směsi a sada kl&amp;iacute;čů pro snadnou &amp;uacute;držbu.&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Benz&amp;iacute;nov&amp;yacute; křovinořez Procraft TP4350 je skvělou volbou pro:&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&amp;Uacute;držbu vět&amp;scaron;&amp;iacute;ch travnat&amp;yacute;ch ploch:&lt;/strong&gt; Perfektn&amp;iacute; pro zahrady, sady, neudržovan&amp;eacute; pozemky a okraje cest.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Odstraňov&amp;aacute;n&amp;iacute; hust&amp;eacute;ho porostu:&lt;/strong&gt; Bez probl&amp;eacute;mů si porad&amp;iacute; s vysokou tr&amp;aacute;vou, plevelem a houževnat&amp;yacute;mi rostlinami.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Likvidaci dřevit&amp;yacute;ch n&amp;aacute;letů:&lt;/strong&gt; D&amp;iacute;ky pilov&amp;yacute;m kotoučům efektivně odstran&amp;iacute;te mlad&amp;eacute; stromky a keře do s&amp;iacute;ly &lt;strong&gt;2 cm&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Uživatele hledaj&amp;iacute;c&amp;iacute; v&amp;yacute;kon a spolehlivost:&lt;/strong&gt; Ide&amp;aacute;ln&amp;iacute; pro ty, kteř&amp;iacute; potřebuj&amp;iacute; robustn&amp;iacute; stroj pro pravidelnou a n&amp;aacute;ročnou pr&amp;aacute;ci.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Benz&amp;iacute;nov&amp;yacute; křovinořez Procraft T4350&lt;br&gt;1x strunov&amp;aacute; hlava,&lt;br&gt;2x pilov&amp;yacute; kotouč na dřeviny &lt;br&gt;3.zub&amp;yacute; nůž, žac&amp;iacute; struna&lt;br&gt;n&amp;aacute;doba na př&amp;iacute;pravu palivov&amp;eacute; směsi&lt;br&gt;dvouramenn&amp;yacute; popruh a sada kl&amp;iacute;čů&lt;/p&gt;
-&lt;p&gt;S křovinořezem Procraft TP4350 z&amp;iacute;sk&amp;aacute;te spolehliv&amp;eacute;ho partnera pro komplexn&amp;iacute; &amp;uacute;držbu va&amp;scaron;&amp;iacute; zahrady.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benzínový křovinořez Procraft T4350&lt;/h3&gt;
+&lt;p&gt;Benzínový křovinořez Procraft T4350 je robustní a výkonný pomocník, navržený pro náročné úkoly při údržbě zahrady a pozemků. S tímto strojem si snadno poradíte se sečením travnatých ploch, vyžínáním odolného plevele a dokonce i s odstraňováním dřevitých náletů do síly &lt;strong&gt;2 cm&lt;/strong&gt;.&lt;/p&gt;
+&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Silný dvoutaktní motor:&lt;/strong&gt; S objemem 52 ccm a výkonem 1,9 HP (&lt;strong&gt;1400 W&lt;/strong&gt;) dosahujícím až 9000 ot./min zaručuje motor spolehlivý chod a vysoký výkon pro efektivní práci i v náročném terénu.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Velký objem palivové nádrže:&lt;/strong&gt; Nádrž o objemu &lt;strong&gt;1,2 l&lt;/strong&gt; umožňuje delší pracovní intervaly bez nutnosti častého doplňování paliva. Palivová směs musí mít poměr výhradně 1:25 (1 díl oleje pro dvoudobé motory a 25 dílů benzínu), což zajišťuje optimální mazání a životnost motoru.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Všestranný žací systém:&lt;/strong&gt; Křovinořez je dodáván s poloautomatickou strunovou hlavou pro sečení trávy a navíc s dvěma pilovými kotouči na dřeviny a třízubým nožem pro sekání hustého porostu a dřevnatých náletů.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Robustní konstrukce:&lt;/strong&gt; Díky průměru tyče &lt;strong&gt;28 mm&lt;/strong&gt; a 9hvězdicové ose v jednom kuse je zajištěna delší životnost převodů a celková odolnost stroje i při intenzivním používání.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Široký záběr sečení:&lt;/strong&gt; S pracovním záběrem &lt;strong&gt;415 mm&lt;/strong&gt; rychle a efektivně pokryjete i větší travnaté plochy.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Komfortní ovládání a příslušenství:&lt;/strong&gt; S hmotností &lt;strong&gt;10,46 kg&lt;/strong&gt; a dvouramenným popruhem je zajištěno pohodlné rozložení váhy a menší únava při práci.&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí balení je také žací struna, nádoba na přípravu palivové směsi a sada klíčů pro snadnou údržbu.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Benzínový křovinořez Procraft T4350 je skvělou volbou pro:&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Údržbu větších travnatých ploch:&lt;/strong&gt; Perfektní pro zahrady, sady, neudržované pozemky a okraje cest.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Odstraňování hustého porostu:&lt;/strong&gt; Bez problémů si poradí s vysokou trávou, plevelem a houževnatými rostlinami.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Likvidaci dřevitých náletů:&lt;/strong&gt; Díky pilovým kotoučům efektivně odstraníte mladé stromky a keře do síly 2 cm.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Uživatele hledající výkon a spolehlivost:&lt;/strong&gt; Ideální pro ty, kteří potřebují robustní stroj pro pravidelnou a náročnou práci.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Benzínový křovinořez Procraft T4350&lt;br&gt;1x strunová hlava,&lt;br&gt;2x pilový kotouč na dřeviny &lt;br&gt;3.zubý nůž, žací struna&lt;br&gt;nádoba na přípravu palivové směsi&lt;br&gt;dvouramenný popruh a sada klíčů&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;S křovinořezem Procraft T4350 získáte spolehlivého partnera pro komplexní údržbu vaší zahrady.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622484282</EAN>
     <SHORT_DESCRIPTION>Silný křovinořez 51,7ccm. Součástí balení: strunová hlava, kovový kotouč na dřeviny, 3zubý nůž, míchací nádoba na přípravu směsi oleje a paliva, dvouramenný popruh a sada klíčů. Snadné a rychlé startování EasyStart tyč v jednom ks.</SHORT_DESCRIPTION>
@@ -26317,7 +26298,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Výkon</NAME>
-        <VALUE>2100 W</VALUE>
+        <VALUE>1400 W</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Šířka</NAME>
@@ -29692,7 +29673,7 @@
       <DEPTH>23</DEPTH>
       <WIDTH>42</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>3.97</WEIGHT>
+      <WEIGHT>3.98</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -31901,7 +31882,7 @@
   <SHOPITEM>
     <CODE>T4350-S</CODE>
     <NAME>Benzínový křovinořez Procraft T4350-S s dělitelnou hřídelí</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: #1f1f1f; background-color: #ffffff;"&gt;Benz&amp;iacute;nov&amp;yacute; křovinořez Procraft TP4350 je určen k sečen&amp;iacute; a vyž&amp;iacute;n&amp;aacute;n&amp;iacute; travnat&amp;yacute;ch ploch, k odstraněn&amp;iacute; dřevit&amp;yacute;ch n&amp;aacute;letů do s&amp;iacute;ly &lt;strong&gt;2 cm&lt;/strong&gt;. Siln&amp;yacute; dvoutaktn&amp;iacute; motor 52ccm ot&amp;aacute;čk&amp;aacute;ch 9000 zaručuje dlouhou bezporuchovou pr&amp;aacute;ci a vysok&amp;yacute; v&amp;yacute;kon. &lt;/span&gt;&lt;span style="color: #1f1f1f; background-color: white;"&gt;Ovl&amp;aacute;d&amp;aacute;n&amp;iacute; vysouv&amp;aacute;n&amp;iacute; struny je poloautomatick&amp;eacute;. Souč&amp;aacute;st&amp;iacute; dod&amp;aacute;vky je 1x runov&amp;aacute; hlava, 2x pilov&amp;yacute; kotouč na dřeviny, 3.zub&amp;yacute; nůž, žac&amp;iacute; struna, n&amp;aacute;doba na př&amp;iacute;pravu palivov&amp;eacute; směsi, dvouramenn&amp;yacute; popruh a sada kl&amp;iacute;čů. Průměr tyče &lt;strong&gt;28 mm&lt;/strong&gt; a 9.hvězdicov&amp;aacute; osa v zaruč&amp;iacute; del&amp;scaron;&amp;iacute; životnost převodů. Předepsan&amp;aacute; směs oleje a benz&amp;iacute;nu je 1:40 (při z&amp;aacute;běhu 1:25) Balen&amp;iacute; karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: #1f1f1f; background-color: #ffffff;"&gt;Benzínový křovinořez Procraft T4350-S je určen k sečení a vyžínání travnatých ploch, k odstranění dřevitých náletů do síly &lt;strong&gt;2 cm&lt;/strong&gt;. Silný dvoutaktní motor 52ccm otáčkách 9000 zaručuje dlouhou bezporuchovou práci a vysoký výkon. &lt;/span&gt;&lt;span style="color: #1f1f1f; background-color: white;"&gt;Ovládání vysouvání struny je poloautomatické. Průměr tyče &lt;strong&gt;28 mm&lt;/strong&gt; a 9.hvězdicová osa v zaručí delší životnost převodů. Předepsaná směs oleje a benzínu je výhradně 1:25. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je 1x runová hlava, 2x pilový kotouč na dřeviny, 3.zubý nůž, žací struna, nádoba na přípravu palivové směsi, dvouramenný popruh a sada klíčů&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258165</EAN>
     <SHORT_DESCRIPTION>Silný křovinořez 51,7ccm. Součástí balení: strunová hlava, kovový kotouč na dřeviny, 3zubý nůž, míchací nádoba na přípravu směsi oleje a paliva, dvouramenný popruh a sada klíčů. Snadné a rychlé startování EasyStart dělená tyč..</SHORT_DESCRIPTION>
@@ -32733,8 +32714,8 @@
       <HEIGHT>45</HEIGHT>
       <WEIGHT>45</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Elektrocentrála benzínová mod.GP35">https://media.procraft.cz/goods/images/UNOPnJevC5kO9Ew8Qj5EyDScISZCiwbkl5mD0qnp.jpg</IMAGE>
       <IMAGE description="Elektrocentrála benzínová mod.GP35 2">https://media.procraft.cz/goods/images/JJP3abULBR77iz7CNQ2zjDDyHxJjRxufbmUpihrb.jpg</IMAGE>
@@ -34447,7 +34428,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>103</WIDTH>
       <HEIGHT>106</HEIGHT>
-      <WEIGHT>62.9</WEIGHT>
+      <WEIGHT>62.898</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -36959,6 +36940,9 @@
     <CATEGORIES>
       <CATEGORY>Nezařazeno</CATEGORY>
     </CATEGORIES>
+    <LOGISTIC>
+      <WEIGHT>8.62</WEIGHT>
+    </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>visible</VISIBILITY>
@@ -38134,7 +38118,7 @@
       <DEPTH>53</DEPTH>
       <WIDTH>49</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>6.885</WEIGHT>
+      <WEIGHT>6.89</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -39667,8 +39651,8 @@
       <HEIGHT>7.5</HEIGHT>
       <WEIGHT>0.132</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Nabíjecí LED čelovka Procraft LL12">https://media.procraft.cz/goods/images/51sulqCG0qWIgFI8aJ8yCSbvAThtoEYYqypSrRgU.jpg</IMAGE>
       <IMAGE description="Nabíjecí LED čelovka Procraft LL12 2">https://media.procraft.cz/goods/images/A7XyCqrvvRJLx2vXuBcM0p332NHFelHGr2CQRzen.jpg</IMAGE>
@@ -40981,28 +40965,26 @@
   <SHOPITEM>
     <CODE>CW20bb</CODE>
     <NAME>Aku tlaková myčka Procraft CW20 (bez baterie a nabíječky)</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Aku tlakov&amp;aacute; myčka Procraft CW20 (bez baterie a nab&amp;iacute;ječky)&lt;/h3&gt;
-&lt;p&gt;Aku tlakov&amp;aacute; myčka Procraft CW20 (bez baterie a nab&amp;iacute;ječky) nab&amp;iacute;z&amp;iacute; mobiln&amp;iacute; a efektivn&amp;iacute; či&amp;scaron;těn&amp;iacute; s tlakem až 30 bar a třemi &amp;uacute;rovněmi v&amp;yacute;konu. D&amp;iacute;ky bezuhl&amp;iacute;kov&amp;eacute;mu motoru, trojit&amp;eacute;mu p&amp;iacute;stov&amp;eacute;mu čerpadlu a možnosti čerpat vodu z libovoln&amp;eacute;ho zdroje je ide&amp;aacute;ln&amp;iacute; pro myt&amp;iacute; vozidel, zahradn&amp;iacute; techniky, teras či vybaven&amp;iacute; na chatě nebo v ter&amp;eacute;nu.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Absolutn&amp;iacute; mobilita&lt;/strong&gt; (Aku provoz): D&amp;iacute;ky nap&amp;aacute;jen&amp;iacute; z &lt;strong&gt;20 V&lt;/strong&gt; akumul&amp;aacute;toru (&lt;strong&gt;nen&amp;iacute; souč&amp;aacute;st&amp;iacute; balen&amp;iacute;&lt;/strong&gt;) umožňuje myčka efektivn&amp;iacute; či&amp;scaron;těn&amp;iacute;&lt;strong&gt; kdekoli,&lt;/strong&gt; bez nutnosti připojen&amp;iacute; k elektrick&amp;eacute; s&amp;iacute;ti. Ide&amp;aacute;ln&amp;iacute; pro použit&amp;iacute; na zahradě, chatě, nebo v ter&amp;eacute;nu.&lt;br&gt;Je kompatibiln&amp;iacute; se na&amp;scaron;imi bateriemi.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bezuhl&amp;iacute;kov&amp;yacute; motor:&lt;/strong&gt; Zaji&amp;scaron;ťuje del&amp;scaron;&amp;iacute; životnost zař&amp;iacute;zen&amp;iacute;, vy&amp;scaron;&amp;scaron;&amp;iacute; v&amp;yacute;kon, optimalizovanou spotřebu energie a ti&amp;scaron;&amp;scaron;&amp;iacute; provoz.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tři nastaviteln&amp;eacute; &amp;uacute;rovně v&amp;yacute;konu:&lt;/strong&gt; S možnost&amp;iacute; volby &lt;strong&gt;n&amp;iacute;zk&amp;eacute;, středn&amp;iacute; a vysok&amp;eacute;&lt;/strong&gt; &amp;uacute;rovně (s v&amp;yacute;konem &lt;strong&gt;154/198/&lt;strong&gt;260 W&lt;/strong&gt;&lt;/strong&gt;) a nastaviteln&amp;yacute;m tlakem (&lt;strong&gt;22/27/30 barů&lt;/strong&gt;) můžete přizpůsobit &lt;strong&gt;s&amp;iacute;lu&lt;/strong&gt; či&amp;scaron;těn&amp;iacute; konkr&amp;eacute;tn&amp;iacute;mu povrchu a m&amp;iacute;ře zneči&amp;scaron;těn&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;Nav&amp;iacute;c jsou zde&amp;nbsp;&lt;strong data-start="69" data-end="127"&gt;světeln&amp;eacute; indik&amp;aacute;tory s jasn&amp;yacute;m a srozumiteln&amp;yacute;m označen&amp;iacute;m&lt;/strong&gt;, takže vždy snadno pozn&amp;aacute;te, jak&amp;yacute;&lt;strong&gt; režim&lt;/strong&gt; je pr&amp;aacute;vě nastaven, a tak&amp;eacute; &lt;strong&gt;stav nabit&amp;iacute;&lt;/strong&gt; baterie.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Dostatečn&amp;yacute; tlak a průtok: &lt;/strong&gt;Maxim&amp;aacute;ln&amp;iacute; tlak &lt;strong&gt;30 bar&lt;/strong&gt; a průtok až &lt;strong&gt;&lt;strong&gt;180 l&lt;/strong&gt;/h &lt;/strong&gt;zaji&amp;scaron;ťuj&amp;iacute; efektivn&amp;iacute; odstraněn&amp;iacute; nečistot i bez př&amp;iacute;m&amp;eacute;ho napojen&amp;iacute; na vodovodn&amp;iacute; řad.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Trojit&amp;eacute; p&amp;iacute;stov&amp;eacute; čerpadlo:&lt;/strong&gt; Tato technologie zaručuje spolehliv&amp;yacute; provoz a efektivn&amp;iacute; tvorbu tlaku vody.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Flexibiln&amp;iacute; př&amp;iacute;vod vody:&lt;/strong&gt; D&amp;iacute;ky 5metrov&amp;eacute; hadici můžete čerpat vodu z jak&amp;eacute;hokoli zdroje, jako je sud s de&amp;scaron;ťovou vodou, k&amp;yacute;bl.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Způsob nap&amp;aacute;jen&amp;iacute; vodou:&lt;/strong&gt; Tato aku myčka je prim&amp;aacute;rně konstruov&amp;aacute;na jako samonas&amp;aacute;vac&amp;iacute; (&lt;strong&gt;z kybl&amp;iacute;ku, barelu nebo PET lahve&lt;/strong&gt;).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Připojen&amp;iacute; na vodovodn&amp;iacute; ř&amp;aacute;d:&lt;/strong&gt; Myčku nedoporučujeme připojovat př&amp;iacute;mo na vodovodn&amp;iacute; ř&amp;aacute;d bez dodatečn&amp;eacute;ho př&amp;iacute;slu&amp;scaron;enstv&amp;iacute;. &lt;strong&gt;Př&amp;iacute;stroj nedisponuje funkc&amp;iacute; "Aqua Stop"&lt;/strong&gt;, což znamen&amp;aacute;, že při připojen&amp;iacute; na tlakovou vodu bude voda samovolně prot&amp;eacute;kat tryskou, i když nen&amp;iacute; myčka zapnut&amp;aacute;. Pro plnohodnotn&amp;eacute; použ&amp;iacute;v&amp;aacute;n&amp;iacute; s vodovodn&amp;iacute;m ř&amp;aacute;dem je nutn&amp;eacute; dokoupit speci&amp;aacute;ln&amp;iacute; adapt&amp;eacute;r s regulac&amp;iacute; tlaku/ventilem.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&amp;Scaron;irok&amp;yacute; rozsah teploty vody: &lt;/strong&gt;Myčka je schopna pracovat s vodou o teplotě od&lt;strong&gt; 0&amp;deg;C do 40&amp;deg;C.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ergonomick&amp;aacute; rukojeť: &lt;/strong&gt;&amp;nbsp;kter&amp;aacute; zaji&amp;scaron;ťuje pohodln&amp;yacute; a bezpečn&amp;yacute; &amp;uacute;chop i při del&amp;scaron;&amp;iacute; pr&amp;aacute;ci s n&amp;aacute;řad&amp;iacute;m.&lt;/p&gt;
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Aku tlaková myčka Procraft CW20 (bez baterie a nabíječky)&lt;/h3&gt;
+&lt;p&gt;Aku tlaková myčka Procraft CW20 (bez baterie a nabíječky) nabízí mobilní a efektivní čištění s tlakem až 30 bar a třemi úrovněmi výkonu. Ideální pro použití na zahradě, chatě, nebo v terénu.&lt;br&gt;Je kompatibilní se našimi bateriemi.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bezuhlíkový motor:&lt;/strong&gt; Zajišťuje delší životnost zařízení, vyšší výkon, optimalizovanou spotřebu energie a tišší provoz.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tři nastavitelné úrovně výkonu:&lt;/strong&gt; S možností volby &lt;strong&gt;nízké, střední a vysoké&lt;/strong&gt; úrovně (s výkonem &lt;strong&gt;154/198/&lt;strong&gt;260 W&lt;/strong&gt;&lt;/strong&gt;) a nastavitelným tlakem (&lt;strong&gt;22/27/30 barů&lt;/strong&gt;) můžete přizpůsobit &lt;strong&gt;sílu&lt;/strong&gt; čištění konkrétnímu povrchu a míře znečištění.&lt;/p&gt;
+&lt;p&gt;Navíc jsou zde &lt;strong data-start="69" data-end="127"&gt;světelné indikátory s jasným a srozumitelným označením&lt;/strong&gt;, takže vždy snadno poznáte, jaký&lt;strong&gt; režim&lt;/strong&gt; je právě nastaven, a také &lt;strong&gt;stav nabití&lt;/strong&gt; baterie.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dostatečný tlak a průtok: &lt;/strong&gt;Maximální tlak &lt;strong&gt;30 bar&lt;/strong&gt; a průtok až &lt;strong&gt;&lt;strong&gt;180 l&lt;/strong&gt;/h &lt;/strong&gt;zajišťují efektivní odstranění nečistot i bez přímého napojení na vodovodní řad.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Trojité pístové čerpadlo:&lt;/strong&gt; Tato technologie zaručuje spolehlivý provoz a efektivní tvorbu tlaku vody.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Flexibilní přívod vody:&lt;/strong&gt; Díky 5metrové hadici můžete čerpat vodu z jakéhokoli zdroje, jako je sud s dešťovou vodou, kýbl.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Způsob napájení vodou:&lt;/strong&gt; Tato aku myčka je primárně konstruována jako samonasávací (&lt;strong&gt;z kyblíku, barelu nebo PET lahve&lt;/strong&gt;).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Připojení na vodovodní řád:&lt;/strong&gt; Myčku nedoporučujeme připojovat přímo na vodovodní řád bez dodatečného příslušenství. &lt;strong&gt;Přístroj nedisponuje funkcí "Aqua Stop"&lt;/strong&gt;, což znamená, že při připojení na tlakovou vodu bude voda samovolně protékat tryskou, i když není myčka zapnutá. Pro plnohodnotné používání s vodovodním řádem je nutné dokoupit speciální adaptér s regulací tlaku/ventilem.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Široký rozsah teploty vody: &lt;/strong&gt;Myčka je schopna pracovat s vodou o teplotě od&lt;strong&gt; &lt;strong&gt;0 °C&lt;/strong&gt; do &lt;strong&gt;40 °C&lt;/strong&gt;.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ergonomická rukojeť: &lt;/strong&gt; která zajišťuje pohodlný a bezpečný úchop i při delší práci s nářadím.&lt;/p&gt;
 &lt;article class="text-token-text-primary w-full focus:outline-none scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]" dir="auto" tabindex="-1" data-testid="conversation-turn-160" data-scroll-anchor="true" data-turn="assistant"&gt;
 &lt;div class="text-base my-auto mx-auto pb-10 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[72rem]:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)"&gt;
 &lt;div class="[--thread-content-max-width:32rem] @[34rem]:[--thread-content-max-width:40rem] @[64rem]:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn" tabindex="-1"&gt;
 &lt;div class="flex max-w-full flex-col grow"&gt;
-&lt;div class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;amp;]:mt-5" dir="auto" data-message-author-role="assistant" data-message-id="86dad680-5e07-4a01-9315-420bfc2943be" data-message-model-slug="gpt-4o"&gt;
+&lt;div class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-5" dir="auto" data-message-author-role="assistant" data-message-id="86dad680-5e07-4a01-9315-420bfc2943be" data-message-model-slug="gpt-4o"&gt;
 &lt;div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]"&gt;
 &lt;div class="markdown prose dark:prose-invert w-full break-words light"&gt;
-&lt;p data-start="535" data-end="642" data-is-last-node="" data-is-only-node=""&gt;Souč&amp;aacute;st&amp;iacute; je tak&amp;eacute; &lt;strong&gt;bezpečnostn&amp;iacute; tlač&amp;iacute;tko&lt;/strong&gt;, kter&amp;eacute; chr&amp;aacute;n&amp;iacute; uživatele před &lt;strong&gt;ne&amp;uacute;mysln&amp;yacute;m&lt;/strong&gt; spu&amp;scaron;těn&amp;iacute;m př&amp;iacute;stroje.&lt;/p&gt;
+&lt;p data-start="535" data-end="642" data-is-last-node="" data-is-only-node=""&gt;Součástí je také &lt;strong&gt;bezpečnostní tlačítko&lt;/strong&gt;, které chrání uživatele před &lt;strong&gt;neúmyslným&lt;/strong&gt; spuštěním přístroje.&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
@@ -41010,18 +40992,7 @@
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/article&gt;
-&lt;p&gt;Myčka je dod&amp;aacute;v&amp;aacute;na v &lt;strong&gt;odoln&amp;eacute;m plastov&amp;eacute;m kufru&lt;/strong&gt;, kter&amp;yacute; zaji&amp;scaron;ťuje snadn&amp;eacute; přen&amp;aacute;&amp;scaron;en&amp;iacute; i bezpečn&amp;eacute; uložen&amp;iacute; cel&amp;eacute;ho př&amp;iacute;slu&amp;scaron;enstv&amp;iacute;. Je vybaven&amp;aacute; multifunkčn&amp;iacute; tryskou s&lt;strong&gt; 6 nastaviteln&amp;yacute;mi typy paprsků.&lt;/strong&gt;&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Či&amp;scaron;těn&amp;iacute; vozidel: Perfektn&amp;iacute; pro myt&amp;iacute; automobilů, motocyklů, j&amp;iacute;zdn&amp;iacute;ch kol, čtyřkolek a karavanů, a to i v m&amp;iacute;stech &lt;strong&gt;bez př&amp;iacute;stupu k vodovodn&amp;iacute;mu kohoutku&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&amp;Uacute;klid zahradn&amp;iacute; techniky:&lt;strong&gt; Snadno vyčist&amp;iacute; &lt;/strong&gt;sekačky, zahradn&amp;iacute; n&amp;aacute;řad&amp;iacute;, kolečka a dal&amp;scaron;&amp;iacute; vybaven&amp;iacute; od bl&amp;aacute;ta a nečistot.&lt;/p&gt;
-&lt;p&gt;Terasy, balkony a zahradn&amp;iacute; n&amp;aacute;bytek: Ide&amp;aacute;ln&amp;iacute; pro &lt;strong&gt;rychl&amp;eacute; či&amp;scaron;těn&amp;iacute;&lt;/strong&gt; zahradn&amp;iacute;ho n&amp;aacute;bytku, men&amp;scaron;&amp;iacute;ch teras, balkonů nebo schodů.&lt;/p&gt;
-&lt;p&gt;Kempov&amp;aacute;n&amp;iacute; a outdoorov&amp;eacute; aktivity: Nezbytn&amp;yacute; pomocn&amp;iacute;k pro &lt;strong&gt;&amp;uacute;klid vybaven&amp;iacute;&lt;/strong&gt;, obuvi nebo i sprchov&amp;aacute;n&amp;iacute; v ter&amp;eacute;nu.&lt;/p&gt;
-&lt;p&gt;Chaty a pozemky bez inžen&amp;yacute;rsk&amp;yacute;ch s&amp;iacute;t&amp;iacute;: Poskytuje možnost efektivn&amp;iacute;ho či&amp;scaron;těn&amp;iacute; tam, kde &lt;strong&gt;nen&amp;iacute; k dispozici elektrick&amp;aacute; energie &lt;/strong&gt;ani pevn&amp;yacute; př&amp;iacute;vod vody.&lt;/p&gt;
-&lt;p&gt;Jemn&amp;eacute; či&amp;scaron;těn&amp;iacute;: D&amp;iacute;ky regulaci v&amp;yacute;konu lze s niž&amp;scaron;&amp;iacute;mi tlaky&lt;strong&gt; čistit i citlivěj&amp;scaron;&amp;iacute; povrchy&lt;/strong&gt;.&lt;/p&gt;
-&lt;h3&gt;Obsah Balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Aku tlakov&amp;aacute; myčka Procraft CW20 (bez baterie a nab&amp;iacute;ječky)&lt;br&gt;Tryska 6 v 1&lt;br&gt;Prodlužovac&amp;iacute; n&amp;aacute;stavec&lt;br&gt;Rychlospojka&lt;br&gt;5m vodn&amp;iacute; hadice&lt;br&gt;N&amp;aacute;stavec na lahev s čistic&amp;iacute;m prostředkem&lt;br&gt;Drž&amp;aacute;k na vodn&amp;iacute; hadici&lt;br&gt;Tlakově nastaviteln&amp;aacute; pěnovac&amp;iacute; n&amp;aacute;doba&lt;br&gt;Filtr&lt;br&gt;Odoln&amp;yacute; kufr&lt;/p&gt;
-&lt;h3&gt;Baterie ani nab&amp;iacute;ječka nejsou souč&amp;aacute;st&amp;iacute; balen&amp;iacute;.&lt;/h3&gt;
-&lt;p&gt;Aku tlakov&amp;aacute; myčka Procraft &lt;strong&gt;CW20&lt;/strong&gt; představuje revolučn&amp;iacute; ře&amp;scaron;en&amp;iacute; pro každ&amp;eacute;ho, kdo hled&amp;aacute; efektivn&amp;iacute; a flexibiln&amp;iacute; způsob či&amp;scaron;těn&amp;iacute; bez omezen&amp;iacute;. D&amp;iacute;ky bezdr&amp;aacute;tov&amp;eacute;mu provozu, třem &amp;uacute;rovn&amp;iacute;m v&amp;yacute;konu a schopnosti čerpat vodu z jak&amp;eacute;hokoli zdroje je ide&amp;aacute;ln&amp;iacute;m pomocn&amp;iacute;kem pro rychl&amp;eacute; a důkladn&amp;eacute; myt&amp;iacute; vozidel, zahradn&amp;iacute; techniky, teras či vybaven&amp;iacute; v m&amp;iacute;stech, kde je př&amp;iacute;stup k elektřině a vodě omezen&amp;yacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+&lt;p&gt;Myčka je dodávána v &lt;strong&gt;odolném plastovém kufru&lt;/strong&gt;, který zajišťuje snadné přenášení i bezpečné uložení celého příslušenství. Díky bezdrátovému provozu, třem úrovním výkonu a schopnosti čerpat vodu z jakéhokoli zdroje je ideálním pomocníkem pro rychlé a důkladné mytí vozidel, zahradní techniky, teras či vybavení v místech, kde je přístup k elektřině a vodě omezený.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Je vybavená multifunkční tryskou s&lt;strong&gt; 6 nastavitelnými typy paprsků.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Čištění vozidel: Perfektní pro mytí automobilů, motocyklů, jízdních kol, čtyřkolek a karavanů, a to i v místech &lt;strong&gt;bez přístupu k vodovodnímu kohoutku&lt;/strong&gt;.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Úklid zahradní techniky:&lt;strong&gt; Snadno vyčistí &lt;/strong&gt;sekačky, zahradní nářadí, kolečka a další vybavení od bláta a nečistot.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Terasy, balkony a zahradní nábytek: Ideální pro &lt;strong&gt;rychlé čištění&lt;/strong&gt; zahradního nábytku, menších teras, balkonů nebo schodů.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Kempování a outdoorové aktivity: Nezbytný pomocník pro &lt;strong&gt;úklid vybavení&lt;/strong&gt; a obuvi.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Chaty a pozemky bez inženýrských sítí: Poskytuje možnost efektivního čištění tam, kde &lt;strong&gt;není k dispozici elektrická energie &lt;/strong&gt;ani pevný přívod vody.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Jemné čištění: Díky regulaci výkonu lze s nižšími tlaky&lt;strong&gt; čistit i citlivější povrchy&lt;/strong&gt;.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah Balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku tlaková myčka Procraft CW20 (bez baterie a nabíječky)&lt;br&gt;Tryska 6 v 1&lt;br&gt;Prodlužovací nástavec&lt;br&gt;Rychlospojka&lt;br&gt;5m vodní hadice&lt;br&gt;Nástavec na lahev s čisticím prostředkem&lt;br&gt;Držák na vodní hadici&lt;br&gt;Tlakově nastavitelná pěnovací nádoba&lt;br&gt;Filtr&lt;br&gt;Odolný kufr&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Baterie ani nabíječka nejsou součástí balení.&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku tlaková myčka Procraft &lt;strong&gt;CW20&lt;/strong&gt; představuje revoluční řešení pro každého, kdo hledá efektivní a flexibilní způsob čištění bez omezení&lt;/li&gt;&lt;li&gt;Díky bezuhlíkovému motoru, trojitému pístovému čerpadlu a možnosti čerpat vodu z libovolného zdroje je ideální pro mytí vozidel, zahradní techniky, teras či vybavení na chatě nebo v terénu.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Absolutní mobilita&lt;/strong&gt; (Aku provoz): Díky napájení z 20V akumulátoru (&lt;strong&gt;není součástí balení&lt;/strong&gt;) umožňuje myčka efektivní čištění&lt;strong&gt; kdekoli,&lt;/strong&gt; bez nutnosti připojení k elektrické síti&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694795229</EAN>
     <SHORT_DESCRIPTION>Aku tlaková myčka Procraft CW20 (bez baterie a nabíječky) 30 bar 20V, tři úrovně výkonu (W) 154/198/260, Jmenovitý tlak (bar) 22/27/30, Jmenovitý průtok (l/h) 100/150/180, Délka hadice(m) 5, teplota vody (°C) 0-40</SHORT_DESCRIPTION>
@@ -46240,6 +46211,18 @@
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <IMAGES>
+      <IMAGE description="LED svítilna (reflektor) aku/230V Procraft LP30bb (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/RDTpEeKq9TFLGZIpWPhXDvHTL4DkUZwHXsyLanAA.jpg</IMAGE>
+      <IMAGE description="LED svítilna (reflektor) aku/230V Procraft LP30bb (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/B0BpHpc23k0gBxvE60yDqbN2eo807uiP7lrc0U9d.jpg</IMAGE>
+      <IMAGE description="LED svítilna (reflektor) aku/230V Procraft LP30bb (bez baterie a nabíječky) 3">https://media.procraft.cz/goods/images/OsO5Pl2NIqK3GI2EVAKl34b5Bt7B1GYlXNbOLtiY.jpg</IMAGE>
+      <IMAGE description="LED svítilna (reflektor) aku/230V Procraft LP30bb (bez baterie a nabíječky) 4">https://media.procraft.cz/goods/images/wePEvF3dOjNe7of6FSTZRSIBd5Du42bm1SxSdnou.jpg</IMAGE>
+      <IMAGE description="LED svítilna (reflektor) aku/230V Procraft LP30bb (bez baterie a nabíječky) 5">https://media.procraft.cz/goods/images/3Cnbub4q1WVaXJqhwb5g4ZACQLCxhcbU24EdJOID.jpg</IMAGE>
+      <IMAGE description="LED svítilna (reflektor) aku/230V Procraft LP30bb (bez baterie a nabíječky) 6">https://media.procraft.cz/goods/images/unUsOc0tj2lX4Qr8cqR93bIT4vkhZixVAMBkPWh4.jpg</IMAGE>
+      <IMAGE description="LED svítilna (reflektor) aku/230V Procraft LP30bb (bez baterie a nabíječky) 7">https://media.procraft.cz/goods/images/XDqoTwsMYfJTJwIsOpdzcHzFXhDgBbneF67MFyPW.jpg</IMAGE>
+      <IMAGE description="LED svítilna (reflektor) aku/230V Procraft LP30bb (bez baterie a nabíječky) 8">https://media.procraft.cz/goods/images/qlMxmGYlXU5itKyL3qAc7N4sFseUbEFeDYwDulYB.jpg</IMAGE>
+      <IMAGE description="LED svítilna (reflektor) aku/230V Procraft LP30bb (bez baterie a nabíječky) 9">https://media.procraft.cz/goods/images/GlGF9BsD8va6hlFCB8YInzQTYSH7XdDuGAN79IMv.jpg</IMAGE>
+      <IMAGE description="LED svítilna (reflektor) aku/230V Procraft LP30bb (bez baterie a nabíječky) 10">https://media.procraft.cz/goods/images/MjEdaSPTuHySbv7Jf95QAEoGkSOcnw95oTKSwLzN.jpg</IMAGE>
+    </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
         <NAME>Napětí akumulátoru</NAME>
@@ -50666,7 +50649,7 @@
       <DEPTH>10</DEPTH>
       <WIDTH>42.5</WIDTH>
       <HEIGHT>45.5</HEIGHT>
-      <WEIGHT>4.6</WEIGHT>
+      <WEIGHT>4.599</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -54081,7 +54064,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Palivová směs</NAME>
-        <VALUE>25:1 při záběhu, potom až 40:1 (benzín:olej)</VALUE>
+        <VALUE>25:1 (benzín:olej)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Hmotnost</NAME>
@@ -57866,7 +57849,7 @@
   <SHOPITEM>
     <CODE>357GBC-S</CODE>
     <NAME>Benzínový křovinořez Procraft 357GBC-S s dělitelnou hřídelí</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(31, 31, 31); background-color: white;"&gt;Benzínový křovinořez Procraft 357GBC je určen k sečení a vyžínání travnatých ploch, k odstranění náletů drobných dřevin do průměru &lt;strong&gt;1,5 cm&lt;/strong&gt; . Silný dvoutaktní motor 42,7ccm otáčkách 8000/min zaručuje dostatečný výkon a dlouhou bezporuchovou práci. Ovládání vysouvání struny je poloautomatické. Průměr tyče &lt;strong&gt;28 mm&lt;/strong&gt; a 9.hvězdicová zaručí delší životnost převodů. Předepsaná směs oleje a benzínu je 1:40 (při záběhu 1:25) Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je 3x strunová hlava s kovovou spodní částí, pilový kotouč na dřeviny, 3.zubý nůž, ochranná maska, žací struna, nádoba na přípravu palivové směsi, dvouramenný popruh a sada klíčů&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(31, 31, 31); background-color: white;"&gt;Benzínový křovinořez Procraft 357GBC je určen k sečení a vyžínání travnatých ploch, k odstranění náletů drobných dřevin do průměru &lt;strong&gt;1,5 cm&lt;/strong&gt; . Silný dvoutaktní motor 42,7ccm otáčkách 8000/min zaručuje dostatečný výkon a dlouhou bezporuchovou práci. Ovládání vysouvání struny je poloautomatické. Průměr tyče &lt;strong&gt;28 mm&lt;/strong&gt; a 9.hvězdicová zaručí delší životnost převodů. Předepsaná směs oleje a benzínu je výhradně 1:25. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je 3x strunová hlava s kovovou spodní částí, pilový kotouč na dřeviny, 3.zubý nůž, ochranná maska, žací struna, nádoba na přípravu palivové směsi, dvouramenný popruh a sada klíčů&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258158</EAN>
     <SHORT_DESCRIPTION>Součástí balení: 3x strunová hlava, kovový kotouč na dřeviny, 3.zubý nůž, ochranná maska, míchací nádobka pro přípravu směsi, dvouramenný popruh a sada klíčů Snadné a rychlé startování, dělitelná vodící tyč. Objem motoru (cm3) 42,7 Objem nádrže (ml) 1200</SHORT_DESCRIPTION>
@@ -57923,7 +57906,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Palivová směs</NAME>
-        <VALUE>25:1 při záběhu, potom až 40:1 (benzín:olej)</VALUE>
+        <VALUE>25:1 (benzín:olej)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Hmotnost</NAME>
@@ -59142,11 +59125,12 @@
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Svářecí kukla Procraft SPH90-30">https://media.procraft.cz/goods/images/Mb96v8fpzCfnw8PmKV8cukT8KselIo2rJmWQ1xzM.jpg</IMAGE>
-      <IMAGE description="Svářecí kukla Procraft SPH90-30 2">https://media.procraft.cz/goods/images/bgjhI2fZjpd6oHxLj9LYRhfHjD21N9GyDtowEQ40.jpg</IMAGE>
-      <IMAGE description="Svářecí kukla Procraft SPH90-30 3">https://media.procraft.cz/goods/images/8E4c1GFna5fkK4fERfRx9BzCORHSV1E83bo6QMhe.jpg</IMAGE>
-      <IMAGE description="Svářecí kukla Procraft SPH90-30 4">https://media.procraft.cz/goods/images/ubxMijGkUfil5mExJZpipvYwGNwQlycwSaJbIhbj.jpg</IMAGE>
-      <IMAGE description="Svářecí kukla Procraft SPH90-30 5">https://media.procraft.cz/goods/images/JqJyhqKVkTIVOLpU7xIBcGr5qbxMHfj2U1FEXGqU.jpg</IMAGE>
+      <IMAGE description="Svářecí kukla Procraft SPH90-30">https://media.procraft.cz/goods/images/lB6iQT3vygqzmMMvIAd5WUq2NXq64Lb7q4mVagjO.jpg</IMAGE>
+      <IMAGE description="Svářecí kukla Procraft SPH90-30 2">https://media.procraft.cz/goods/images/ustMo9HlSBTyMPTErqPLSJzQTkFmAcbyIkkEVyRk.jpg</IMAGE>
+      <IMAGE description="Svářecí kukla Procraft SPH90-30 3">https://media.procraft.cz/goods/images/OAcu8RnTcbzjvvk7YuIu4AeB7dX5GvjFkl8VLI7e.jpg</IMAGE>
+      <IMAGE description="Svářecí kukla Procraft SPH90-30 4">https://media.procraft.cz/goods/images/SmlYBI92xRqBl5EtL3qFw6tDIng60O6vnWO1bPhq.jpg</IMAGE>
+      <IMAGE description="Svářecí kukla Procraft SPH90-30 5">https://media.procraft.cz/goods/images/XZZQ93NqVP28hF5uis5tsKBFYfu93CKnZtJfLFfc.jpg</IMAGE>
+      <IMAGE description="Svářecí kukla Procraft SPH90-30 6">https://media.procraft.cz/goods/images/1QUnkScvpKevbDtYHVuub3u0P4s3eStcgMd1q1gt.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -69983,8 +69967,8 @@
       <HEIGHT>22</HEIGHT>
       <WEIGHT>1.1</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Startovací zdroj s funkcí powerbanky Procraft JS-12NE">https://media.procraft.cz/goods/images/nIK53oDID3Gg4mQ1DQcTlW5RWMp7HiiJe2Tb4IB3.jpg</IMAGE>
       <IMAGE description="Startovací zdroj s funkcí powerbanky Procraft JS-12NE 2">https://media.procraft.cz/goods/images/GQeJkk24S8UNMZxHz1woaT9XdbOtF3sVHTUtoCFx.jpg</IMAGE>
@@ -77120,7 +77104,7 @@
   <SHOPITEM>
     <CODE>357GBC-EL</CODE>
     <NAME>Benzínový křovinořez s elektrickým startovaním Procraft 357GBC-EL</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benzínový křovinořez Procraft 357GBC-EL s elektro startérem&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Procraft 357GBC-EL&lt;/strong&gt; je výkonný a spolehlivý křovinořez, který usnadňuje práci při sekání trávy, náletových dřevin a údržbě rozsáhlých travnatých ploch. Díky &lt;strong&gt;elektrickému startéru&lt;/strong&gt; není nutné opakované ruční tahání za startovací lanko, což zajišťuje pohodlnější a rychlejší spuštění motoru.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;Pokročilý elektro startér – snadné a rychlé startování&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;Model &lt;strong&gt;357GBC-EL&lt;/strong&gt; je vybaven &lt;strong&gt;integrovaným elektrickým startérem&lt;/strong&gt;, který výrazně usnadňuje spuštění motoru, a to i po delší době nečinnosti. Stačí jednoduše stisknout tlačítko startéru a motor se ihned uvede do provozu. Systém funguje na bázi &lt;strong&gt;vysokonapěťového dobíjecího akumulátoru&lt;/strong&gt;, který dodává potřebnou energii pro prvotní start motoru.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Klíčové výhody elektrického startéru:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Bez námahy&lt;/strong&gt; – žádné opakované tahání za lanko&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Rychlý start&lt;/strong&gt; – spuštění motoru okamžitě po stisknutí tlačítka&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Efektivita&lt;/strong&gt; – ideální pro časté použití a náročné podmínky&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Dvojité startování&lt;/strong&gt; – možnost využití i ručního startéru v případě potřeby&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Díky &lt;strong&gt;kombinovanému startovacímu systému&lt;/strong&gt; (elektrický + manuální) je zajištěna maximální spolehlivost za všech podmínek.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;Klíčové vlastnosti:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Výkonný motor o objemu &lt;strong&gt;&lt;strong&gt;42,7 cm&lt;/strong&gt;³&lt;/strong&gt; pro efektivní sečení husté vegetace&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Elektrické i manuální startování&lt;/strong&gt; pro pohodlné uvedení do provozu&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Řídítková rukojeť&lt;/strong&gt; s ergonomickým designem pro maximální kontrolu při práci&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Odolná ocelová hřídel&lt;/strong&gt; s délkou &lt;strong&gt;&lt;strong&gt;150 cm&lt;/strong&gt;&lt;/strong&gt; zajišťuje pevnost a stabilitu&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Velká šířka záběru (&lt;strong&gt;415 mm&lt;/strong&gt;)&lt;/strong&gt; umožňuje efektivní sekání větších ploch&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Antivibrační systém&lt;/strong&gt; snižuje únavu rukou při delším používání&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Univerzální žací systém&lt;/strong&gt; kompatibilní s různými typy nožů a kotoučů&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;&lt;strong&gt;Technické parametry:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Motor:&lt;/strong&gt; 1E40F-5TS (dvoutaktní)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Výkon:&lt;/strong&gt; 1,25 kW (&lt;strong&gt;42,7 cm&lt;/strong&gt;³)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Kapacita palivové nádrže:&lt;/strong&gt; &lt;strong&gt;1,2 l&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Délka hřídele:&lt;/strong&gt; &lt;strong&gt;150 cm&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Materiál hřídele:&lt;/strong&gt; ocel&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Typ startování:&lt;/strong&gt; elektrický + manuální&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Maximální rychlost nože:&lt;/strong&gt; 10 000 ot./min&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Průměr nože:&lt;/strong&gt; &lt;strong&gt;255 mm&lt;/strong&gt; (3T, 40T)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Délka/šířka řezu s nylonovou hlavou:&lt;/strong&gt; &lt;strong&gt;415 mm&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Úroveň vibrací:&lt;/strong&gt; 10,5 m/s²&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hladina hluku:&lt;/strong&gt; 102 dB (zvukový tlak) / 110 dB (zvukový výkon)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hmotnost:&lt;/strong&gt; &lt;strong&gt;7,96 kg&lt;/strong&gt; (bez paliva a nože)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Předepsaná směs oleje a benzínu:&lt;/strong&gt; 1:40 (při záběhu 1:25)&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;&lt;strong&gt;Výbava a příslušenství:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Dvě strunové hlavy&lt;/strong&gt; s kovovou spodní částí pro delší životnost&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pilový kotouč na dřeviny&lt;/strong&gt; pro prořezávání houževnatých keřů&lt;/li&gt;&lt;li&gt;&lt;strong&gt;3-zubý nůž&lt;/strong&gt; vhodný pro hustou trávu a náročný porost&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ochranná maska&lt;/strong&gt; pro bezpečnost při práci&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Žací struna&lt;/strong&gt; pro okamžité použití&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nádoba na palivovou směs&lt;/strong&gt; pro přesné míchání benzínu a oleje&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Dvouramenný popruh&lt;/strong&gt; pro lepší rozložení hmotnosti při práci&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sada klíčů&lt;/strong&gt; pro údržbu a výměnu příslušenství&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nabíječka&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;&lt;strong&gt;Proč si vybrat Procraft 357GBC-EL?&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Snadné startování&lt;/strong&gt; díky &lt;strong&gt;elektrickému startéru&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vysoký výkon&lt;/strong&gt; pro efektivní práci v náročných podmínkách&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Odolná konstrukce&lt;/strong&gt; zajišťující dlouhou životnost&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Kompletní příslušenství&lt;/strong&gt; pro okamžité použití&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Univerzální využití&lt;/strong&gt; – vhodný na trávu, keře i menší dřeviny&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Procraft 357GBC-EL&lt;/strong&gt; je skvělou volbou pro každého, kdo hledá spolehlivý, výkonný a snadno ovladatelný křovinořez s moderním elektro startérem.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benzínový křovinořez Procraft 357GBC-EL s elektro startérem&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Procraft 357GBC-EL&lt;/strong&gt; je výkonný a spolehlivý křovinořez, který usnadňuje práci při sekání trávy, náletových dřevin a údržbě rozsáhlých travnatých ploch. Díky &lt;strong&gt;elektrickému startéru&lt;/strong&gt; není nutné opakované ruční tahání za startovací lanko, což zajišťuje pohodlnější a rychlejší spuštění motoru.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;Pokročilý elektro startér – snadné a rychlé startování&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;Model &lt;strong&gt;357GBC-EL&lt;/strong&gt; je vybaven &lt;strong&gt;integrovaným elektrickým startérem&lt;/strong&gt;, který výrazně usnadňuje spuštění motoru, a to i po delší době nečinnosti. Stačí jednoduše stisknout tlačítko startéru a motor se ihned uvede do provozu. Systém funguje na bázi &lt;strong&gt;vysokonapěťového dobíjecího akumulátoru&lt;/strong&gt;, který dodává potřebnou energii pro prvotní start motoru.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Klíčové výhody elektrického startéru:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Bez námahy&lt;/strong&gt; – žádné opakované tahání za lanko&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Rychlý start&lt;/strong&gt; – spuštění motoru okamžitě po stisknutí tlačítka&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Efektivita&lt;/strong&gt; – ideální pro časté použití a náročné podmínky&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Dvojité startování&lt;/strong&gt; – možnost využití i ručního startéru v případě potřeby&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Díky &lt;strong&gt;kombinovanému startovacímu systému&lt;/strong&gt; (elektrický + manuální) je zajištěna maximální spolehlivost za všech podmínek.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;Klíčové vlastnosti:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Výkonný motor o objemu &lt;strong&gt;&lt;strong&gt;42,7 cm&lt;/strong&gt;³&lt;/strong&gt; pro efektivní sečení husté vegetace&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Elektrické i manuální startování&lt;/strong&gt; pro pohodlné uvedení do provozu&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Řídítková rukojeť&lt;/strong&gt; s ergonomickým designem pro maximální kontrolu při práci&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Odolná ocelová hřídel&lt;/strong&gt; s délkou &lt;strong&gt;&lt;strong&gt;150 cm&lt;/strong&gt;&lt;/strong&gt; zajišťuje pevnost a stabilitu&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Velká šířka záběru (&lt;strong&gt;415 mm&lt;/strong&gt;)&lt;/strong&gt; umožňuje efektivní sekání větších ploch&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Antivibrační systém&lt;/strong&gt; snižuje únavu rukou při delším používání&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Univerzální žací systém&lt;/strong&gt; kompatibilní s různými typy nožů a kotoučů&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;&lt;strong&gt;Technické parametry:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Motor:&lt;/strong&gt; 1E40F-5TS (dvoutaktní)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Výkon:&lt;/strong&gt; 1,25 kW (&lt;strong&gt;42,7 cm&lt;/strong&gt;³)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Kapacita palivové nádrže:&lt;/strong&gt; &lt;strong&gt;1,2 l&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Délka hřídele:&lt;/strong&gt; &lt;strong&gt;150 cm&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Materiál hřídele:&lt;/strong&gt; ocel&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Typ startování:&lt;/strong&gt; elektrický + manuální&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Maximální rychlost nože:&lt;/strong&gt; 10 000 ot./min&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Průměr nože:&lt;/strong&gt; &lt;strong&gt;255 mm&lt;/strong&gt; (3T, 40T)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Délka/šířka řezu s nylonovou hlavou:&lt;/strong&gt; &lt;strong&gt;415 mm&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Úroveň vibrací:&lt;/strong&gt; 10,5 m/s²&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hladina hluku:&lt;/strong&gt; 102 dB (zvukový tlak) / 110 dB (zvukový výkon)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hmotnost:&lt;/strong&gt; &lt;strong&gt;7,96 kg&lt;/strong&gt; (bez paliva a nože)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Předepsaná směs oleje a benzínu:&lt;/strong&gt; výhradně 1:25&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;&lt;strong&gt;Výbava a příslušenství:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Dvě strunové hlavy&lt;/strong&gt; s kovovou spodní částí pro delší životnost&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pilový kotouč na dřeviny&lt;/strong&gt; pro prořezávání houževnatých keřů&lt;/li&gt;&lt;li&gt;&lt;strong&gt;3-zubý nůž&lt;/strong&gt; vhodný pro hustou trávu a náročný porost&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ochranná maska&lt;/strong&gt; pro bezpečnost při práci&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Žací struna&lt;/strong&gt; pro okamžité použití&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nádoba na palivovou směs&lt;/strong&gt; pro přesné míchání benzínu a oleje&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Dvouramenný popruh&lt;/strong&gt; pro lepší rozložení hmotnosti při práci&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sada klíčů&lt;/strong&gt; pro údržbu a výměnu příslušenství&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nabíječka&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;&lt;strong&gt;Proč si vybrat Procraft 357GBC-EL?&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Snadné startování&lt;/strong&gt; díky &lt;strong&gt;elektrickému startéru&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vysoký výkon&lt;/strong&gt; pro efektivní práci v náročných podmínkách&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Odolná konstrukce&lt;/strong&gt; zajišťující dlouhou životnost&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Kompletní příslušenství&lt;/strong&gt; pro okamžité použití&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Univerzální využití&lt;/strong&gt; – vhodný na trávu, keře i menší dřeviny&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Procraft 357GBC-EL&lt;/strong&gt; je skvělou volbou pro každého, kdo hledá spolehlivý, výkonný a snadno ovladatelný křovinořez s moderním elektro startérem.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791641</EAN>
     <SHORT_DESCRIPTION>Benzínový křovinořez Procraft 357GBC-EL s elektrickým a manuálním startérem pro snadné spuštění. Výkon 1,25 kW (42,7 cm³), řídítková rukojeť, šířka řezu 415 mm, ocelová hřídel 150 cm. Součástí balení nože, strunová hlava, maska, popruh a příslušenství.</SHORT_DESCRIPTION>
@@ -77173,7 +77157,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Palivová směs</NAME>
-        <VALUE>25:1 při záběhu, potom až 40:1 (benzín:olej)</VALUE>
+        <VALUE>25:1 (benzín:olej)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Hmotnost</NAME>
