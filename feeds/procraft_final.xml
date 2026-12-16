@@ -12218,10 +12218,10 @@
   <SHOPITEM>
     <CODE>PA18DFRbb</CODE>
     <NAME>Aku vrtací šroubovák Procraft PA18DFRbb</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;AKU vrtací šroubovák Procraft PA18DFR &lt;/span&gt;(bez baterky a nabíječky)&lt;span style="color: rgb(0, 0, 0);"&gt; je poloprofesionální praktický pomocník pro použití všude tam, kde při vrtání a šroubování nechcete být omezováni přívodním kabelem. Šroubovák s možností změny směru otáček pravý/levý chod a točivým momentem &lt;strong&gt;38 Nm&lt;/strong&gt; je vhodný ke šroubování vrutů, matic a šroubů s použitím 1/4» nástavců - bitů. Možnost nastavení utahovacího momentu v 18 stupních. Rychloupínací sklíčidlo systém QUICK umožňuje upnutí vrtáků a stopkových nástrojů do průměru &lt;strong&gt;10 mm&lt;/strong&gt;. Šroubování na 1. a vrtání na 2. rychlostní stupeň lze provádět s plynulou regulací otáček. Pro zvýšení kompaktnosti stroje při šroubování lze pomocí červeného posuvného kroužku odejmout rychloupínací sklíčidlo a 1/4» nástavce upínáme přímo do 6 hranného unašeče. Stroj je vybaven integrovaným LED osvětlením pracovní plochy s funkcí dosvitu. Sada obsahuje jako bonus flexibilní prodlužovací nástavec 1/4» - držák bitů - pro práci pod úhlem a na těžko přístupných místech.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je transportní plastový kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;AKU vrtací šroubovák Procraft PA18DFR &lt;/span&gt;(bez baterky a nabíječky)&lt;span style="color: rgb(0, 0, 0);"&gt; je poloprofesionální praktický pomocník pro použití všude tam, kde při vrtání a šroubování nechcete být omezováni přívodním kabelem. Šroubovák s možností změny směru otáček pravý/levý chod a točivým momentem &lt;strong&gt;28 Nm&lt;/strong&gt; je vhodný ke šroubování vrutů, matic a šroubů s použitím 1/4» nástavců - bitů. Možnost nastavení utahovacího momentu v 18 stupních. Rychloupínací sklíčidlo systém QUICK umožňuje upnutí vrtáků a stopkových nástrojů do průměru &lt;strong&gt;10 mm&lt;/strong&gt;. Šroubování na 1. a vrtání na 2. rychlostní stupeň lze provádět s plynulou regulací otáček. Pro zvýšení kompaktnosti stroje při šroubování lze pomocí červeného posuvného kroužku odejmout rychloupínací sklíčidlo a 1/4» nástavce upínáme přímo do 6 hranného unašeče. Stroj je vybaven integrovaným LED osvětlením pracovní plochy s funkcí dosvitu. Sada obsahuje jako bonus flexibilní prodlužovací nástavec 1/4» - držák bitů - pro práci pod úhlem a na těžko přístupných místech.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je transportní plastový kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694790118</EAN>
-    <SHORT_DESCRIPTION>Součástí balení: kufr Odnímatelné rychloupínací sklíčidlo DFR Integrovaná LED svítilna, 2 rychlosti, plynulá regulací otaček Kroutící moment: 38Nm Otáčky: 0-350/0-1400min Použitelný průměr vrtáku: 10mm Hmotnost: 1,3kg</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Součástí balení: kufr Odnímatelné rychloupínací sklíčidlo DFR Integrovaná LED svítilna, 2 rychlosti, plynulá regulací otaček Kroutící moment: 28Nm Otáčky: 0-350/0-1200min Použitelný průměr vrtáku: 10mm Hmotnost: 1,3kg</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>802</PRICE>
     <STANDARD_PRICE>802</STANDARD_PRICE>
@@ -13653,8 +13653,8 @@
       <HEIGHT>27</HEIGHT>
       <WEIGHT>0.83</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Svářecí kukla Procraft SPH1000">https://media.procraft.cz/goods/images/Poelphw1a3fCMc1w4UqEm4J2cIy3esHE8MQpRVZ2.jpg</IMAGE>
       <IMAGE description="Svářecí kukla Procraft SPH1000 2">https://media.procraft.cz/goods/images/qQ1ftxqrX9mTxDo2XC8NxZBKtSviR5B6euZ4jRKd.jpg</IMAGE>
@@ -16556,7 +16556,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>52</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>7.58</WEIGHT>
+      <WEIGHT>7.57</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -18101,7 +18101,7 @@
       <DEPTH>150</DEPTH>
       <WIDTH>18</WIDTH>
       <HEIGHT>42</HEIGHT>
-      <WEIGHT>5.29</WEIGHT>
+      <WEIGHT>5.285</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -23238,7 +23238,7 @@
       <DEPTH>33</DEPTH>
       <WIDTH>44</WIDTH>
       <HEIGHT>15</HEIGHT>
-      <WEIGHT>5.173</WEIGHT>
+      <WEIGHT>4.8</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -28136,8 +28136,8 @@
       <HEIGHT>58</HEIGHT>
       <WEIGHT>13.5</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Průmyslový vysavač Procraft VP2000">https://media.procraft.cz/goods/images/B9bfVfbvjzYNpB758iftzCoXv2vLty61hMxia9W3.jpg</IMAGE>
       <IMAGE description="Průmyslový vysavač Procraft VP2000 2">https://media.procraft.cz/goods/images/htmMcDwlmbzLj2C6n2hZNpvslOFxnrZK3KEWjP8b.jpg</IMAGE>
@@ -29673,7 +29673,7 @@
       <DEPTH>23</DEPTH>
       <WIDTH>42</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>3.98</WEIGHT>
+      <WEIGHT>3.97</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -34428,7 +34428,7 @@
       <DEPTH>51</DEPTH>
       <WIDTH>103</WIDTH>
       <HEIGHT>106</HEIGHT>
-      <WEIGHT>62.898</WEIGHT>
+      <WEIGHT>62.9</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -38118,7 +38118,7 @@
       <DEPTH>53</DEPTH>
       <WIDTH>49</WIDTH>
       <HEIGHT>150</HEIGHT>
-      <WEIGHT>6.89</WEIGHT>
+      <WEIGHT>6.885</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -38589,8 +38589,8 @@
       <HEIGHT>49.5</HEIGHT>
       <WEIGHT>23.85</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP25">https://media.procraft.cz/goods/images/BCn7CSqtBwDDsnSQP5Oua0uAfG3dgJGT0cJibM5H.jpg</IMAGE>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP25 2">https://media.procraft.cz/goods/images/jaSpXaaovgKFKDwm3gfC6GD4fWsVkF98ncp3qs7m.jpg</IMAGE>
@@ -44418,6 +44418,133 @@
       <INFORMATION_PARAMETER>
         <NAME>Délka</NAME>
         <VALUE>33 cm</VALUE>
+      </INFORMATION_PARAMETER>
+    </INFORMATION_PARAMETERS>
+    <VISIBILITY>visible</VISIBILITY>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>PWA220-BB</CODE>
+    <NAME>Aku úhlová bruska Procraft PWA220bb, 125 mm (bez baterie a nabíječky)</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Aku úhlová bruska Procraft PWA220bb (bez baterie a nabíječky)&lt;/h3&gt;
+&lt;p&gt;Aku úhlová bruska Procraft PWA220bb je akumulátorová bruska (lidově aku flexa) na kotouče &lt;strong&gt;125 mm&lt;/strong&gt; pro řezání a broušení kovu, kamene, cihel, betonu a keramické dlažby bez prodlužovacího kabelu. Bezuhlíkový motor nabízí tři stupně otáček 5 500, 7 500 a 10 000 ot./min, které přepnete tlačítkem nad akumulátorem. S hmotností &lt;strong&gt;1,25 kg&lt;/strong&gt; bez baterie je bruska lehká a dobře se ovládá. Patří do systému Procraft &lt;strong&gt;20 V&lt;/strong&gt; a dodává se bez baterie a nabíječky.&lt;/p&gt;
+&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Bezuhlíkový motor (Brushless):&lt;/strong&gt; Bezuhlíkový motor nabízí vyšší účinnost, delší životnost a stabilní výkon i při delší práci. Oproti klasickým motorům &lt;strong&gt;se méně zahřívá, nevyžaduje výměnu uhlíků&lt;/strong&gt; a z jednoho nabití baterie vytěží víc práce.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tři stupně otáček 5 500 / 7 500 / 10 000 ot./min:&lt;/strong&gt; Rychlost volíte tlačítkem nad akumulátorem a zvolený stupeň ukazují kontrolky 1–2–3. Nižší stupeň využijete při jemnějším broušení, nejvyšší při řezání, takže &lt;strong&gt;otáčky přizpůsobíte materiálu i druhu kotouče&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kotouče &lt;strong&gt;125 mm&lt;/strong&gt; se závitem vřetena M14:&lt;/strong&gt; Průměr &lt;strong&gt;125 mm&lt;/strong&gt; je nejrozšířenější velikost kotoučů pro úhlové brusky. Na vřeteno M14 nasadíte řezné, brusné, lamelové i diamantové kotouče, takže jednou bruskou &lt;strong&gt;zvládnete řezání, broušení i dělení dlažby&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nastavitelná vnější příruba:&lt;/strong&gt; Vnější přírubu otočíte podle tloušťky kotouče. U tenkých řezných a diamantových kotoučů směřuje vyvýšená část od kotouče, u silnějších brusných kotoučů ke kotouči, aby &lt;strong&gt;kotouč vždy pevně dosedl&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Aretace vřetena pro výměnu kotouče:&lt;/strong&gt; Tlačítko zajistí vřeteno a přírubu povolíte přiloženým montážním klíčem. Kotouč tak vyměníte během chvilky přímo na místě práce.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Posuvný spínač s aretací:&lt;/strong&gt; Brusku zapnete posunutím spínače vpřed. Při delším řezání nebo broušení spínač zajistíte stiskem jeho přední části, takže &lt;strong&gt;ho nemusíte celou dobu držet&lt;/strong&gt;. Vypnete ji krátkým stiskem zadní části spínače.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nastavitelný kryt kotouče s upínací páčkou:&lt;/strong&gt; Kryt natočíte do potřebné polohy po uvolnění upínací páčky a páčkou ho znovu zajistíte. Kódovaný výstupek dovolí nasadit jen kryt určený pro tento stroj.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pomocná rukojeť ve dvou polohách:&lt;/strong&gt; Rukojeť našroubujete do levého nebo pravého otvoru na převodové hlavě. Brusku tak pohodlně a bezpečně držíte oběma rukama, ať pracujete z kterékoli strany.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Hmotnost &lt;strong&gt;1,25 kg&lt;/strong&gt; bez baterie:&lt;/strong&gt; Samotný stroj váží &lt;strong&gt;1,25 kg&lt;/strong&gt;, s baterií &lt;strong&gt;4 Ah&lt;/strong&gt; zhruba &lt;strong&gt;1,9 kg&lt;/strong&gt;. Při delším broušení se &lt;strong&gt;ruka tolik neunaví&lt;/strong&gt; a brusku snadno udržíte ve správném úhlu 15–30° k obrobku.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Akumulátorová platforma Procraft &lt;strong&gt;20 V&lt;/strong&gt;:&lt;/strong&gt; Bruska pracuje s Li-Ion akumulátory Procraft &lt;strong&gt;20 V&lt;/strong&gt;. Baterie &lt;strong&gt;sdílíte s ostatním aku nářadím Procraft&lt;/strong&gt;, takže při koupi verze bez akumulátoru využijete baterie, které už máte. Pro řezání kovu se hodí sada řezných kotoučů &lt;a href="https://procraft.cz/products/sada-reznych-kotoucu-procraft-cd125x12b"&gt;CD125x1.2b&lt;/a&gt;, pro dlažbu, beton a kámen diamantový kotouč &lt;a href="https://procraft.cz/products/diamantovy-kotouc-edge-cut-procraft-dg125"&gt;Edge Cut DG125&lt;/a&gt; a pro broušení svarů a hran lamelový kotouč &lt;a href="https://procraft.cz/products/lamelovy-kotouc-procraft-fz125p60t29"&gt;FZ125P60T29&lt;/a&gt;. Kombinace bezuhlíkového motoru, tří stupňů otáček a hmotnosti &lt;strong&gt;1,25 kg&lt;/strong&gt; z ní dělá pohotového pomocníka pro práci s kovem, dlažbou i kamenem kolem domu. Díky verzi bez akumulátoru zaplatíte jen za samotný stroj a akumulátory ze systému Procraft &lt;strong&gt;20 V&lt;/strong&gt; využijete napříč celým nářadím.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Kotouč musí být určen &lt;strong&gt;nejméně pro 10 000 ot./min&lt;/strong&gt;, tedy pro nejvyšší otáčky brusky.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Řezání kovových profilů, trubek, závitových tyčí a plechů&lt;br&gt;Broušení svarů, hran a otřepů po řezání&lt;br&gt;Řezání keramické dlažby a obkladů diamantovým kotoučem&lt;br&gt;Úpravy kamene, cihel a betonu při drobných stavebních pracích&lt;br&gt;Práce v garáži, na zahradě nebo na chatě, kde není po ruce zásuvka&lt;br&gt;Rozšíření sady aku nářadí Procraft 20 V o úhlovou brusku&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku úhlová bruska Procraft PWA220bb s vnitřní a vnější přírubou&lt;br&gt;Pomocná rukojeť&lt;br&gt;Kryt brusného kotouče&lt;br&gt;Montážní klíč&lt;br&gt;Návod&lt;br&gt;Balení karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Baterie a nabíječka nejsou součástí balení.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku úhlová bruska Procraft PWA220bb je praktickou volbou pro kutily a chalupáře, kteří už mají akumulátory Procraft 20 V a chtějí k nim úhlovou brusku na řezání a broušení bez kabelu&lt;/li&gt;&lt;li&gt;Pokud baterii teprve hledáte, vyberte si &lt;a href="https://procraft.cz/products/baterie-akumulatorova-20v-li-ion-4000mah-usb-type-c-procraft-204c-industrial"&gt;20/4C Industrial 4 Ah&lt;/a&gt; nebo pro delší práci &lt;a href="https://procraft.cz/products/baterie-akumulatorova-20v-li-ion-8000mah-usb-type-c-procraft-208c"&gt;20/8C 8 Ah&lt;/a&gt; a nabíječku &lt;a href="https://procraft.cz/products/nabijecka-pro-20v-li-ion-baterie-procraft-fast-charge-2024a"&gt;20/2.4A Fast Charge&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Kotouče k dokoupení:&lt;/strong&gt; Kotouč není součástí balení&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <MANUFACTURER>Procraft</MANUFACTURER>
+    <EAN>6978880180553</EAN>
+    <SHORT_DESCRIPTION>Bezuhlíkový motor, 3 stupně otáček 5500/7500/10000 ot./min, kotouč 125 mm, závit M14, hmotnost 1,25 kg bez baterie. Posuvný spínač s aretací, pomocná rukojeť ve 2 polohách, kryt kotouče a klíč v balení. Platforma Procraft 20 V, bez baterie a nabíječky.</SHORT_DESCRIPTION>
+    <CURRENCY>CZK</CURRENCY>
+    <PRICE>908</PRICE>
+    <STANDARD_PRICE>908</STANDARD_PRICE>
+    <PURCHASE_PRICE>699.00</PURCHASE_PRICE>
+    <VAT>21</VAT>
+    <CATEGORIES>
+      <CATEGORY>Nezařazeno</CATEGORY>
+    </CATEGORIES>
+    <LOGISTIC>
+      <DEPTH>10</DEPTH>
+      <WIDTH>30</WIDTH>
+      <HEIGHT>38</HEIGHT>
+      <WEIGHT>3.3</WEIGHT>
+    </LOGISTIC>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <IMAGES>
+      <IMAGE description="Aku úhlová bruska Procraft PWA220bb, 125 mm (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/XfZ1akFQUyfNBsNaoN5rBg5QhZFJp6FcVtm7rIkA.jpg</IMAGE>
+      <IMAGE description="Aku úhlová bruska Procraft PWA220bb, 125 mm (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/rVUtPjz1xWNkS2sSe3D82bocR6uh1kzS3qZsZmDy.jpg</IMAGE>
+      <IMAGE description="Aku úhlová bruska Procraft PWA220bb, 125 mm (bez baterie a nabíječky) 3">https://media.procraft.cz/goods/images/RDwgDpfs91QojyfncKv38CkE1X6iaGoMNNFHJp20.jpg</IMAGE>
+      <IMAGE description="Aku úhlová bruska Procraft PWA220bb, 125 mm (bez baterie a nabíječky) 4">https://media.procraft.cz/goods/images/7FyzL5QpTI1jdiodaC15nu595G5aXxq297tV6FBs.jpg</IMAGE>
+      <IMAGE description="Aku úhlová bruska Procraft PWA220bb, 125 mm (bez baterie a nabíječky) 5">https://media.procraft.cz/goods/images/C0llaGM4RC2X3fKdJD71fMOupKVFs2czRHWYopW9.jpg</IMAGE>
+      <IMAGE description="Aku úhlová bruska Procraft PWA220bb, 125 mm (bez baterie a nabíječky) 6">https://media.procraft.cz/goods/images/YscfbbkTQ2Cj82ftfRFl4NCQkZZSPO6pBiTtF3rF.jpg</IMAGE>
+      <IMAGE description="Aku úhlová bruska Procraft PWA220bb, 125 mm (bez baterie a nabíječky) 7">https://media.procraft.cz/goods/images/e1FmCWW4dDfBrb3i3G32DPLViDx93RZUf4SeAEPs.jpg</IMAGE>
+      <IMAGE description="Aku úhlová bruska Procraft PWA220bb, 125 mm (bez baterie a nabíječky) 8">https://media.procraft.cz/goods/images/w0FHkFdhdpKAWYldfNwhPrOgjXwzlCHUHWre7qiv.jpg</IMAGE>
+      <IMAGE description="Aku úhlová bruska Procraft PWA220bb, 125 mm (bez baterie a nabíječky) 9">https://media.procraft.cz/goods/images/zjf22oP3SaxivoOBo5Kwz9tyPYSfzg2bp2kJ6Eoc.jpg</IMAGE>
+    </IMAGES>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Typ motoru</NAME>
+        <VALUE>Bezuhlíkový</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Napětí akumulátoru</NAME>
+        <VALUE>20 V</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Otáčky</NAME>
+        <VALUE>10000 /min</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Průměr kotouče</NAME>
+        <VALUE>125 mm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Závit vřetena</NAME>
+        <VALUE>M14</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Hmotnost</NAME>
+        <VALUE>1,25 kg</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Stupeň krytí</NAME>
+        <VALUE>IPX0</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Akustický tlak LpA</NAME>
+        <VALUE>85,6 dB(A)</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Akustický výkon LwA</NAME>
+        <VALUE>93,6 dB(A)</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Kompatibilita</NAME>
+        <VALUE>Akumulátory Procraft 20 V</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Počet rychlostí</NAME>
+        <VALUE>3</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Typ pohonu</NAME>
+        <VALUE>Akumulátorový</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Počet akumulátorů v balení</NAME>
+        <VALUE>Bez akumulátoru</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Nabíječka v balení</NAME>
+        <VALUE>Ne</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Hmotnost s akumulátorem</NAME>
+        <VALUE>1,9 kg</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Obsah balení</NAME>
+        <VALUE>úhlová bruska s vnitřní a vnější přírubou, pomocná rukojeť, kryt brusného kotouče, montážní klíč, návod</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Šířka</NAME>
+        <VALUE>30 cm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Výška</NAME>
+        <VALUE>38 cm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Délka</NAME>
+        <VALUE>10 cm</VALUE>
       </INFORMATION_PARAMETER>
     </INFORMATION_PARAMETERS>
     <VISIBILITY>visible</VISIBILITY>
@@ -50497,7 +50624,7 @@
 &lt;p&gt;Aku vrtac&amp;iacute; kladivo Procraft PHA30bb SDS Plus je spolehliv&amp;yacute; a v&amp;yacute;konn&amp;yacute; pomocn&amp;iacute;k pro každodenn&amp;iacute; stavebn&amp;iacute; i mont&amp;aacute;žn&amp;iacute; pr&amp;aacute;ce. D&amp;iacute;ky bezuhl&amp;iacute;kov&amp;eacute;mu motoru, třem pracovn&amp;iacute;m režimům a energii &amp;uacute;deru 2,8 J nab&amp;iacute;z&amp;iacute; optim&amp;aacute;ln&amp;iacute; kombinaci v&amp;yacute;konu, univerz&amp;aacute;lnosti a mobility.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6976174160328</EAN>
-    <SHORT_DESCRIPTION>Kladivo vrtací aku (bez baterie a nabíječky) Součástí balení: přídavná rukojeť, hloubkový doraz Bezuhlíkový motor, SDS plus, regulace otáček Doporučená baterie 20V 4/8Ah Li-ion Otáčky: 0-1200/min Počet příklepů: 0-5000/min Síla úderu: 2,8 J"</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Kladivo vrtací aku (bez baterie a nabíječky) Součástí balení: přídavná rukojeť, hloubkový doraz Bezuhlíkový motor, SDS plus, regulace otáček Doporučená baterie 20V 4/8Ah Li-ion Otáčky: 0-1200/min Počet příklepů: 0-5000/min Síla úderu: 2,8 J</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>1740</PRICE>
     <STANDARD_PRICE>1740</STANDARD_PRICE>
@@ -50649,7 +50776,7 @@
       <DEPTH>10</DEPTH>
       <WIDTH>42.5</WIDTH>
       <HEIGHT>45.5</HEIGHT>
-      <WEIGHT>4.599</WEIGHT>
+      <WEIGHT>4.6</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
@@ -58707,10 +58834,10 @@
   <SHOPITEM>
     <CODE>PA18DFR</CODE>
     <NAME>Aku vrtací šroubovák Procraft PA18DFR</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;AKU vrtací šroubovák Procraft PA18DFR je poloprofesionální praktický pomocník pro použití všude tam, kde při vrtání a šroubování nechcete být omezováni přívodním kabelem. Šroubovák s možností změny směru otáček pravý/levý chod a točivým momentem &lt;strong&gt;38 Nm&lt;/strong&gt; je vhodný ke šroubování vrutů, matic a šroubů s použitím 1/4» nástavců - bitů. Možnost nastavení utahovacího momentu v 18 stupních. Rychloupínací sklíčidlo systém QUICK umožňuje upnutí vrtáků a stopkových nástrojů do průměru &lt;strong&gt;10 mm&lt;/strong&gt;. Šroubování na 1. a vrtání na 2. rychlostní stupeň lze provádět s plynulou regulací otáček. Pro zvýšení kompaktnosti stroje při šroubování lze pomocí červeného posuvného kroužku odejmout rychloupínací sklíčidlo a 1/4» nástavce upínáme přímo do 6 hranného unašeče. Stroj je vybaven integrovaným LED osvětlením pracovní plochy s funkcí dosvitu. Sada obsahuje jako bonus flexibilní prodlužovací nástavec 1/4» - držák bitů - pro práci pod úhlem a na těžko přístupných místech.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky jsou 2 akumulátory, nabíječka a transportní plastový kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;AKU vrtací šroubovák Procraft PA18DFR je poloprofesionální praktický pomocník pro použití všude tam, kde při vrtání a šroubování nechcete být omezováni přívodním kabelem. Šroubovák s možností změny směru otáček pravý/levý chod a točivým momentem &lt;strong&gt;28 Nm&lt;/strong&gt; je vhodný ke šroubování vrutů, matic a šroubů s použitím 1/4» nástavců - bitů. Možnost nastavení utahovacího momentu v 18 stupních. Rychloupínací sklíčidlo systém QUICK umožňuje upnutí vrtáků a stopkových nástrojů do průměru &lt;strong&gt;10 mm&lt;/strong&gt;. Šroubování na 1. a vrtání na 2. rychlostní stupeň lze provádět s plynulou regulací otáček. Pro zvýšení kompaktnosti stroje při šroubování lze pomocí červeného posuvného kroužku odejmout rychloupínací sklíčidlo a 1/4» nástavce upínáme přímo do 6 hranného unašeče. Stroj je vybaven integrovaným LED osvětlením pracovní plochy s funkcí dosvitu. Sada obsahuje jako bonus flexibilní prodlužovací nástavec 1/4» - držák bitů - pro práci pod úhlem a na těžko přístupných místech.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky jsou 2 akumulátory, nabíječka a transportní plastový kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622484145</EAN>
-    <SHORT_DESCRIPTION>Součástí balení: kufr, 2 baterie 20V 2Ah, nabíječka Odnímatelné rychloupínací sklíčidlo DFR Integrovaná LED svítilna, 2 rychlosti, plynulá regulací otaček Kroutící moment: 38Nm Otáčky: 0-350/0-1400min Použitelný průměr vrtáku: 10mm Hmotnost: 1,3kg</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Součástí balení: kufr, 2 baterie 20V 2Ah, nabíječka Odnímatelné rychloupínací sklíčidlo DFR Integrovaná LED svítilna, 2 rychlosti, plynulá regulací otaček Kroutící moment: 28Nm Otáčky: 0-350/0-1200min Použitelný průměr vrtáku: 10mm Hmotnost: 1,3kg</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>1736</PRICE>
     <STANDARD_PRICE>1736</STANDARD_PRICE>
@@ -62017,7 +62144,7 @@
 &lt;p&gt;&lt;strong&gt;Aku vrtac&amp;iacute; kladivo Procraft HD20&lt;/strong&gt; je spolehliv&amp;eacute; a v&amp;yacute;konn&amp;eacute; n&amp;aacute;řad&amp;iacute; pro každodenn&amp;iacute; použit&amp;iacute; na stavbě i v d&amp;iacute;lně. D&amp;iacute;ky bezuhl&amp;iacute;kov&amp;eacute;mu motoru, s&amp;iacute;le &amp;uacute;deru 3,8 J, syst&amp;eacute;mu SDS Plus a dvěma pracovn&amp;iacute;m režimům zvl&amp;aacute;dne &amp;scaron;irok&amp;eacute; spektrum prac&amp;iacute; od přesn&amp;eacute;ho vrt&amp;aacute;n&amp;iacute; až po sek&amp;aacute;n&amp;iacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft industrial</MANUFACTURER>
     <EAN>6976174165781</EAN>
-    <SHORT_DESCRIPTION>Bezuhlíkový motor. Funkce KICKBACK CONTROL. Kladivo je vybaveno sklíčidlem SDS plus, plynulou regulací otáče, režimy: vrtání s příklepem a sekání. Otáčky: 0-950/min Počet příklepů: 0-4200/min Síla úderu: 3,8 J</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Bezuhlíkový motor. Funkce KICKBACK CONTROL. Kladivo je vybaveno sklíčidlem SDS plus, plynulou regulací otáček, režimy: vrtání s příklepem a sekání. Otáčky: 0-950/min Počet příklepů: 0-4200/min Síla úderu: 3,8 J</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>3305</PRICE>
     <STANDARD_PRICE>3305</STANDARD_PRICE>
@@ -68587,7 +68714,7 @@
 &lt;p&gt;Aku vrtac&amp;iacute; kladivo Procraft &lt;strong&gt;PHA50-1b-&lt;/strong&gt;c je &amp;scaron;pičkov&amp;eacute; n&amp;aacute;řad&amp;iacute;, kter&amp;yacute; v sobě kombinuje v&amp;yacute;kon, v&amp;scaron;estrannost a mobilitu. D&amp;iacute;ky bezuhl&amp;iacute;kov&amp;eacute;mu motoru a vysok&amp;eacute; s&amp;iacute;le &amp;uacute;deru 7J je připraveno zvl&amp;aacute;dnout i ty nejn&amp;aacute;ročněj&amp;scaron;&amp;iacute; &amp;uacute;koly při vrt&amp;aacute;n&amp;iacute; do betonu, sek&amp;aacute;n&amp;iacute; nebo klasick&amp;eacute;m vrt&amp;aacute;n&amp;iacute;.&amp;nbsp;&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6976174166078</EAN>
-    <SHORT_DESCRIPTION>Aku vrtací kladivo Procraft PHA50-1b-c s bezuhlíkové. Režimy vrtání, vrtání s příklepem a sekání, SDS MAX, síla úderu 7 J, otáčky 0–500/min⁻¹ , příklepy 0–2700/min⁻¹ . Ideální pro stavební a renovace práce. Součástí balení je baterie, nabíječka a kufr.</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Aku vrtací kladivo Procraft PHA50-1b-c s bezuhlíkovým motorem. Režimy vrtání, vrtání s příklepem a sekání, SDS MAX, síla úderu 7 J, otáčky 0–500/min, příklepy 0–2700/min. Ideální pro stavební a renovace práce. Součástí balení je baterie, nabíječka a kufr.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>4876</PRICE>
     <STANDARD_PRICE>4876</STANDARD_PRICE>
@@ -75771,10 +75898,10 @@
   <SHOPITEM>
     <CODE>PA20BL 1B</CODE>
     <NAME>Aku vrtací šroubovák Procraft PA20BL 1 baterie</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;AKU vrtací šroubovák Procraft PA20BL je praktický pomocník pro použití všude tam, kde při vrtání a šroubování nechcete být omezováni přívodním kabelem. Šroubovák s možností změny směru otáček pravý/levý chod a točivým momentem &lt;strong&gt;38 Nm&lt;/strong&gt; je vhodný ke šroubování vrutů, matic a šroubů s použitím 1/4» nástavců - bitů. Možnost nastavení utahovacího momentu. Rychloupínací sklíčidlo umožňuje upnutí vrtáků a stopkových nástrojů do průměru &lt;strong&gt;10 mm&lt;/strong&gt;. Šroubování na 1. a vrtání na 2. rychlostní stupeň lze provádět s plynulou regulací otáček. Stroj je vybaven integrovaným LED osvětlením pracovní plochy s funkcí dosvitu. Bezuhlíkový motor.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je baterie 20V 2Ah, nabíječka a transportní plastový kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;AKU vrtací šroubovák Procraft PA20BL je praktický pomocník pro použití všude tam, kde při vrtání a šroubování nechcete být omezováni přívodním kabelem. Šroubovák s možností změny směru otáček pravý/levý chod a točivým momentem &lt;strong&gt;28 Nm&lt;/strong&gt; je vhodný ke šroubování vrutů, matic a šroubů s použitím 1/4" nástavců - bitů. Možnost nastavení utahovacího momentu. Rychloupínací sklíčidlo umožňuje upnutí vrtáků a stopkových nástrojů do průměru &lt;strong&gt;10 mm&lt;/strong&gt;. Šroubování na 1. a vrtání na 2. rychlostní stupeň lze provádět s plynulou regulací otáček. Stroj je vybaven integrovaným LED osvětlením pracovní plochy s funkcí dosvitu. Bezuhlíkový motor.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je baterie 20V 2Ah, nabíječka a transportní plastový kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6976174160311</EAN>
-    <SHORT_DESCRIPTION>Součástí balení: kufr, 1 baterie 20V 2Ah, nabíječka, Bezuhlíkový motor Integrovaná LED svítilna, 2 rychlosti, plynulá regulací otaček Kroutící moment: 38Nm Otáčky: 0-350/0-1400min Použitelný průměr vrtáku: 10mm</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Součástí balení: kufr, 1 baterie 20V 2Ah, nabíječka, Bezuhlíkový motor Integrovaná LED svítilna, 2 rychlosti, plynulá regulace otáček Kroutící moment: 28 Nm Otáčky: 0-400/0-1400 ot/min Použitelný průměr vrtáku: 10mm</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>1383</PRICE>
     <STANDARD_PRICE>1383</STANDARD_PRICE>
@@ -75987,10 +76114,10 @@
   <SHOPITEM>
     <CODE>PA20BLbb</CODE>
     <NAME>Aku vrtací šroubovák Procraft PA20BLbb</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;AKU vrtací šroubovák Procraft PA20BL &lt;/span&gt;(bez baterky a nabíječky)&lt;span style="color: rgb(0, 0, 0);"&gt; je praktický pomocník pro použití všude tam, kde při vrtání a šroubování nechcete být omezováni přívodním kabelem. Šroubovák s možností změny směru otáček pravý/levý chod a točivým momentem &lt;strong&gt;38 Nm&lt;/strong&gt; je vhodný ke šroubování vrutů, matic a šroubů s použitím 1/4» nástavců - bitů. Možnost nastavení utahovacího momentu. Rychloupínací sklíčidlo umožňuje upnutí vrtáků a stopkových nástrojů do průměru &lt;strong&gt;10 mm&lt;/strong&gt;. Šroubování na 1. a vrtání na 2. rychlostní stupeň lze provádět s plynulou regulací otáček. Stroj je vybaven integrovaným LED osvětlením pracovní plochy s funkcí dosvitu. Bezuhlíkový motor.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je transportní plastový kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;AKU vrtací šroubovák Procraft PA20BL &lt;/span&gt;(bez baterky a nabíječky)&lt;span style="color: rgb(0, 0, 0);"&gt; je praktický pomocník pro použití všude tam, kde při vrtání a šroubování nechcete být omezováni přívodním kabelem. Šroubovák s možností změny směru otáček pravý/levý chod a točivým momentem &lt;strong&gt;28 Nm&lt;/strong&gt; je vhodný ke šroubování vrutů, matic a šroubů s použitím 1/4" nástavců - bitů. Možnost nastavení utahovacího momentu. Rychloupínací sklíčidlo umožňuje upnutí vrtáků a stopkových nástrojů do průměru &lt;strong&gt;10 mm&lt;/strong&gt;. Šroubování na 1. a vrtání na 2. rychlostní stupeň lze provádět s plynulou regulací otáček. Stroj je vybaven integrovaným LED osvětlením pracovní plochy s funkcí dosvitu. Bezuhlíkový motor.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je transportní plastový kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694790125</EAN>
-    <SHORT_DESCRIPTION>Součástí balení: kufr Bezuhlíkový motor Integrovaná LED svítilna, 2 rychlosti, plynulá regulací otaček Kroutící moment: 38Nm Otáčky: 0-350/0-1400min Použitelný průměr vrtáku: 10mm Hmotnost: 1,2kg</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Součástí balení: kufr Bezuhlíkový motor Integrovaná LED svítilna, 2 rychlosti, plynulá regulace otáček Kroutící moment: 28 Nm Otáčky: 0-400/0-1400 ot/min Použitelný průměr vrtáku: 10mm Hmotnost: 1,2kg</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>1066</PRICE>
     <STANDARD_PRICE>1066</STANDARD_PRICE>
@@ -81212,7 +81339,7 @@
     <NAME>Aku vrtací šroubovák Procraft PA20BL</NAME>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934254273</EAN>
-    <SHORT_DESCRIPTION>Součástí balení: kufr, 2 baterie 20V 2Ah, nabíječka Bezuhlíkový motor Integrovaná LED svítilna, 2 rychlosti, plynulá regulací otaček Kroutící moment: 38Nm Otáčky: 0-350/0-1400min Použitelný průměr vrtáku: 10mm Hmotnost: 1,2kg</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Součástí balení: kufr, 2 baterie 20V 2Ah, nabíječka Bezuhlíkový motor Integrovaná LED svítilna, 2 rychlosti, plynulá regulace otáček Kroutící moment: 28 Nm Otáčky: 0-400/0-1400 ot/min Použitelný průměr vrtáku: 10mm Hmotnost: 1,2kg</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>2063</PRICE>
     <STANDARD_PRICE>2063</STANDARD_PRICE>
