@@ -517,8 +517,8 @@
       <HEIGHT>2</HEIGHT>
       <WEIGHT>0.095</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
         <NAME>Typ</NAME>
@@ -6129,7 +6129,7 @@
 &lt;p&gt;&lt;strong&gt;Pracovn&amp;iacute; tlak: 7 bar&lt;/strong&gt;&amp;nbsp;&amp;ndash; Dostatečn&amp;yacute; pracovn&amp;iacute; tlak pro efektivn&amp;iacute; zavlažov&amp;aacute;n&amp;iacute; a zal&amp;eacute;v&amp;aacute;n&amp;iacute;.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Př&amp;iacute;slu&amp;scaron;enstv&amp;iacute;:&lt;/strong&gt;&amp;nbsp;Sada obsahuje&amp;nbsp;&lt;strong&gt;dvě rychlospojky, př&amp;iacute;pojku, trysku a držak&lt;/strong&gt; na hadice.&lt;/p&gt;
 &lt;h3&gt;V&amp;yacute;hody:&lt;/h3&gt;
-&lt;p&gt;Tato hadice se py&amp;scaron;n&amp;iacute; zes&amp;iacute;lenou &lt;strong&gt;4vrstvou &lt;/strong&gt;konstrukc&amp;iacute; s &lt;strong&gt;tkanou v&amp;yacute;ztuhou&lt;/strong&gt;, kter&amp;aacute; j&amp;iacute; propůjčuje vysokou životnost, a to &lt;strong&gt;až 8 let&lt;/strong&gt;. Je navržena tak, aby vydržela různ&amp;eacute; povětrnostn&amp;iacute; podm&amp;iacute;nky a intenzivn&amp;iacute; použ&amp;iacute;v&amp;aacute;n&amp;iacute;.&lt;/p&gt;
+&lt;p&gt;Tato hadice se py&amp;scaron;n&amp;iacute; zes&amp;iacute;lenou &lt;strong&gt;3vrstvou &lt;/strong&gt;konstrukc&amp;iacute; s &lt;strong&gt;tkanou v&amp;yacute;ztuhou&lt;/strong&gt;, kter&amp;aacute; j&amp;iacute; propůjčuje vysokou životnost, a to &lt;strong&gt;až 8 let&lt;/strong&gt;. Je navržena tak, aby vydržela různ&amp;eacute; povětrnostn&amp;iacute; podm&amp;iacute;nky a intenzivn&amp;iacute; použ&amp;iacute;v&amp;aacute;n&amp;iacute;.&lt;/p&gt;
 &lt;p&gt;Odolnost vůči UV z&amp;aacute;řen&amp;iacute;: Kvalitn&amp;iacute; zpracov&amp;aacute;n&amp;iacute; chr&amp;aacute;n&amp;iacute; hadici před degradac&amp;iacute; způsobenou &lt;strong&gt;slunečn&amp;iacute;m z&amp;aacute;řen&amp;iacute;m&lt;/strong&gt;, což prodlužuje jej&amp;iacute; životnost a zachov&amp;aacute;v&amp;aacute; flexibilitu.&lt;/p&gt;
 &lt;p&gt;Vysok&amp;aacute; teplotn&amp;iacute; odolnost: Snese teploty v rozmez&amp;iacute; od &lt;strong&gt;-10 &amp;deg;C&lt;/strong&gt; do &lt;strong&gt;+65 &amp;deg;C&lt;/strong&gt;, takže ji můžete bez obav použ&amp;iacute;vat po vět&amp;scaron;inu roku, ať už v mrazivěj&amp;scaron;&amp;iacute;ch r&amp;aacute;nech nebo v parn&amp;eacute;m l&amp;eacute;tě.&lt;/p&gt;
 &lt;p&gt;Flexibilita a robustnost: Hadice je velmi flexibiln&amp;iacute; a odoln&amp;aacute; proti zlomen&amp;iacute; či za&amp;scaron;krcen&amp;iacute;, což usnadňuje manipulaci a zabraňuje přeru&amp;scaron;en&amp;iacute; toku vody.&lt;/p&gt;
@@ -6170,11 +6170,11 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Průměr hadice</NAME>
-        <VALUE>1/2 mm</VALUE>
+        <VALUE>13 mm</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Průměr hadice (palce)</NAME>
-        <VALUE>13 "</VALUE>
+        <VALUE>1/2 "</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Barva</NAME>
@@ -7203,7 +7203,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Barva</NAME>
-        <VALUE>oranžový</VALUE>
+        <VALUE>černo-žlutá</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Maximální tlak</NAME>
@@ -9560,7 +9560,7 @@
   <SHOPITEM>
     <CODE>20/8C</CODE>
     <NAME>Baterie akumulátorová 20V Li-ion, 8000mAh USB Type C Procraft 20/8C</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Baterie akumul&amp;aacute;torov&amp;aacute; &lt;strong&gt;20 V&lt;/strong&gt; Li-ion, &lt;strong&gt;4000 mAh&lt;/strong&gt; Procraft 20/8C&lt;/h3&gt;
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Baterie akumul&amp;aacute;torov&amp;aacute; &lt;strong&gt;20 V&lt;/strong&gt; Li-ion, &lt;strong&gt;8000 mAh&lt;/strong&gt; Procraft 20/8C&lt;/h3&gt;
 &lt;p&gt;Akumul&amp;aacute;tor Procraft 20/8 představuje novou generaci bateri&amp;iacute; pro &lt;strong&gt;20 V&lt;/strong&gt; platformu Procraft. Nab&amp;iacute;z&amp;iacute; kapacitu &lt;strong&gt;8 Ah&lt;/strong&gt;, kter&amp;aacute; poskytuje ide&amp;aacute;ln&amp;iacute; rovnov&amp;aacute;hu mezi hmotnost&amp;iacute;, v&amp;yacute;konem a dobou provozu. Nově je vybavena USB-C portem s funkc&amp;iacute; &lt;strong&gt;Power Delivery &lt;strong&gt;32 W&lt;/strong&gt;&lt;/strong&gt;, takže ji lze nab&amp;iacute;jet př&amp;iacute;mo přes USB-C nebo ji využ&amp;iacute;t jako powerbanku pro nab&amp;iacute;jen&amp;iacute; telefonu a dal&amp;scaron;&amp;iacute; elektroniky.&lt;/p&gt;
 &lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;Optim&amp;aacute;ln&amp;iacute; kapacita &lt;strong&gt;8 Ah&lt;/strong&gt;: &lt;/strong&gt;Z cel&amp;eacute; řady &lt;strong&gt;20 V&lt;/strong&gt; bateri&amp;iacute; představuje &lt;strong&gt;8 Ah&lt;/strong&gt; varianta nejlep&amp;scaron;&amp;iacute; poměr mezi v&amp;yacute;drž&amp;iacute; a hmotnost&amp;iacute;.&lt;/p&gt;
@@ -10222,6 +10222,111 @@
       <INFORMATION_PARAMETER>
         <NAME>Délka</NAME>
         <VALUE>23 cm</VALUE>
+      </INFORMATION_PARAMETER>
+    </INFORMATION_PARAMETERS>
+    <VISIBILITY>visible</VISIBILITY>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>PSB21-BB</CODE>
+    <NAME>Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky)</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky)&lt;/h3&gt;
+&lt;p&gt;Aku sněhová fréza Procraft PSB21bb je lehká ruční fréza na sníh pro úklid chodníků, příjezdových cest, teras a dvorků u domu. Bezuhlíkový motor &lt;strong&gt;20 V&lt;/strong&gt; roztáčí rotor na 2400 ot./min, fréza bere pruh široký &lt;strong&gt;30 cm&lt;/strong&gt;, poradí si se sněhem do výšky &lt;strong&gt;20 cm&lt;/strong&gt; a odhodí ho až na 6 m. Pracuje bez kabelu a benzínu s baterií z platformy Procraft &lt;strong&gt;20 V&lt;/strong&gt;. Bez baterie a nabíječky.&lt;/p&gt;
+&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Bezuhlíkový motor (Brushless):&lt;/strong&gt; Moderní bezuhlíkový motor nabízí vyšší účinnost, delší životnost a stabilní výkon i při dlouhodobém zatížení. Oproti klasickým motorům se &lt;strong&gt;méně zahřívá, nevyžaduje výměnu uhlíků&lt;/strong&gt; a prodlužuje dobu práce na jedno nabití.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Záběr &lt;strong&gt;30 cm&lt;/strong&gt; a sníh do výšky &lt;strong&gt;20 cm&lt;/strong&gt;:&lt;/strong&gt; Fréza najednou uklidí pruh široký &lt;strong&gt;30 cm&lt;/strong&gt; a zvládne vrstvu sněhu vysokou až &lt;strong&gt;20 cm&lt;/strong&gt;. Je určená na &lt;strong&gt;čerstvý, sypký sníh&lt;/strong&gt;, který odklidíte dřív, než se nahromadí.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Odhoz sněhu až 6 m:&lt;/strong&gt; Rotor má &lt;strong&gt;2400 ot./min&lt;/strong&gt; bez zatížení a sníh odhodí až do vzdálenosti 6 m.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nastavitelný směr odhozu -35° až 35°:&lt;/strong&gt; Otočným kolečkem na krytu natočíte vodicí lamely a sníh pošlete doleva, rovně nebo doprava, v rozsahu &lt;strong&gt;-35° až 35°&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nastavitelná přídavná rukojeť:&lt;/strong&gt; Přední rukojeť na tyči povolíte kolečkem, natočíte ji do pohodlné polohy a znovu dotáhnete. Frézu tak při práci držíte oběma rukama.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pojistka proti náhodnému spuštění:&lt;/strong&gt; Fréza se rozběhne až po stisknutí bezpečnostního tlačítka na boku rukojeti a spínače. Po uvolnění spínače &lt;strong&gt;se rotor zastaví&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nízká hmotnost &lt;strong&gt;4,15 kg&lt;/strong&gt; bez baterie:&lt;/strong&gt; S baterií &lt;strong&gt;4 Ah&lt;/strong&gt; fréza váží &lt;strong&gt;4,8 kg&lt;/strong&gt;. Je lehká a snadno přenosná, takže s ní &lt;strong&gt;projedete i úzká místa a kolem překážek&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Platforma Procraft &lt;strong&gt;20 V&lt;/strong&gt;:&lt;/strong&gt; Frézu napájí jedna baterie Procraft &lt;strong&gt;20 V&lt;/strong&gt;. Pracuje s bateriemi 2, 4 i &lt;strong&gt;8 Ah&lt;/strong&gt;. Kombinace záběru &lt;strong&gt;30 cm&lt;/strong&gt;, odhozu až 6 m, nastavitelného směru odhozu a hmotnosti &lt;strong&gt;4,15 kg&lt;/strong&gt; z ní dělá lehkou aku frézu na sníh pro běžné zimní dny. Díky verzi bez akumulátoru zaplatíte jen za samotný stroj, baterie ze systému Procraft &lt;strong&gt;20 V&lt;/strong&gt; využijete napříč celým nářadím.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Stejné baterie využijete i v dalším aku nářadí Procraft 20 V.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Úklid chodníků a příjezdových cest u domu&lt;br&gt;Terasy, dvorky a vstupy do domu&lt;br&gt;Čerstvý sypký sníh do výšky 20 cm&lt;br&gt;Vstupy do provozoven a bytových domů&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku sněhová fréza Procraft PSB21 (horní a spodní díl)&lt;br&gt;Přídavná rukojeť s kolečkem a šroubem&lt;br&gt;Spojovací šroub s kolečkem&lt;br&gt;Návod&lt;br&gt;Balení karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Baterie a nabíječka nejsou součástí balení.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Procraft PSB21bb je praktickou volbou pro majitele domů a chalup, kteří chtějí rychle uklidit sníh z chodníku nebo příjezdové cesty bez kabelu a benzínu&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <MANUFACTURER>Procraft</MANUFACTURER>
+    <EAN>6980200418208</EAN>
+    <SHORT_DESCRIPTION>Bezuhlíkový motor 20 V, 2400 ot./min, záběr 30 cm, sníh do 20 cm, odhoz až 6 m, směr odhozu -35° až 35°, nastavitelná přídavná rukojeť, pojistka spínače, hmotnost 4,15 kg. V balení přídavná rukojeť a návod. Bez baterie a nabíječky.</SHORT_DESCRIPTION>
+    <CURRENCY>CZK</CURRENCY>
+    <PRICE>1810</PRICE>
+    <STANDARD_PRICE>1810</STANDARD_PRICE>
+    <PURCHASE_PRICE>1341.00</PURCHASE_PRICE>
+    <VAT>21</VAT>
+    <CATEGORIES>
+      <CATEGORY>Nezařazeno</CATEGORY>
+    </CATEGORIES>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <IMAGES>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/OTg1uxVwixoBlknHayHMfi7F9oiiVAuWbymG6PbJ.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/FqPh2fweJAEZIzovllHsphy1DrHtFxzWLqHabVsy.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 3">https://media.procraft.cz/goods/images/0BS8du3cvuZ0wWXmgIOANzkMPhpzYY07cYv94JMK.jpg</IMAGE>
+    </IMAGES>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Typ pohonu</NAME>
+        <VALUE>Akumulátorový</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Napětí akumulátoru</NAME>
+        <VALUE>20 V</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Počet akumulátorů v balení</NAME>
+        <VALUE>Bez akumulátoru</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Nabíječka v balení</NAME>
+        <VALUE>Ne</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Typ motoru</NAME>
+        <VALUE>Bezuhlíkový</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Hmotnost</NAME>
+        <VALUE>4,15 kg</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Hmotnost s akumulátorem</NAME>
+        <VALUE>4,8 kg</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Záběr</NAME>
+        <VALUE>300 mm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Otáčky</NAME>
+        <VALUE>2400 /min</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální vzdálenost odhozu</NAME>
+        <VALUE>6 m</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Výkon</NAME>
+        <VALUE>324 W</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Akustický tlak LpA</NAME>
+        <VALUE>76,2 dB(A)</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Akustický výkon LwA</NAME>
+        <VALUE>90 dB(A)</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Úroveň vibrací</NAME>
+        <VALUE>1,43 m/s2</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Stupeň krytí</NAME>
+        <VALUE>IPX1</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Třída ochrany</NAME>
+        <VALUE>III</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Obsah balení</NAME>
+        <VALUE>Aku sněhová fréza (horní a spodní díl), přídavná rukojeť, spojovací šroub s kolečkem, návod</VALUE>
       </INFORMATION_PARAMETER>
     </INFORMATION_PARAMETERS>
     <VISIBILITY>visible</VISIBILITY>
@@ -12737,6 +12842,87 @@
       <INFORMATION_PARAMETER>
         <NAME>Délka</NAME>
         <VALUE>32 cm</VALUE>
+      </INFORMATION_PARAMETER>
+    </INFORMATION_PARAMETERS>
+    <VISIBILITY>visible</VISIBILITY>
+    <AVAILABILITY_IN_STOCK>Skladem</AVAILABILITY_IN_STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>PSB22-BB</CODE>
+    <NAME>Aku sněhová fréza Procraft PSB22bb (bez baterie a nabíječky)</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Aku sněhová fréza Procraft PSB22bb (bez baterie a nabíječky)&lt;/h3&gt;
+&lt;p&gt;Aku sněhová fréza Procraft PSB22bb je aku fréza na sníh s koly a rukojetí, kterou před sebou tlačíte jako sekačku. Bere pruh široký &lt;strong&gt;50 cm&lt;/strong&gt;, poradí si se sněhem do výšky &lt;strong&gt;25 cm&lt;/strong&gt; a odhodí ho až na 7 m. Komín otočíte klikou o 180°, vpředu svítí LED světlo a bezuhlíkový motor napájejí dvě baterie Procraft &lt;strong&gt;20 V&lt;/strong&gt;. Bez baterií a nabíječky.&lt;/p&gt;
+&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Bezuhlíkový motor (Brushless):&lt;/strong&gt; Moderní bezuhlíkový motor nabízí vyšší účinnost, delší životnost a stabilní výkon i při dlouhodobém zatížení. Oproti klasickým motorům se &lt;strong&gt;méně zahřívá, nevyžaduje výměnu uhlíků&lt;/strong&gt; a prodlužuje dobu práce na jedno nabití.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Záběr &lt;strong&gt;50 cm&lt;/strong&gt; a sníh do výšky &lt;strong&gt;25 cm&lt;/strong&gt;:&lt;/strong&gt; Fréza najednou uklidí pruh široký &lt;strong&gt;50 cm&lt;/strong&gt; a zvládne vrstvu sněhu vysokou až &lt;strong&gt;25 cm&lt;/strong&gt;. Je určená na &lt;strong&gt;čerstvý sníh na rovných zpevněných plochách&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Odhoz až 7 m dopředu a 4,5 m do strany:&lt;/strong&gt; Šnek má &lt;strong&gt;1900 ot./min&lt;/strong&gt; bez zatížení. Sníh poletí dopředu až 7 m a do výšky 5 m, do strany až 4,5 m a do výšky 3 m.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Komín otočný o 180°:&lt;/strong&gt; Komín natočíte klikou u rukojeti v rozsahu &lt;strong&gt;180°&lt;/strong&gt;, doleva, dopředu nebo doprava. Stříšku na konci komínu po povolení kolečka nastavíte výš nebo níž a určíte tak, jak vysoko sníh poletí.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;LED světlo:&lt;/strong&gt; Světlo vpředu na krytu &lt;strong&gt;se rozsvítí se spuštěním frézy&lt;/strong&gt; a po uvolnění spínače zhasne.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kola a rukojeť:&lt;/strong&gt; Fréza jezdí na dvou kolech a před sebou ji tlačíte za rukojeť.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pojistka proti náhodnému spuštění:&lt;/strong&gt; Fréza se rozběhne až po stisknutí bezpečnostního tlačítka a přitažení třmenu spínače. Po uvolnění třmenu &lt;strong&gt;se šnek zastaví&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vyměnitelná stěrka:&lt;/strong&gt; Stěrka ve spodní části frézy stírá sníh až k povrchu. Když se opotřebuje, vyměníte ji po povolení tří šroubů.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Napájení 2x20 V:&lt;/strong&gt; Fréza pracuje se dvěma bateriemi Procraft &lt;strong&gt;20 V&lt;/strong&gt;, které se vkládají pod kryt na horní straně stroje. Kombinace záběru &lt;strong&gt;50 cm&lt;/strong&gt;, odhozu až 7 m, komínu otočného o 180° a LED světla z ní dělá aku sněhovou frézu pro pravidelný zimní úklid kolem domu. Díky verzi bez akumulátoru zaplatíte jen za samotný stroj, baterie ze systému Procraft &lt;strong&gt;20 V&lt;/strong&gt; využijete napříč celým nářadím.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Stejné baterie využijete i v dalším aku nářadí Procraft 20 V.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Úklid příjezdových cest a chodníků u domu&lt;br&gt;Dvory a větší rovné zpevněné plochy&lt;br&gt;Čerstvý sníh do výšky 25 cm&lt;br&gt;Úklid kolem domu a chalupy&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku sněhová fréza Procraft PSB22&lt;br&gt;2 kola&lt;br&gt;Spodní a horní díl rukojeti&lt;br&gt;Komín se stříškou&lt;br&gt;Klika pro natáčení komínu&lt;br&gt;Montážní materiál&lt;br&gt;Návod&lt;br&gt;Balení karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Baterie a nabíječka nejsou součástí balení.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Procraft PSB22bb je praktickou volbou pro majitele domů, kteří uklízejí delší příjezdovou cestu nebo dvůr a chtějí frézu na sníh bez kabelu a benzínu&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <MANUFACTURER>Procraft</MANUFACTURER>
+    <EAN>6980200412169</EAN>
+    <SHORT_DESCRIPTION>Bezuhlíkový motor, napájení 2x20 V, 1900 ot./min, záběr 50 cm, sníh do 25 cm, odhoz až 7 m dopředu a 4,5 m do strany, komín otočný o 180° klikou, LED světlo, kola. Platforma Procraft 20 V. Bez baterií a nabíječky.</SHORT_DESCRIPTION>
+    <CURRENCY>CZK</CURRENCY>
+    <PRICE>3636</PRICE>
+    <STANDARD_PRICE>3636</STANDARD_PRICE>
+    <PURCHASE_PRICE>2693.00</PURCHASE_PRICE>
+    <VAT>21</VAT>
+    <CATEGORIES>
+      <CATEGORY>Nezařazeno</CATEGORY>
+    </CATEGORIES>
+    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <IMAGES>
+      <IMAGE description="Aku sněhová fréza Procraft PSB22bb (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/mq1VBo2nsktiBgJ9SRVMdCmurZiPC41OmZTA8x6K.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB22bb (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/ooChwFizeuFl1F1pggaGBLU1P6UIKN3RhZNuaPwA.jpg</IMAGE>
+    </IMAGES>
+    <INFORMATION_PARAMETERS>
+      <INFORMATION_PARAMETER>
+        <NAME>Typ pohonu</NAME>
+        <VALUE>Akumulátorový</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Napětí akumulátoru</NAME>
+        <VALUE>20 V</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Počet akumulátorů v balení</NAME>
+        <VALUE>Bez akumulátoru</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Nabíječka v balení</NAME>
+        <VALUE>Ne</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Typ motoru</NAME>
+        <VALUE>Bezuhlíkový</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Záběr</NAME>
+        <VALUE>500 mm</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Otáčky</NAME>
+        <VALUE>1900 /min</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Maximální vzdálenost odhozu</NAME>
+        <VALUE>7 m</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>LED osvětlení</NAME>
+        <VALUE>Ano</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Akustický výkon LwA</NAME>
+        <VALUE>90 dB(A)</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Třída ochrany</NAME>
+        <VALUE>III</VALUE>
       </INFORMATION_PARAMETER>
     </INFORMATION_PARAMETERS>
     <VISIBILITY>visible</VISIBILITY>
@@ -17252,11 +17438,11 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Průměr hadice</NAME>
-        <VALUE>1/2 mm</VALUE>
+        <VALUE>13 mm</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Průměr hadice (palce)</NAME>
-        <VALUE>13 "</VALUE>
+        <VALUE>1/2 "</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Barva</NAME>
@@ -20963,6 +21149,15 @@
     </LOGISTIC>
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <IMAGES>
+      <IMAGE description="Elektrický šrotovník na obilí Procraft PCM3100">https://media.procraft.cz/goods/images/EMuWxpwMbhZzue9U3uCYYKQPrIQFGtFi3szbqlRF.jpg</IMAGE>
+      <IMAGE description="Elektrický šrotovník na obilí Procraft PCM3100 2">https://media.procraft.cz/goods/images/pMeSbw28xpvCJRnoIT3O5ac1FQJZq4cjx2iiDsNN.jpg</IMAGE>
+      <IMAGE description="Elektrický šrotovník na obilí Procraft PCM3100 3">https://media.procraft.cz/goods/images/AJxMpTA5DQnR6z7EpYYkgtOUlEJRsF61B55ufA3I.jpg</IMAGE>
+      <IMAGE description="Elektrický šrotovník na obilí Procraft PCM3100 4">https://media.procraft.cz/goods/images/F74V2YQdyout1EFjdtUh69e23GgIa8kSw4iTEGA4.jpg</IMAGE>
+      <IMAGE description="Elektrický šrotovník na obilí Procraft PCM3100 5">https://media.procraft.cz/goods/images/Sbqo79I6vmBJ3gpvOZgfEYwmu4vfR1uip0vZ7l2N.jpg</IMAGE>
+      <IMAGE description="Elektrický šrotovník na obilí Procraft PCM3100 6">https://media.procraft.cz/goods/images/j6ipkrl0unTfIWK2fekdjmbTjsfVjWzuBs5fuQCx.jpg</IMAGE>
+      <IMAGE description="Elektrický šrotovník na obilí Procraft PCM3100 7">https://media.procraft.cz/goods/images/ZOJLC6y66nkiJtvgvhXX01WqM7DHQfIJ4AtkdyOs.jpg</IMAGE>
+    </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
         <NAME>Napětí</NAME>
@@ -21207,6 +21402,15 @@
     <IMAGES>
       <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov">https://media.procraft.cz/goods/images/bwHiJwsHFr4NTR7GFIisBT0q4S8WmNLHpOA9lj4G.jpg</IMAGE>
       <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov 2">https://media.procraft.cz/goods/images/RU24EaCey4nbAbI3MrZWbV7Db2DdSw0PxWHh9Zax.png</IMAGE>
+      <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov 3">https://media.procraft.cz/goods/images/Wb7XBbY3QcKrK39dIGzdRQGjsk0oH6VYxsJEu38I.jpg</IMAGE>
+      <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov 4">https://media.procraft.cz/goods/images/GpyEeGjimKyHaV4phWtgLJRVHEKXccKSVbkMUqri.jpg</IMAGE>
+      <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov 5">https://media.procraft.cz/goods/images/FL87DWnnbF6WzBkiuaIotYAnFCLKpQx6wGHkKD5v.jpg</IMAGE>
+      <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov 6">https://media.procraft.cz/goods/images/mPd6dFMzHpUmiUsrv3ClD4c8Fo4ZPCgjCjQlevIg.jpg</IMAGE>
+      <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov 7">https://media.procraft.cz/goods/images/MzCWKdWwuCvYDoQdl3HmBx54T6MrPH9pbbB3U14A.jpg</IMAGE>
+      <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov 8">https://media.procraft.cz/goods/images/b3qz40yoVXicpo47ZeKRp7X8qhHeQrT2ljkI9Eeq.jpg</IMAGE>
+      <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov 9">https://media.procraft.cz/goods/images/4WdIVp6pIk43vilajuZfm6vSmAsqPmCRgKAjnDa4.jpg</IMAGE>
+      <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov 10">https://media.procraft.cz/goods/images/Q2WikKS0eQjKrKJcGOCeQxBytjVEGhhUnbYytM5g.jpg</IMAGE>
+      <IMAGE description="Nástěnný organizér na nářadí Procraft Stand 9, kov 11">https://media.procraft.cz/goods/images/QIXhN2kQkmlqTbmB9hEDMxkuKesiXyKUPKDP8Vg8.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -25901,7 +26105,7 @@
     <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Benz&amp;iacute;nov&amp;yacute; křovinořez Procraft T5600&lt;/h3&gt;
 &lt;p&gt;Benz&amp;iacute;nov&amp;yacute; křovinořez Procraft T5600 je určen k sečen&amp;iacute; a vyž&amp;iacute;n&amp;aacute;n&amp;iacute; travnat&amp;yacute;ch ploch, k odstraněněn&amp;iacute; dřevit&amp;yacute;ch n&amp;aacute;letů do &lt;strong&gt;1,5 cm&lt;/strong&gt;. Siln&amp;yacute; čtyřtaktn&amp;iacute; motor 38,9 ccm ot&amp;aacute;čk&amp;aacute;ch 9000 zaručuje dostatečn&amp;yacute; v&amp;yacute;kon a bezporuchovou pr&amp;aacute;ci. Křovinořez d&amp;iacute;ky čtyčtaktn&amp;iacute;mu motoru je tiž&amp;scaron;&amp;iacute;, snadněji se startuje a je splodinami &amp;scaron;etrněj&amp;scaron;&amp;iacute; k životn&amp;iacute;mu prostřed&amp;iacute; než dvoudob&amp;yacute; křovinořez. Ovl&amp;aacute;d&amp;aacute;n&amp;iacute; vysouv&amp;aacute;n&amp;iacute; struny je poloautomatick&amp;eacute;. Stroj je vybaven regulace ot&amp;aacute;ček s aretačn&amp;iacute; tlač&amp;iacute;tkem plynu a t&amp;iacute;m ulehčuje pr&amp;aacute;ci. Syst&amp;eacute;m EASYSTART zaji&amp;scaron;ťuje snadn&amp;eacute; a rychl&amp;eacute; startov&amp;aacute;n&amp;iacute; motoru. Průměr tyče &lt;strong&gt;28 mm&lt;/strong&gt; a 9.hvězdicov&amp;aacute; osa v jednom ks, zaruč&amp;iacute; del&amp;scaron;&amp;iacute; životnost převodů. Jako palivo použ&amp;iacute;vejte (čist&amp;yacute;) benz&amp;iacute;n N95. Před zpočet&amp;iacute;m pr&amp;aacute;ce je třeba nal&amp;iacute;t motorov&amp;yacute; olej typu &lt;strong&gt;10 W&lt;/strong&gt; 30 do olejov&amp;eacute; n&amp;aacute;držky stroje. Maz&amp;aacute;n&amp;iacute; motoru je pomoc&amp;iacute; plov&amp;aacute;kov&amp;eacute;ho čerpadla, křovinořez tak spolehlivě pracuje ve v&amp;scaron;ech poloh&amp;aacute;ch. Souč&amp;aacute;st&amp;iacute; dod&amp;aacute;vky je strunov&amp;aacute; hlava, kovov&amp;yacute; kotouč na dřeviny, 3.zub&amp;yacute; nůž, dvouramenn&amp;yacute; popruh a sada kl&amp;iacute;čů. Balen&amp;iacute; karton.&lt;/p&gt;
 &lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Čtyřtaktn&amp;iacute; motor &lt;strong&gt;62 cm&lt;/strong&gt;&amp;sup3;:&lt;/strong&gt; V&amp;yacute;konn&amp;yacute; čtyřtaktn&amp;iacute; motor poskytuje dostatek s&amp;iacute;ly pro pravideln&amp;eacute; sečen&amp;iacute; i pr&amp;aacute;ci v hust&amp;scaron;&amp;iacute;m porostu. Ve srovn&amp;aacute;n&amp;iacute; s dvoutaktn&amp;iacute;m motorem nab&amp;iacute;z&amp;iacute; klidněj&amp;scaron;&amp;iacute; chod a nevyžaduje př&amp;iacute;pravu palivov&amp;eacute; směsi &amp;ndash; jako palivo se použ&amp;iacute;v&amp;aacute; čist&amp;yacute; benz&amp;iacute;n Natural 95, zat&amp;iacute;mco motorov&amp;yacute; olej se pln&amp;iacute; samostatně.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Čtyřtaktn&amp;iacute; motor &lt;strong&gt;38,9 cm&lt;/strong&gt;³:&lt;/strong&gt; V&amp;yacute;konn&amp;yacute; čtyřtaktn&amp;iacute; motor poskytuje dostatek s&amp;iacute;ly pro pravideln&amp;eacute; sečen&amp;iacute; i pr&amp;aacute;ci v hust&amp;scaron;&amp;iacute;m porostu. Ve srovn&amp;aacute;n&amp;iacute; s dvoutaktn&amp;iacute;m motorem nab&amp;iacute;z&amp;iacute; klidněj&amp;scaron;&amp;iacute; chod a nevyžaduje př&amp;iacute;pravu palivov&amp;eacute; směsi &amp;ndash; jako palivo se použ&amp;iacute;v&amp;aacute; čist&amp;yacute; benz&amp;iacute;n Natural 95, zat&amp;iacute;mco motorov&amp;yacute; olej se pln&amp;iacute; samostatně.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Maxim&amp;aacute;ln&amp;iacute; ot&amp;aacute;čky 9 000 ot./min: &lt;/strong&gt;Vysok&amp;eacute; ot&amp;aacute;čky umožňuj&amp;iacute; efektivn&amp;iacute; pr&amp;aacute;ci se strunovou hlavou i kovov&amp;yacute;mi řezn&amp;yacute;mi n&amp;aacute;stroji a pom&amp;aacute;haj&amp;iacute; zvl&amp;aacute;dnout vysokou tr&amp;aacute;vu, hust&amp;scaron;&amp;iacute; porost a n&amp;aacute;letov&amp;eacute; dřeviny.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tři typy řezn&amp;eacute;ho př&amp;iacute;slu&amp;scaron;enstv&amp;iacute;: &lt;/strong&gt;Křovinořez se dod&amp;aacute;v&amp;aacute; se strunovou hlavou, 3zub&amp;yacute;m kovov&amp;yacute;m nožem a dvěma pilov&amp;yacute;mi kotouči. Podle charakteru pr&amp;aacute;ce tak můžete zvolit vhodn&amp;yacute; n&amp;aacute;stroj &amp;ndash; strunu pro běžnou tr&amp;aacute;vu, 3zub&amp;yacute; nůž pro hust&amp;scaron;&amp;iacute; a tvrd&amp;scaron;&amp;iacute; porost a pilov&amp;yacute; kotouč pro dřevit&amp;eacute; n&amp;aacute;lety.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Z&amp;aacute;běr struny až &lt;strong&gt;415 mm&lt;/strong&gt;: &lt;/strong&gt;Velk&amp;yacute; pracovn&amp;iacute; z&amp;aacute;běr umožňuje rychlej&amp;scaron;&amp;iacute; &amp;uacute;držbu rozlehlej&amp;scaron;&amp;iacute;ch travnat&amp;yacute;ch ploch a efektivn&amp;iacute; vyž&amp;iacute;n&amp;aacute;n&amp;iacute; kolem plotů, stromů a dal&amp;scaron;&amp;iacute;ch přek&amp;aacute;žek.&lt;/p&gt;
@@ -25919,7 +26123,7 @@
 &lt;p&gt;Procraft T5600 je vhodn&amp;yacute; pro sečen&amp;iacute; vysok&amp;eacute; a hust&amp;eacute; tr&amp;aacute;vy, &amp;uacute;držbu zahrad a sadů, či&amp;scaron;těn&amp;iacute; zanedban&amp;yacute;ch pozemků, sečen&amp;iacute; kolem stromů a plotů i odstraňov&amp;aacute;n&amp;iacute; n&amp;aacute;letov&amp;yacute;ch dřevin do průměru přibližně &lt;strong&gt;1,5 cm&lt;/strong&gt;. D&amp;iacute;ky několika řezn&amp;yacute;m n&amp;aacute;strojům lze křovinořez přizpůsobit od běžn&amp;eacute;ho vyž&amp;iacute;n&amp;aacute;n&amp;iacute; až po n&amp;aacute;ročněj&amp;scaron;&amp;iacute; či&amp;scaron;těn&amp;iacute; porostu.&lt;/p&gt;
 &lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
 &lt;p&gt;Benz&amp;iacute;nov&amp;yacute; křovinořez Procraft T5600&lt;br&gt;Strunov&amp;aacute; hlava&lt;br&gt;3zub&amp;yacute; kovov&amp;yacute; nůž&lt;br&gt;2&amp;times; pilov&amp;yacute; kotouč&lt;br&gt;Ochrann&amp;yacute; kryt&lt;br&gt;Dvouramenn&amp;yacute; popruh s ochrann&amp;yacute;m &amp;scaron;t&amp;iacute;tem&lt;br&gt;Sada mont&amp;aacute;žn&amp;iacute;ch kl&amp;iacute;čů&lt;br&gt;N&amp;aacute;doba na př&amp;iacute;slu&amp;scaron;enstv&amp;iacute;&lt;br&gt;N&amp;aacute;vod&lt;br&gt;Balen&amp;iacute; karton&lt;/p&gt;
-&lt;p&gt;Procraft T5600 kombinuje siln&amp;yacute; čtyřtaktn&amp;iacute; motor &lt;strong&gt;62 cm&lt;/strong&gt;&amp;sup3;, maxim&amp;aacute;ln&amp;iacute; ot&amp;aacute;čky 9 000 ot./min a několik typů řezn&amp;eacute;ho př&amp;iacute;slu&amp;scaron;enstv&amp;iacute;. Je tak vhodn&amp;yacute; nejen pro běžn&amp;eacute; sečen&amp;iacute; tr&amp;aacute;vy, ale tak&amp;eacute; pro n&amp;aacute;ročněj&amp;scaron;&amp;iacute; &amp;uacute;držbu přerostl&amp;yacute;ch ploch a likvidaci hust&amp;eacute;ho či dřevit&amp;eacute;ho porostu.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+&lt;p&gt;Procraft T5600 kombinuje siln&amp;yacute; čtyřtaktn&amp;iacute; motor &lt;strong&gt;38,9 cm&lt;/strong&gt;³, maxim&amp;aacute;ln&amp;iacute; ot&amp;aacute;čky 9 000 ot./min a několik typů řezn&amp;eacute;ho př&amp;iacute;slu&amp;scaron;enstv&amp;iacute;. Je tak vhodn&amp;yacute; nejen pro běžn&amp;eacute; sečen&amp;iacute; tr&amp;aacute;vy, ale tak&amp;eacute; pro n&amp;aacute;ročněj&amp;scaron;&amp;iacute; &amp;uacute;držbu přerostl&amp;yacute;ch ploch a likvidaci hust&amp;eacute;ho či dřevit&amp;eacute;ho porostu.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622484312</EAN>
     <SHORT_DESCRIPTION>4.taktní křovinořez. Součástí balení: strunová hlava, kovový kotouč na dřeviny, 3.zubý nůž, dvouramenný popruh a sada klíčů. Snadné a rychlé Easy start startování Objem motoru (cm3) 38,9 Průměr struny sečení (mm) 415</SHORT_DESCRIPTION>
@@ -38858,7 +39062,7 @@
 &lt;p&gt;&lt;strong&gt;Rychlost řetězu 15 m/s: &lt;/strong&gt;Poskytuje čist&amp;yacute; a rychl&amp;yacute; řez s hladk&amp;yacute;m povrchem, ide&amp;aacute;ln&amp;iacute; pro k&amp;aacute;cen&amp;iacute; i př&amp;iacute;pravu palivov&amp;eacute;ho dřeva.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Pozvoln&amp;yacute; rozběh (Soft Start): &lt;/strong&gt;Chr&amp;aacute;n&amp;iacute; motor i převody před n&amp;aacute;razov&amp;yacute;m zat&amp;iacute;žen&amp;iacute;m a prodlužuje životnost cel&amp;eacute; pily.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Automatick&amp;yacute; mazac&amp;iacute; syst&amp;eacute;m řetězu: &lt;/strong&gt;Nepřetržit&amp;eacute; a optim&amp;aacute;ln&amp;iacute; maz&amp;aacute;n&amp;iacute; snižuje třen&amp;iacute;, chr&amp;aacute;n&amp;iacute; li&amp;scaron;tu a prodlužuje životnost řetězu.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Rozměr řetězu: &lt;/strong&gt;roztec řetězu -&amp;nbsp;&lt;strong&gt;3,8'' 57 &lt;/strong&gt;čl&amp;aacute;nků,&amp;nbsp;&lt;strong&gt;1,3&lt;/strong&gt; mm - tlou&amp;scaron;ťka čl&amp;aacute;nku.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Rozměr řetězu: &lt;/strong&gt;rozteč řetězu -&amp;nbsp;&lt;strong&gt;3/8" 57 &lt;/strong&gt;čl&amp;aacute;nků,&amp;nbsp;&lt;strong&gt;1,3&lt;/strong&gt; mm - tlou&amp;scaron;ťka čl&amp;aacute;nku.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ochrana proti zpětn&amp;eacute;mu r&amp;aacute;zu a bezpečnostn&amp;iacute; brzda řetězu: &lt;/strong&gt;Okamžitě zastav&amp;iacute; řetěz při nečekan&amp;eacute;m zpětn&amp;eacute;m r&amp;aacute;zu, č&amp;iacute;mž v&amp;yacute;razně zvy&amp;scaron;uje bezpečnost obsluhy.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Vod&amp;iacute;c&amp;iacute; li&amp;scaron;ta &lt;strong&gt;406 mm&lt;/strong&gt;: &lt;/strong&gt;Dostatečně dlouh&amp;aacute; pro řez&amp;aacute;n&amp;iacute; silněj&amp;scaron;&amp;iacute;ch kmenů a větv&amp;iacute;, vhodn&amp;aacute; i pro n&amp;aacute;ročněj&amp;scaron;&amp;iacute; pr&amp;aacute;ce.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ergonomick&amp;aacute; konstrukce s hmotnost&amp;iacute; &lt;strong&gt;4,7 kg&lt;/strong&gt;: &lt;/strong&gt;Dobře vyv&amp;aacute;žen&amp;aacute; pila, kter&amp;aacute; zaji&amp;scaron;ťuje snadnou manipulaci a snižuje &amp;uacute;navu při dlouhodob&amp;eacute;m použ&amp;iacute;v&amp;aacute;n&amp;iacute;.&lt;/p&gt;
@@ -56269,8 +56473,8 @@
       <HEIGHT>23</HEIGHT>
       <WEIGHT>1.35</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Aku fukar Procraft PB24 (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/o9BIGxs4uzn3pogfrrouweQxxD0nUuYUi8UcnlSc.jpg</IMAGE>
       <IMAGE description="Aku fukar Procraft PB24 (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/C4on3IsSS1CLXWiOdDShbRqUTUOuxK38rLe9eE08.jpg</IMAGE>
@@ -72396,7 +72600,7 @@
     <CODE>MR-9</CODE>
     <NAME>Strunová hlava (plastový spodek) PROCRAFT MR-9</NAME>
     <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Strunov&amp;aacute; hlava (plastov&amp;yacute; spodek) PROCRAFT MR-9&lt;/h3&gt;
-&lt;p&gt;Poloautomatick&amp;aacute; strunov&amp;aacute; hlava PROCRAFT MR-9 je určena pro pohodln&amp;eacute; sek&amp;aacute;n&amp;iacute; tr&amp;aacute;vy a plevele pomoc&amp;iacute; křovinořezu. D&amp;iacute;ky syst&amp;eacute;mu &amp;bdquo;Tap &amp;amp; Go&amp;ldquo; se struna uvolňuje&lt;br&gt;&lt;strong&gt;automaticky&lt;/strong&gt; pouh&amp;yacute;m &lt;strong&gt;ťuknut&amp;iacute;m&lt;/strong&gt; o zem. Odoln&amp;yacute; kovov&amp;yacute; spodek zaji&amp;scaron;ťuje del&amp;scaron;&amp;iacute; životnost při kontaktu s tvrd&amp;yacute;mi povrchy.&lt;/p&gt;
+&lt;p&gt;Poloautomatick&amp;aacute; strunov&amp;aacute; hlava PROCRAFT MR-9 je určena pro pohodln&amp;eacute; sek&amp;aacute;n&amp;iacute; tr&amp;aacute;vy a plevele pomoc&amp;iacute; křovinořezu. D&amp;iacute;ky syst&amp;eacute;mu &amp;bdquo;Tap &amp;amp; Go&amp;ldquo; se struna uvolňuje&lt;br&gt;&lt;strong&gt;automaticky&lt;/strong&gt; pouh&amp;yacute;m &lt;strong&gt;ťuknut&amp;iacute;m&lt;/strong&gt; o zem.&lt;/p&gt;
 &lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;Poloautomatick&amp;yacute; syst&amp;eacute;m &amp;bdquo;Tap &amp;amp; Go&amp;ldquo;&lt;/strong&gt;:&amp;nbsp;Struna se uvoln&amp;iacute; ťuknut&amp;iacute;m o zem &amp;ndash; pohodln&amp;eacute; doplněn&amp;iacute; za chodu&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Průměr struny: &lt;strong&gt;2,4 mm&lt;/strong&gt;&lt;/strong&gt; -&amp;nbsp;Vhodn&amp;aacute; pro běžn&amp;eacute; i silněj&amp;scaron;&amp;iacute; porosty&lt;/p&gt;
@@ -72411,7 +72615,7 @@
 &lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
 &lt;p&gt;Strunov&amp;aacute; hlava PROCRAFT MR-9&lt;/p&gt;
 &lt;p&gt;Nainstalovan&amp;aacute; struna &lt;strong&gt;2,4 mm&lt;/strong&gt; &amp;times; 2,5 m&lt;/p&gt;
-&lt;p&gt;Strunov&amp;aacute; hlava &lt;strong&gt;PROCRAFT MR-9&lt;/strong&gt; je ide&amp;aacute;ln&amp;iacute; volbou pro každ&amp;eacute;ho, kdo chce kombinaci jednoduch&amp;eacute; obsluhy, odoln&amp;eacute; konstrukce a maxim&amp;aacute;ln&amp;iacute; kompatibility se strunami. D&amp;iacute;ky poloautomatick&amp;eacute;mu syst&amp;eacute;mu a kovov&amp;eacute;mu spodku se skvěle hod&amp;iacute; i do n&amp;aacute;ročněj&amp;scaron;&amp;iacute;ch podm&amp;iacute;nek.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+&lt;p&gt;Strunov&amp;aacute; hlava &lt;strong&gt;PROCRAFT MR-9&lt;/strong&gt; je ide&amp;aacute;ln&amp;iacute; volbou pro každ&amp;eacute;ho, kdo chce kombinaci jednoduch&amp;eacute; obsluhy, odoln&amp;eacute; konstrukce a maxim&amp;aacute;ln&amp;iacute; kompatibility se strunami.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694792631</EAN>
     <SHORT_DESCRIPTION>Strunová hlava (plastový spodek) PROCRAFT MR-9, průměr struny 2,4 mm, délka struny 2,5 m. Vhodná pro většinu křovinořezů na trhu s závitem M10 x 1,25.</SHORT_DESCRIPTION>
@@ -72555,7 +72759,7 @@
     <DESCRIPTION>&lt;p&gt;&lt;h3&gt;M&amp;iacute;chačka na beton 140L Procraft PCM140&lt;/h3&gt;
 &lt;p&gt;M&amp;iacute;chačky na beton Procraft PCM140 jsou určeny k m&amp;iacute;ch&amp;aacute;n&amp;iacute; pr&amp;aacute;&amp;scaron;kov&amp;yacute;ch a tekut&amp;yacute;ch stavebn&amp;iacute;ch materi&amp;aacute;lů jako beton, malta, lepidla, fas&amp;aacute;d ad. Siln&amp;yacute; motor zaruč&amp;iacute; dostatečn&amp;yacute; v&amp;yacute;kon a dlouhodobou bezporuchovou pr&amp;aacute;ci. Kvalitn&amp;iacute; masivn&amp;iacute; konstrukce a buben uložen&amp;yacute; na dvou ložisk&amp;aacute;ch zvy&amp;scaron;uj&amp;iacute; odolnost. Tepeln&amp;aacute; pojistka chr&amp;aacute;n&amp;iacute; motor proti přehř&amp;aacute;t&amp;iacute; a přet&amp;iacute;žen&amp;iacute;. M&amp;iacute;chačka je vybavena kvalitn&amp;iacute;mi pryžov&amp;yacute;mi koly pro snadn&amp;yacute; transport. Balen&amp;iacute; karton.&lt;/p&gt;
 &lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Objem bubnu 145 litrů:&lt;/strong&gt;&amp;nbsp;ide&amp;aacute;ln&amp;iacute; pro př&amp;iacute;pravu betonu, malty, om&amp;iacute;tek nebo stavebn&amp;iacute;ch směs&amp;iacute; v men&amp;scaron;&amp;iacute;ch a středn&amp;iacute;ch objemech.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Objem bubnu 140 litrů:&lt;/strong&gt;&amp;nbsp;ide&amp;aacute;ln&amp;iacute; pro př&amp;iacute;pravu betonu, malty, om&amp;iacute;tek nebo stavebn&amp;iacute;ch směs&amp;iacute; v men&amp;scaron;&amp;iacute;ch a středn&amp;iacute;ch objemech.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;V&amp;yacute;konn&amp;yacute; motor &lt;strong&gt;650 W&lt;/strong&gt;:&lt;/strong&gt; zaji&amp;scaron;ťuje stabiln&amp;iacute; a efektivn&amp;iacute; m&amp;iacute;ch&amp;aacute;n&amp;iacute; i hust&amp;scaron;&amp;iacute;ch směs&amp;iacute;.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Buben uložen&amp;yacute; na ložisk&amp;aacute;ch:&lt;/strong&gt;&amp;nbsp;snižuje třen&amp;iacute;, prodlužuje životnost a zaji&amp;scaron;ťuje plynul&amp;yacute; chod.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Materi&amp;aacute;l bubnu z litiny:&lt;/strong&gt;&amp;nbsp;odoln&amp;yacute; proti opotřeben&amp;iacute; a zaručuje dlouhou životnost zař&amp;iacute;zen&amp;iacute;.&lt;/p&gt;
@@ -74200,7 +74404,7 @@
   <SHOPITEM>
     <CODE>PLM410</CODE>
     <NAME>Benzínová sekačka Procraft PLM410</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benzínová sekačka Procraft PLM410&lt;/h3&gt;&lt;p&gt;Benzínová sekačka Procraft PLM410 nabízí vynikající výkon a efektivitu pro sečení travnatých ploch. Díky výkonnému čtyřtaktnímu motoru o objemu 79,7 ccm a výkonu &lt;strong&gt;1600 W&lt;/strong&gt; se rychle a snadno vypořádá i s hustým porostem. Kombinace výkonného motoru, samohybného systému a odolné konstrukce z ní činí spolehlivého partnera pro pravidelnou údržbu zahrady.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;S šířkou záběru 410 mm a nastavitelnou výškou sekání od 25 do 70 mm umožňuje přizpůsobení sečení aktuálním potřebám vaší zahrady.&lt;/p&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Čtyřtaktní benzínový motor: &lt;/strong&gt;Jednoválcový vzduchem chlazený motor o výkonu &lt;strong&gt;1600 W&lt;/strong&gt; a objemu &lt;strong&gt;79,7 cm³&lt;/strong&gt; zajišťuje spolehlivý chod při &lt;strong&gt;2800 ot./min&lt;/strong&gt; a dostatečný výkon pro běžnou údržbu zahrady.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Šířka sečení 41 cm: &lt;/strong&gt;Optimální pracovní záběr pro efektivní sečení menších a středně velkých ploch.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Nastavitelná výška sečení (7 poloh): &lt;/strong&gt;Rozsah 25–70 mm umožňuje přizpůsobit výšku střihu aktuálním podmínkám trávníku.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ocelová paluba: &lt;/strong&gt;Pevná a odolná konstrukce zvyšuje životnost stroje a odolnost vůči mechanickému opotřebení.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sběrný koš 40 litrů: &lt;/strong&gt;Dostatečný objem koše umožňuje plynulou práci bez častého vysypávání.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Lehká a dobře ovladatelná konstrukce: &lt;/strong&gt;Hmotnost &lt;strong&gt;18 kg&lt;/strong&gt; usnadňuje manipulaci a práci i méně zkušeným uživatelům.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Manuální startování: &lt;/strong&gt;Jednoduchý a osvědčený systém startu bez složité elektroniky.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Nízká hlučnost a stabilní vibrace: &lt;/strong&gt;Hladina akustického tlaku 87 dB(A) a vyvážené vibrace 5,28 m/s² zajišťují komfortnější provoz.&lt;/p&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;p&gt;Benzínová sekačka PLM410 je ideální pro:&lt;/p&gt;&lt;p&gt;Údržbu větších zahrad a pozemků&lt;/p&gt;&lt;p&gt;Sečení husté nebo vyšší trávy&lt;/p&gt;&lt;p&gt;Práci na rovinatém i mírně svažitém terénu&lt;/p&gt;&lt;p&gt;Pravidelnou péči o rozsáhlejší travnaté plochy&lt;/p&gt;&lt;p&gt;Díky samohybnému pohonu a širokému záběru výrazně snižuje fyzickou námahu a urychluje práci.&lt;/p&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;p&gt;Benzínová sekačka Procraft PLM410&lt;/p&gt;&lt;p&gt;Žací nůž&lt;/p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0)&lt;/li&gt;&lt;li&gt;background-color: rgb(255, 255, 255)&lt;/li&gt;&lt;li&gt;"&gt;Sběrný koš 40l&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Montážní klíč&lt;/p&gt;&lt;p&gt;2x Žací nůž (1xvestavěný + 1xnáhradní)&lt;/p&gt;&lt;p&gt;Trychtýř&lt;/p&gt;&lt;p&gt;Návod&lt;/p&gt;&lt;p&gt;Balení karton&lt;/p&gt;&lt;p&gt;Procraft PLM410 je silná a robustní benzínová sekačka určená pro uživatele, kteří požadují vyšší výkon, komfort obsluhy a rychlé sečení větších ploch&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benzínová sekačka Procraft PLM410&lt;/h3&gt;&lt;p&gt;Benzínová sekačka Procraft PLM410 nabízí vynikající výkon a efektivitu pro sečení travnatých ploch. Díky výkonnému čtyřtaktnímu motoru o objemu 79,7 ccm a výkonu &lt;strong&gt;1600 W&lt;/strong&gt; se rychle a snadno vypořádá i s hustým porostem. Kombinace výkonného motoru a odolné konstrukce z ní činí spolehlivého partnera pro pravidelnou údržbu zahrady.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;S šířkou záběru 410 mm a nastavitelnou výškou sekání od 25 do 70 mm umožňuje přizpůsobení sečení aktuálním potřebám vaší zahrady.&lt;/p&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Čtyřtaktní benzínový motor: &lt;/strong&gt;Jednoválcový vzduchem chlazený motor o výkonu &lt;strong&gt;1600 W&lt;/strong&gt; a objemu &lt;strong&gt;79,7 cm³&lt;/strong&gt; zajišťuje spolehlivý chod při &lt;strong&gt;2800 ot./min&lt;/strong&gt; a dostatečný výkon pro běžnou údržbu zahrady.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Šířka sečení 41 cm: &lt;/strong&gt;Optimální pracovní záběr pro efektivní sečení menších a středně velkých ploch.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Nastavitelná výška sečení (7 poloh): &lt;/strong&gt;Rozsah 25–70 mm umožňuje přizpůsobit výšku střihu aktuálním podmínkám trávníku.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Ocelová paluba: &lt;/strong&gt;Pevná a odolná konstrukce zvyšuje životnost stroje a odolnost vůči mechanickému opotřebení.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sběrný koš 40 litrů: &lt;/strong&gt;Dostatečný objem koše umožňuje plynulou práci bez častého vysypávání.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Lehká a dobře ovladatelná konstrukce: &lt;/strong&gt;Hmotnost &lt;strong&gt;18 kg&lt;/strong&gt; usnadňuje manipulaci a práci i méně zkušeným uživatelům.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Manuální startování: &lt;/strong&gt;Jednoduchý a osvědčený systém startu bez složité elektroniky.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Nízká hlučnost a stabilní vibrace: &lt;/strong&gt;Hladina akustického tlaku 87 dB(A) a vyvážené vibrace 5,28 m/s² zajišťují komfortnější provoz.&lt;/p&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;p&gt;Benzínová sekačka PLM410 je ideální pro:&lt;/p&gt;&lt;p&gt;Údržbu větších zahrad a pozemků&lt;/p&gt;&lt;p&gt;Sečení husté nebo vyšší trávy&lt;/p&gt;&lt;p&gt;Práci na rovinatém i mírně svažitém terénu&lt;/p&gt;&lt;p&gt;Pravidelnou péči o rozsáhlejší travnaté plochy&lt;/p&gt;&lt;p&gt;Díky širokému záběru urychluje práci.&lt;/p&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;p&gt;Benzínová sekačka Procraft PLM410&lt;/p&gt;&lt;p&gt;Žací nůž&lt;/p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0)&lt;/li&gt;&lt;li&gt;background-color: rgb(255, 255, 255)&lt;/li&gt;&lt;li&gt;"&gt;Sběrný koš 40l&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Montážní klíč&lt;/p&gt;&lt;p&gt;2x Žací nůž (1xvestavěný + 1xnáhradní)&lt;/p&gt;&lt;p&gt;Trychtýř&lt;/p&gt;&lt;p&gt;Návod&lt;/p&gt;&lt;p&gt;Balení karton&lt;/p&gt;&lt;p&gt;Procraft PLM410 je silná a robustní benzínová sekačka určená pro uživatele, kteří požadují vyšší výkon, komfort obsluhy a rychlé sečení větších ploch&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6978880182939</EAN>
     <SHORT_DESCRIPTION>Benzínová sekačka Procraft PLM410 s motorem 79,7 ccm a výkonem 1600 W efektivně seká trávu na plochách. Šířka záběru 410 mm, výška sekání 25-70 mm, objem koše 40 l a 2800 ot./min zajistí rychlé a pohodlné sečení. Ideální pro náročné zahrady.</SHORT_DESCRIPTION>
