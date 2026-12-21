@@ -935,6 +935,7 @@
   <SHOPITEM>
     <CODE>VL10</CODE>
     <NAME>Vodící lišta Procraft 10 cm</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Vodicí lišta o délce &lt;strong&gt;10 cm&lt;/strong&gt; pro aku ruční pilky Procraft PKA16 a PKA24. Hodí se jako náhrada opotřebované lišty nebo jako rezervní kus.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934259377</EAN>
     <SHORT_DESCRIPTION>Vodící lišta Procraft 10 cm pro pily PKA16, PKA24,</SHORT_DESCRIPTION>
@@ -2123,7 +2124,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Typ sklíčidla</NAME>
-        <VALUE>na klíč</VALUE>
+        <VALUE>rychloupínací</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Režimy</NAME>
@@ -3013,7 +3014,7 @@
   <SHOPITEM>
     <CODE>PE2150</CODE>
     <NAME>Elektrický hoblík Procraft PE2150 (PE1300)</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(119, 119, 119);"&gt;Elektrický hoblík Procraft PE2150 je určen k hoblování, drážkování a srážení dřeva. Vysokou výkonnost práce umožňuje hoblovací nože s šířkou &lt;strong&gt;110 mm&lt;/strong&gt; a silný motor s výkonem &lt;strong&gt;1300 W&lt;/strong&gt; a vysokých otáček až 16500. Regulace brusné hloubky v rozsahu 0-&lt;strong&gt;3 mm&lt;/strong&gt; umožňuje nastavení optimálních parametrů při práci s různými materiály. Možnost broušení nožů snižuje náklady na údržbu. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je stojan pro hoblík, vak na hobliny a klíč&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(119, 119, 119);"&gt;Elektrický hoblík Procraft PE2150 je určen k hoblování, drážkování a srážení dřeva. Vysokou výkonnost práce umožňuje hoblovací nože s šířkou &lt;strong&gt;110 mm&lt;/strong&gt; a silný motor s výkonem &lt;strong&gt;1300 W&lt;/strong&gt; a vysokých otáček až 16500. Regulace hloubky úběru v rozsahu 0-&lt;strong&gt;3 mm&lt;/strong&gt; umožňuje nastavení optimálních parametrů při práci s různými materiály. Možnost broušení nožů snižuje náklady na údržbu. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je stojan pro hoblík, vak na hobliny a klíč&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622482660</EAN>
     <SHORT_DESCRIPTION>Součástí balení: stojan pro hoblík, vak na hobliny a klíč Odnímatelná základna Příkon (W) 1300 Otáčky (min.-1) 16500 Maximální brusná šířka (mm) 110 Maximální brusná hloubka (mm) 3,5 Hloubka polodrážky (mm) 0-14 Hmotnost (kg) 6,7</SHORT_DESCRIPTION>
@@ -4271,7 +4272,7 @@
   <SHOPITEM>
     <CODE>TS120-406</CODE>
     <NAME>Rámová lupínková pila Procraft TS120-406</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;Rámová lupínková pila Procraft TS120-406 je určena pro jemnou mechanickou práci, výrobu hraček, modeláře. Vestavená univerzální ruční brusky umožnuje broušení, odhrotování, frézování, gravírování.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;S regulací chodu pilového plátku umožňuje nastavení optimálních parametrů při práci s různými materiály. Vybavená lampou pro osvětlení pracovního prostoru. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je montážní klíče&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;Rámová lupínková pila Procraft TS120-406 je určena pro jemnou mechanickou práci, výrobu hraček, modeláře. Vestavěná univerzální ruční bruska umožňuje broušení, odhrotování, frézování, gravírování.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;S regulací chodu pilového plátku umožňuje nastavení optimálních parametrů při práci s různými materiály. Vybavená lampou pro osvětlení pracovního prostoru. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky jsou montážní klíče&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6976174163985</EAN>
     <SHORT_DESCRIPTION>Rámová lupínková pila Procraft TS120-406</SHORT_DESCRIPTION>
@@ -6440,8 +6441,8 @@
       <HEIGHT>35</HEIGHT>
       <WEIGHT>8.6</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Samonavíjecí buben s hadicí na stlačený vzduch Procraft HK20">https://media.procraft.cz/goods/images/g8bWyD4LELkCF8tJ4RQOguxSKvGTkAiAy1dO9Mhb.jpg</IMAGE>
       <IMAGE description="Samonavíjecí buben s hadicí na stlačený vzduch Procraft HK20 2">https://media.procraft.cz/goods/images/B0AlvxKayJ6EA8i6eXTohs3aMiWBMxe8z3nTrgoo.jpg</IMAGE>
@@ -10230,20 +10231,23 @@
   <SHOPITEM>
     <CODE>PSB21-BB</CODE>
     <NAME>Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky)</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky)&lt;/h3&gt;
-&lt;p&gt;Aku sněhová fréza Procraft PSB21bb je lehká ruční fréza na sníh pro úklid chodníků, příjezdových cest, teras a dvorků u domu. Bezuhlíkový motor &lt;strong&gt;20 V&lt;/strong&gt; roztáčí rotor na 2400 ot./min, fréza bere pruh široký &lt;strong&gt;30 cm&lt;/strong&gt;, poradí si se sněhem do výšky &lt;strong&gt;20 cm&lt;/strong&gt; a odhodí ho až na 6 m. Pracuje bez kabelu a benzínu s baterií z platformy Procraft &lt;strong&gt;20 V&lt;/strong&gt;. Bez baterie a nabíječky.&lt;/p&gt;
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky)&lt;/h3&gt;
+&lt;p&gt;Aku sněhová fréza Procraft PSB21bb je lehká ruční fréza na sníh pro úklid chodníků, příjezdových cest, teras a dvorků u domu. Bezuhlíkový motor &lt;strong&gt;20 V&lt;/strong&gt; roztáčí rotor na 2400 ot./min, fréza bere pruh široký &lt;strong&gt;30 cm&lt;/strong&gt;, poradí si se sněhem do výšky &lt;strong&gt;20 cm&lt;/strong&gt; a odhodí ho až na 6 m. Skládá se ze tří dílů, takže ji můžete zkrátit i pro člověka menší postavy. Pracuje bez kabelu a benzínu s baterií z platformy Procraft &lt;strong&gt;20 V&lt;/strong&gt;. Bez baterie a nabíječky.&lt;/p&gt;
 &lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Bezuhlíkový motor (Brushless):&lt;/strong&gt; Moderní bezuhlíkový motor nabízí vyšší účinnost, delší životnost a stabilní výkon i při dlouhodobém zatížení. Oproti klasickým motorům se &lt;strong&gt;méně zahřívá, nevyžaduje výměnu uhlíků&lt;/strong&gt; a prodlužuje dobu práce na jedno nabití.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bezuhlíkový motor (Brushless):&lt;/strong&gt; Bezuhlíkový motor má vyšší účinnost a delší životnost a drží stabilní výkon i při dlouhodobém zatížení. Oproti klasickým motorům se &lt;strong&gt;méně zahřívá, nevyžaduje výměnu uhlíků&lt;/strong&gt; a prodlužuje dobu práce na jedno nabití.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Záběr &lt;strong&gt;30 cm&lt;/strong&gt; a sníh do výšky &lt;strong&gt;20 cm&lt;/strong&gt;:&lt;/strong&gt; Fréza najednou uklidí pruh široký &lt;strong&gt;30 cm&lt;/strong&gt; a zvládne vrstvu sněhu vysokou až &lt;strong&gt;20 cm&lt;/strong&gt;. Je určená na &lt;strong&gt;čerstvý, sypký sníh&lt;/strong&gt;, který odklidíte dřív, než se nahromadí.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Odhoz sněhu až 6 m:&lt;/strong&gt; Rotor má &lt;strong&gt;2400 ot./min&lt;/strong&gt; bez zatížení a sníh odhodí až do vzdálenosti 6 m.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nastavitelný směr odhozu -35° až 35°:&lt;/strong&gt; Otočným kolečkem na krytu natočíte vodicí lamely a sníh pošlete doleva, rovně nebo doprava, v rozsahu &lt;strong&gt;-35° až 35°&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nastavitelná přídavná rukojeť:&lt;/strong&gt; Přední rukojeť na tyči povolíte kolečkem, natočíte ji do pohodlné polohy a znovu dotáhnete. Frézu tak při práci držíte oběma rukama.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Pojistka proti náhodnému spuštění:&lt;/strong&gt; Fréza se rozběhne až po stisknutí bezpečnostního tlačítka na boku rukojeti a spínače. Po uvolnění spínače &lt;strong&gt;se rotor zastaví&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nastavitelný směr odhozu -35° až 35°:&lt;/strong&gt; Žlutým kolečkem na krytu natočíte tři vodicí lamely a určíte, na kterou stranu fréza sníh vyhazuje: &lt;strong&gt;doleva nebo doprava&lt;/strong&gt;. Směr měňte jen při vypnuté fréze.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tři díly a kratší délka pro menší postavu:&lt;/strong&gt; Fréza se skládá z horního dílu s rukojetí, střední trubky a spodního dílu s rotorem. Když střední trubku vynecháte, &lt;strong&gt;fréza je kratší&lt;/strong&gt; a pohodlně s ní pracuje i člověk menší postavy.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pogumovaná rukojeť:&lt;/strong&gt; Hlavní rukojeť má v místě úchopu &lt;strong&gt;pogumovaný povrch&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bezpečnostní tlačítko z obou stran:&lt;/strong&gt; Tlačítko je na levé i pravé straně rukojeti, takže s frézou bez námahy pracují &lt;strong&gt;praváci i leváci&lt;/strong&gt;. Fréza se rozběhne až po stisknutí tlačítka a spouště, po uvolnění spouště se rotor zastaví.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nastavitelná přídavná rukojeť:&lt;/strong&gt; Rukojeť na trubce povolíte kolečkem, &lt;strong&gt;nastavíte její výšku a sklon&lt;/strong&gt; a znovu dotáhnete. Frézu tak při práci držíte oběma rukama.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Nízká hmotnost &lt;strong&gt;4,15 kg&lt;/strong&gt; bez baterie:&lt;/strong&gt; S baterií &lt;strong&gt;4 Ah&lt;/strong&gt; fréza váží &lt;strong&gt;4,8 kg&lt;/strong&gt;. Je lehká a snadno přenosná, takže s ní &lt;strong&gt;projedete i úzká místa a kolem překážek&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Platforma Procraft &lt;strong&gt;20 V&lt;/strong&gt;:&lt;/strong&gt; Frézu napájí jedna baterie Procraft &lt;strong&gt;20 V&lt;/strong&gt;. Pracuje s bateriemi 2, 4 i &lt;strong&gt;8 Ah&lt;/strong&gt;. Kombinace záběru &lt;strong&gt;30 cm&lt;/strong&gt;, odhozu až 6 m, nastavitelného směru odhozu a hmotnosti &lt;strong&gt;4,15 kg&lt;/strong&gt; z ní dělá lehkou aku frézu na sníh pro běžné zimní dny. Díky verzi bez akumulátoru zaplatíte jen za samotný stroj, baterie ze systému Procraft &lt;strong&gt;20 V&lt;/strong&gt; využijete napříč celým nářadím.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Stejné baterie využijete i v dalším aku nářadí Procraft 20 V.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Úklid chodníků a příjezdových cest u domu&lt;br&gt;Terasy, dvorky a vstupy do domu&lt;br&gt;Čerstvý sypký sníh do výšky 20 cm&lt;br&gt;Vstupy do provozoven a bytových domů&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku sněhová fréza Procraft PSB21 (horní a spodní díl)&lt;br&gt;Přídavná rukojeť s kolečkem a šroubem&lt;br&gt;Spojovací šroub s kolečkem&lt;br&gt;Návod&lt;br&gt;Balení karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Baterie a nabíječka nejsou součástí balení.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Procraft PSB21bb je praktickou volbou pro majitele domů a chalup, kteří chtějí rychle uklidit sníh z chodníku nebo příjezdové cesty bez kabelu a benzínu&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+&lt;p&gt;&lt;strong&gt;Platforma Procraft &lt;strong&gt;20 V&lt;/strong&gt;:&lt;/strong&gt; Frézu napájí jedna baterie Procraft &lt;strong&gt;20 V&lt;/strong&gt;. Pracuje s bateriemi 2, 4 i &lt;strong&gt;8 Ah&lt;/strong&gt;. Stejné baterie využijete i v dalším aku nářadí Procraft &lt;strong&gt;20 V&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Který model vybrat?&lt;/strong&gt; Pokud potřebujete uklízet širší plochy, podívejte se na model &lt;a href="https://procraft.cz/products/aku-snehova-freza-procraft-psb22bb-bez-baterie-a-nabijecky-psb22-bb"&gt;PSB22bb&lt;/a&gt; na kolech se záběrem &lt;strong&gt;50 cm&lt;/strong&gt;. Díky dvěma pracovním délkám, přídavné rukojeti a bezpečnostnímu tlačítku z obou stran s ní pracuje vyšší i menší člověk, pravák i levák. Díky verzi bez akumulátoru zaplatíte jen za samotný stroj, baterie ze systému Procraft &lt;strong&gt;20 V&lt;/strong&gt; využijete napříč celým nářadím.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Pokud ještě nemáte baterii Procraft 20 V, podívejte se na sadu &lt;a href="https://procraft.cz/products/sada-aku-snehova-freza-procraft-psb21-s-baterii-20-v-4-ah-a-nabijeckou-spsb21"&gt;SPSB21&lt;/a&gt; s baterií 4 Ah a nabíječkou.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Úklid chodníků a příjezdových cest u domu&lt;br&gt;Terasy, dvorky a vstupy do domu&lt;br&gt;Čerstvý sypký sníh do výšky 20 cm&lt;br&gt;Vstupy do provozoven a bytových domů&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Horní díl aku sněhové frézy Procraft PSB21 s rukojetí&lt;br&gt;Střední trubka&lt;br&gt;Spodní díl s rotorem&lt;br&gt;Přídavná rukojeť s kolečkem&lt;br&gt;Návod&lt;br&gt;Balení karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Baterie a nabíječka nejsou součástí balení.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Procraft PSB21bb je praktickou volbou pro majitele domů a chalup, kteří chtějí uklidit sníh z chodníku nebo příjezdové cesty bez kabelu a benzínu&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6980200418208</EAN>
-    <SHORT_DESCRIPTION>Bezuhlíkový motor 20 V, 2400 ot./min, záběr 30 cm, sníh do 20 cm, odhoz až 6 m, směr odhozu -35° až 35°, nastavitelná přídavná rukojeť, pojistka spínače, hmotnost 4,15 kg. V balení přídavná rukojeť a návod. Bez baterie a nabíječky.</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Bezuhlíkový motor 20 V, 2400 ot./min, záběr 30 cm, sníh do 20 cm, odhoz až 6 m, směr odhozu -35° až 35°, 3 díly, délku lze zkrátit, pogumovaná rukojeť, nastavitelná přídavná rukojeť, hmotnost 4,15 kg. Pro baterie Procraft 20 V. Bez baterie a nabíječky.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>1810</PRICE>
     <STANDARD_PRICE>1810</STANDARD_PRICE>
@@ -10255,9 +10259,15 @@
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/OTg1uxVwixoBlknHayHMfi7F9oiiVAuWbymG6PbJ.jpg</IMAGE>
-      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/FqPh2fweJAEZIzovllHsphy1DrHtFxzWLqHabVsy.jpg</IMAGE>
-      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 3">https://media.procraft.cz/goods/images/0BS8du3cvuZ0wWXmgIOANzkMPhpzYY07cYv94JMK.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/0BS8du3cvuZ0wWXmgIOANzkMPhpzYY07cYv94JMK.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/vsQHeKw87Lba4iEIbx1WixpKYd0SvZKMDsaNytsv.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 3">https://media.procraft.cz/goods/images/Izrnh2EK51fZXR631TYXlfNmdQ2VFQaUfhe8Ipht.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 4">https://media.procraft.cz/goods/images/GtWOqXhUomuPivmE2MfhmozOcGMOAVtYEcPAAVfm.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 5">https://media.procraft.cz/goods/images/uW5rqK3takYXXNQsVc1x38EVbTqWZWD0bKpZcS2y.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 6">https://media.procraft.cz/goods/images/gbIBTBOcmJHOWsCZQQzY0SpKjO0deknsFtXBItJ4.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 7">https://media.procraft.cz/goods/images/p4RgJXlwtPxd3HRzbUDET4mKsE2kXEhUTsCpxX7J.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 8">https://media.procraft.cz/goods/images/cjH1KsjtRpjgB72CXezBTZXIpDBrdbm9sqz9UIIZ.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB21bb (bez baterie a nabíječky) 9">https://media.procraft.cz/goods/images/vHCYGmKzWht4i0BHJjN2Yxl4ltRv6GWdUUlq7RIm.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -10326,7 +10336,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Obsah balení</NAME>
-        <VALUE>Aku sněhová fréza (horní a spodní díl), přídavná rukojeť, spojovací šroub s kolečkem, návod</VALUE>
+        <VALUE>Aku sněhová fréza (horní díl s rukojetí, střední trubka, spodní díl s rotorem), přídavná rukojeť, návod</VALUE>
       </INFORMATION_PARAMETER>
     </INFORMATION_PARAMETERS>
     <VISIBILITY>visible</VISIBILITY>
@@ -12851,20 +12861,22 @@
     <CODE>PSB22-BB</CODE>
     <NAME>Aku sněhová fréza Procraft PSB22bb (bez baterie a nabíječky)</NAME>
     <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Aku sněhová fréza Procraft PSB22bb (bez baterie a nabíječky)&lt;/h3&gt;
-&lt;p&gt;Aku sněhová fréza Procraft PSB22bb je aku fréza na sníh s koly a rukojetí, kterou před sebou tlačíte jako sekačku. Bere pruh široký &lt;strong&gt;50 cm&lt;/strong&gt;, poradí si se sněhem do výšky &lt;strong&gt;25 cm&lt;/strong&gt; a odhodí ho až na 7 m. Komín otočíte klikou o 180°, vpředu svítí LED světlo a bezuhlíkový motor napájejí dvě baterie Procraft &lt;strong&gt;20 V&lt;/strong&gt;. Bez baterií a nabíječky.&lt;/p&gt;
+&lt;p&gt;Aku sněhová fréza Procraft PSB22bb je aku fréza na sníh s koly, kterou před sebou tlačíte jako sekačku. Bere pruh široký &lt;strong&gt;50 cm&lt;/strong&gt;, poradí si se sněhem do výšky &lt;strong&gt;25 cm&lt;/strong&gt; a odhodí ho až na 7 m. Komín otočíte klikou o 180°, výšku odhozu nastavíte stříškou, vpředu svítí dvě LED světla a bezuhlíkový motor napájejí dvě baterie Procraft &lt;strong&gt;20 V&lt;/strong&gt;. Bez baterií a nabíječky.&lt;/p&gt;
 &lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Bezuhlíkový motor (Brushless):&lt;/strong&gt; Moderní bezuhlíkový motor nabízí vyšší účinnost, delší životnost a stabilní výkon i při dlouhodobém zatížení. Oproti klasickým motorům se &lt;strong&gt;méně zahřívá, nevyžaduje výměnu uhlíků&lt;/strong&gt; a prodlužuje dobu práce na jedno nabití.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bezuhlíkový motor (Brushless):&lt;/strong&gt; Bezuhlíkový motor má vyšší účinnost a delší životnost a drží stabilní výkon i při dlouhodobém zatížení. Oproti klasickým motorům se &lt;strong&gt;méně zahřívá, nevyžaduje výměnu uhlíků&lt;/strong&gt; a prodlužuje dobu práce na jedno nabití.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Záběr &lt;strong&gt;50 cm&lt;/strong&gt; a sníh do výšky &lt;strong&gt;25 cm&lt;/strong&gt;:&lt;/strong&gt; Fréza najednou uklidí pruh široký &lt;strong&gt;50 cm&lt;/strong&gt; a zvládne vrstvu sněhu vysokou až &lt;strong&gt;25 cm&lt;/strong&gt;. Je určená na &lt;strong&gt;čerstvý sníh na rovných zpevněných plochách&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Odhoz až 7 m dopředu a 4,5 m do strany:&lt;/strong&gt; Šnek má &lt;strong&gt;1900 ot./min&lt;/strong&gt; bez zatížení. Sníh poletí dopředu až 7 m a do výšky 5 m, do strany až 4,5 m a do výšky 3 m.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Komín otočný o 180°:&lt;/strong&gt; Komín natočíte klikou u rukojeti v rozsahu &lt;strong&gt;180°&lt;/strong&gt;, doleva, dopředu nebo doprava. Stříšku na konci komínu po povolení kolečka nastavíte výš nebo níž a určíte tak, jak vysoko sníh poletí.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;LED světlo:&lt;/strong&gt; Světlo vpředu na krytu &lt;strong&gt;se rozsvítí se spuštěním frézy&lt;/strong&gt; a po uvolnění spínače zhasne.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Kola a rukojeť:&lt;/strong&gt; Fréza jezdí na dvou kolech a před sebou ji tlačíte za rukojeť.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Pojistka proti náhodnému spuštění:&lt;/strong&gt; Fréza se rozběhne až po stisknutí bezpečnostního tlačítka a přitažení třmenu spínače. Po uvolnění třmenu &lt;strong&gt;se šnek zastaví&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vyměnitelná stěrka:&lt;/strong&gt; Stěrka ve spodní části frézy stírá sníh až k povrchu. Když se opotřebuje, vyměníte ji po povolení tří šroubů.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Napájení 2x20 V:&lt;/strong&gt; Fréza pracuje se dvěma bateriemi Procraft &lt;strong&gt;20 V&lt;/strong&gt;, které se vkládají pod kryt na horní straně stroje. Kombinace záběru &lt;strong&gt;50 cm&lt;/strong&gt;, odhozu až 7 m, komínu otočného o 180° a LED světla z ní dělá aku sněhovou frézu pro pravidelný zimní úklid kolem domu. Díky verzi bez akumulátoru zaplatíte jen za samotný stroj, baterie ze systému Procraft &lt;strong&gt;20 V&lt;/strong&gt; využijete napříč celým nářadím.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Stejné baterie využijete i v dalším aku nářadí Procraft 20 V.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Úklid příjezdových cest a chodníků u domu&lt;br&gt;Dvory a větší rovné zpevněné plochy&lt;br&gt;Čerstvý sníh do výšky 25 cm&lt;br&gt;Úklid kolem domu a chalupy&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku sněhová fréza Procraft PSB22&lt;br&gt;2 kola&lt;br&gt;Spodní a horní díl rukojeti&lt;br&gt;Komín se stříškou&lt;br&gt;Klika pro natáčení komínu&lt;br&gt;Montážní materiál&lt;br&gt;Návod&lt;br&gt;Balení karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Baterie a nabíječka nejsou součástí balení.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Procraft PSB22bb je praktickou volbou pro majitele domů, kteří uklízejí delší příjezdovou cestu nebo dvůr a chtějí frézu na sníh bez kabelu a benzínu&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+&lt;p&gt;&lt;strong&gt;Komín otočný o 180°:&lt;/strong&gt; Komín otáčíte černou klikou u rukojeti v rozsahu &lt;strong&gt;180°&lt;/strong&gt;, doleva, dopředu nebo doprava. Při otáčení klikou zůstáváte za rukojetí a ke komínu nemusíte chodit.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nastavitelná stříška komínu:&lt;/strong&gt; Stisknete &lt;strong&gt;zelené tlačítko&lt;/strong&gt; a stříšku nastavíte výš nebo níž. Tím určíte, jak vysoko sníh poletí.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dvě LED světla:&lt;/strong&gt; Světla vpředu po obou stranách krytu &lt;strong&gt;se rozsvítí se spuštěním frézy&lt;/strong&gt; a po uvolnění páky zhasnou.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dvě kola a měkká pěnová rukojeť:&lt;/strong&gt; Fréza váží &lt;strong&gt;10,3 kg&lt;/strong&gt; a jezdí na dvou kolech, před sebou ji tlačíte jako sekačku. Rukojeť je v místě úchopu potažená &lt;strong&gt;měkkou pěnou&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pojistka proti náhodnému spuštění:&lt;/strong&gt; Nejdřív stisknete &lt;strong&gt;žluté tlačítko&lt;/strong&gt;, potom přitáhnete k rukojeti &lt;strong&gt;žlutou páku&lt;/strong&gt;. Tlačítko zůstane zamáčknuté a dál držíte jen páku. Po jejím uvolnění se šnek zastaví.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Kovové plošky na bočnicích:&lt;/strong&gt; Na spodní hraně obou bočnic jsou &lt;strong&gt;kovové plošky&lt;/strong&gt; v místech, kde se fréza dotýká povrchu.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Napájení 2x20 V:&lt;/strong&gt; Fréza pracuje se dvěma bateriemi Procraft &lt;strong&gt;20 V&lt;/strong&gt;. &lt;strong&gt;Každá má vlastní přihrádku s krytem&lt;/strong&gt; na horní straně stroje. Stejné baterie využijete i v dalším aku nářadí Procraft &lt;strong&gt;20 V&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Který model vybrat?&lt;/strong&gt; Pokud potřebujete lehčí frézu do ruky na chodník, terasu nebo dvorek, podívejte se na model &lt;a href="https://procraft.cz/products/aku-snehova-freza-procraft-psb21bb-bez-baterie-a-nabijecky-psb21-bb"&gt;PSB21bb&lt;/a&gt; se záběrem &lt;strong&gt;30 cm&lt;/strong&gt; a hmotností &lt;strong&gt;4,15 kg&lt;/strong&gt;. Záběr &lt;strong&gt;50 cm&lt;/strong&gt;, komín ovládaný klikou, nastavitelná stříška a dvě LED světla z ní dělají aku sněhovou frézu pro pravidelný zimní úklid kolem domu. Díky verzi bez akumulátoru zaplatíte jen za samotný stroj, baterie ze systému Procraft &lt;strong&gt;20 V&lt;/strong&gt; využijete napříč celým nářadím.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Pokud ještě nemáte baterie Procraft 20 V, podívejte se na sadu &lt;a href="https://procraft.cz/products/sada-aku-snehova-freza-procraft-psb22-se-2-bateriemi-20-v-4-ah-a-dvojitou-nabijeckou-spsb22"&gt;SPSB22&lt;/a&gt; se dvěma bateriemi 4 Ah a nabíječkou.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;p&gt;Úklid příjezdových cest a chodníků u domu&lt;br&gt;Dvory a větší rovné zpevněné plochy&lt;br&gt;Čerstvý sníh do výšky 25 cm&lt;br&gt;Úklid kolem domu a chalupy&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Aku sněhová fréza Procraft PSB22&lt;br&gt;2 kola&lt;br&gt;Spodní a horní díl rukojeti&lt;br&gt;Komín se stříškou&lt;br&gt;Klika pro natáčení komínu&lt;br&gt;Montážní materiál&lt;br&gt;Návod&lt;br&gt;Balení karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Baterie a nabíječka nejsou součástí balení.&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Procraft PSB22bb je praktickou volbou pro majitele domů, kteří uklízejí delší příjezdovou cestu nebo dvůr a chtějí frézu na sníh bez kabelu a benzínu&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6980200412169</EAN>
-    <SHORT_DESCRIPTION>Bezuhlíkový motor, napájení 2x20 V, 1900 ot./min, záběr 50 cm, sníh do 25 cm, odhoz až 7 m dopředu a 4,5 m do strany, komín otočný o 180° klikou, LED světlo, kola. Platforma Procraft 20 V. Bez baterií a nabíječky.</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Bezuhlíkový motor, napájení 2x20 V, 1900 ot./min, záběr 50 cm, sníh do 25 cm, odhoz až 7 m dopředu a 4,5 m do strany, komín otočný o 180° klikou, nastavitelná stříška, 2 LED světla, měkká pěnová rukojeť, kola, hmotnost 10,3 kg. Bez baterií a nabíječky.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>3636</PRICE>
     <STANDARD_PRICE>3636</STANDARD_PRICE>
@@ -12876,8 +12888,7 @@
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Aku sněhová fréza Procraft PSB22bb (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/mq1VBo2nsktiBgJ9SRVMdCmurZiPC41OmZTA8x6K.jpg</IMAGE>
-      <IMAGE description="Aku sněhová fréza Procraft PSB22bb (bez baterie a nabíječky) 2">https://media.procraft.cz/goods/images/ooChwFizeuFl1F1pggaGBLU1P6UIKN3RhZNuaPwA.jpg</IMAGE>
+      <IMAGE description="Aku sněhová fréza Procraft PSB22bb (bez baterie a nabíječky)">https://media.procraft.cz/goods/images/ooChwFizeuFl1F1pggaGBLU1P6UIKN3RhZNuaPwA.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -12923,6 +12934,18 @@
       <INFORMATION_PARAMETER>
         <NAME>Třída ochrany</NAME>
         <VALUE>III</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Hmotnost</NAME>
+        <VALUE>10,3 kg</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Počet akumulátorů pro provoz</NAME>
+        <VALUE>2</VALUE>
+      </INFORMATION_PARAMETER>
+      <INFORMATION_PARAMETER>
+        <NAME>Obsah balení</NAME>
+        <VALUE>Aku sněhová fréza, 2 kola, spodní a horní díl rukojeti, komín se stříškou, klika pro natáčení komínu, montážní materiál, návod</VALUE>
       </INFORMATION_PARAMETER>
     </INFORMATION_PARAMETERS>
     <VISIBILITY>visible</VISIBILITY>
@@ -14323,7 +14346,7 @@
   <SHOPITEM>
     <CODE>PMM2200</CODE>
     <NAME>Míchadlo stavebních směsí Procraft PMM2200</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Elektrické míchadlo Procraft PMM2200 je určeno k míchání betonu, malty, lepidla, omítky, sádry. Dvourychlostní převodovka umožňuje nastavení optimálních rychlosti při míchání stavebních hmot. První pro viskózní a tuhé materiály, druhý pro řidší materiály. Silný motor s výkonem &lt;strong&gt;1400 W&lt;/strong&gt; a vysokých otáček až &lt;span style="color: rgb(0, 0, 0);"&gt;800 &lt;/span&gt;zaručuje dlouhou bezporuchovou práci. Balení karton.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky jsou uhlíkové kartáče, maticový klíč a metla 120 mm&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Elektrické míchadlo Procraft PMM2200 je určeno k míchání betonu, malty, lepidla, omítky, sádry. Dvourychlostní převodovka umožňuje nastavení optimální rychlosti při míchání stavebních hmot. První pro viskózní a tuhé materiály, druhý pro řidší materiály. Silný motor s výkonem &lt;strong&gt;1400 W&lt;/strong&gt; a vysokých otáček až &lt;span style="color: rgb(0, 0, 0);"&gt;800 &lt;/span&gt;zaručuje dlouhou bezporuchovou práci. Balení karton.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky jsou uhlíkové kartáče, maticový klíč a metla 120 mm&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934253283</EAN>
     <SHORT_DESCRIPTION>Míchadlo stavebních směsí Procraft PMM2200 Regulace otáček, 2 rychlosti Příkon (W) 1400 Otáčky (min.-1) 350-750/400-800 Max. průměr metly 120 mm Hmotnost (kg) 6,2 Součástí balení: uhlíkové kartáče a maticový klíč</SHORT_DESCRIPTION>
@@ -17214,8 +17237,8 @@
       <HEIGHT>48</HEIGHT>
       <WEIGHT>46.6</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP45">https://media.procraft.cz/goods/images/X4xkt1gk6TpplVBPnxDNLh3akvN6ue2pemiL8cMg.jpg</IMAGE>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP45 2">https://media.procraft.cz/goods/images/NrDi0ZCtqqbefALIua7loeKdbsd5C5A1o45zlXZt.jpg</IMAGE>
@@ -19411,6 +19434,7 @@
   <SHOPITEM>
     <CODE>HS-5</CODE>
     <NAME>Ruční tlakový postřikovač Procraft HS-5</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Ruční tlakový postřikovač s nádrží na &lt;strong&gt;5 l&lt;/strong&gt; pro ošetření rostlin a zahrady proti chorobám a škůdcům. Hodí se i k sanitaci veřejných prostranství.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Nádrž &lt;strong&gt;5 l&lt;/strong&gt;&lt;/strong&gt; – na jedno naplnění ošetříte větší část zahrady bez častého doplňování.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pracovní tlak 2,8–3 bar&lt;/strong&gt; – rovnoměrný nástřik postřiku.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nastavitelná tryska&lt;/strong&gt; na trubce o délce &lt;strong&gt;40 cm&lt;/strong&gt;.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pojistný ventil&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hmotnost &lt;strong&gt;0,92 kg&lt;/strong&gt;&lt;/strong&gt; – postřikovač se pohodlně nosí.&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6976174163565</EAN>
     <SHORT_DESCRIPTION>Ruční tlakový postřikovač Procraft HS-5 Objem nádrže 5l</SHORT_DESCRIPTION>
@@ -19731,8 +19755,8 @@
       <HEIGHT>44</HEIGHT>
       <WEIGHT>46.15</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP55">https://media.procraft.cz/goods/images/UQ3EJpoSItTbqDHtQMfUcMt1qGX52qEmtxRHZS9z.jpg</IMAGE>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP55 2">https://media.procraft.cz/goods/images/COh7csksbgzEFnQIPyC1RvGH6TaEpR0orfH6xmcT.jpg</IMAGE>
@@ -26940,6 +26964,7 @@
   <SHOPITEM>
     <CODE>ST1500</CODE>
     <NAME>Pila přímočará Procraft ST1500</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Přímočará pila na řezání dřeva, plastu a hliníku. Nejlépe se hodí na řezání křivek a kruhů, rovné řezy zvládne i pod úhlem.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Příkon &lt;strong&gt;600 W&lt;/strong&gt;&lt;/strong&gt; a napájení ze sítě &lt;strong&gt;230 V&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Regulace otáček 0–3 000 zdvihů/min&lt;/strong&gt; – rychlost řezu přizpůsobíte materiálu&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Kyvný zdvih ve čtyřech stupních (0, I, II, III)&lt;/strong&gt; – přepnete ho i za chodu pily&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Naklápěcí základová deska&lt;/strong&gt; se značkami 0°, 15°, 30° a 45° pro šikmé řezy&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Rychloupínání T-LOC&lt;/strong&gt; pro výměnu pilového listu&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Hmotnost pily je &lt;strong&gt;2,7 kg&lt;/strong&gt;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622481366</EAN>
     <SHORT_DESCRIPTION>Pila přímočará Procraft ST1500 Nastavení úhlu řezání, rychloupínání T-LOC, nastavení otáček. Příkon (W) 600 Počet zdvihů (min-1) 0-3000 Max. hloubka řezu dřevo/ocel/hliník (mm) 80// Hmotnost (kg)</SHORT_DESCRIPTION>
@@ -28271,19 +28296,14 @@
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000">https://media.procraft.cz/goods/images/WjfnDdWYrz20B4M3X7FKAOdMF1OskqGwlgWyy7If.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 2">https://media.procraft.cz/goods/images/Dz24KBKLxlR0AnyGWQs0x4sZJyyuPAaJJmrOd4L0.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 3">https://media.procraft.cz/goods/images/WVe5abUtEvlrRcfT24mej8Jz34LRY9ieoLShJUJX.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 4">https://media.procraft.cz/goods/images/y3Ad13QwaMSUmzf41GfzBu98EhrYtkpwrfUUzv9n.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 5">https://media.procraft.cz/goods/images/i7wLRb4ffXNsKngfGXb1T9Fw32FBIjJD3mc7JD7D.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 6">https://media.procraft.cz/goods/images/movYaF8jypB8Cjzvm1DWJ21jBB4p39412xmC7DdQ.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 7">https://media.procraft.cz/goods/images/JFzjRzNONKR1Fpuq8nwL4K4CyU4zV8z9NWgw6sxP.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 8">https://media.procraft.cz/goods/images/WylCdc4nh0I4EgRiq9iWlXWPs1u9pXnh6hD7vx5e.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 9">https://media.procraft.cz/goods/images/cGCWXLIK4qSgWgGi0dusGdxT3Kbmb4twevW4fB6f.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 10">https://media.procraft.cz/goods/images/Tkk5FyZGqOP67djliaHz985cTn0vMlcUC9Ung6n5.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 11">https://media.procraft.cz/goods/images/AtBwAUunJ9LwkSKGRtUah3BlxWPDGDSnj2jUpUmN.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 12">https://media.procraft.cz/goods/images/zUX7VPlh1AtQnEY5QWK9Vd4jFNq4iZaE5hFLDNBB.jpg</IMAGE>
-      <IMAGE description="Průmyslový vysavač Procraft VP3000 13">https://media.procraft.cz/goods/images/2SlpWX093ZHAGJKsN10Ly69IaOWhXDaGr7bQ4Hcv.jpg</IMAGE>
+      <IMAGE description="Průmyslový vysavač Procraft VP3000">https://media.procraft.cz/goods/images/MDLI7FXHK69UaayqRIDSuWtwIiRlUUmYmVBXsZSi.jpg</IMAGE>
+      <IMAGE description="Průmyslový vysavač Procraft VP3000 2">https://media.procraft.cz/goods/images/1y67ixhclMYgsCqZC8i0G1Sz62khPrgyOkJYCS7Q.jpg</IMAGE>
+      <IMAGE description="Průmyslový vysavač Procraft VP3000 3">https://media.procraft.cz/goods/images/7qLDW2iRqEVUDgF4OMFP4NxHrbSerSOaSBPMcdd2.jpg</IMAGE>
+      <IMAGE description="Průmyslový vysavač Procraft VP3000 4">https://media.procraft.cz/goods/images/V9N7ATu3yuoik38nlb1LaqEJDpydNBXytKJpFS2s.jpg</IMAGE>
+      <IMAGE description="Průmyslový vysavač Procraft VP3000 5">https://media.procraft.cz/goods/images/1dtsVBWiZ4EEXO7IFF2M5yz8lz4A9672cQwgYkcc.jpg</IMAGE>
+      <IMAGE description="Průmyslový vysavač Procraft VP3000 6">https://media.procraft.cz/goods/images/1JwS03LtAYQGfF3qz3Nzb0uDbjoEJFbLZ56191Qx.jpg</IMAGE>
+      <IMAGE description="Průmyslový vysavač Procraft VP3000 7">https://media.procraft.cz/goods/images/vr77k4sLLgxvnLZzVObFudp9Gc9b2Mt2QQtOzPZ8.jpg</IMAGE>
+      <IMAGE description="Průmyslový vysavač Procraft VP3000 8">https://media.procraft.cz/goods/images/wDtEePGuCaP25KjnMsJzPCd94LtQ63LVdBUf14Dq.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -32468,7 +32488,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <CODE>GP10</CODE>
-    <NAME>Elektrocentrála benzínová GP10</NAME>
+    <NAME>Benzínová elektrocentrála Procraft GP10</NAME>
     <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(31, 31, 31);"&gt;Elektrocentrála Procraft GP10 je určena k použití jako nezávislý generátor elektrického proudu při výpadcích elektřiny, jako zdroj energie při kempování, na zahradě a podobně, kde není elektrická síť dostupná. Díky své nízké hmotnosti, kompaktním rozměrům je tato elektrocentrála ideálním zdrojem energie při cestování v autě nebo při kempování. Elektrocentrála má palivovou nádrž o objemu &lt;strong&gt;6 l&lt;/strong&gt;, čím zaručí dlouhý nepřetržitý provoz. Robustní ochranný rám umožňuje použití elektrocentrály v jakýkoliv podmínkách a taky usnadňuje transportování. Balení karton. Přepětová ochrana AVR. &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je klíč na svíčku&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934252446</EAN>
@@ -32490,10 +32510,10 @@
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Elektrocentrála benzínová GP10">https://media.procraft.cz/goods/images/V00ma39ihLg9nbQ9VUfLvCWknK3m2IP1bxTAhJPw.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová GP10 2">https://media.procraft.cz/goods/images/H89qujGeOxE8rWmx8elBD31PeJ9VMdITAu2U6rOj.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová GP10 3">https://media.procraft.cz/goods/images/7CbnDsL10pxU2voFHRo3tEmzVbnEJbtyAuGXPt9w.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová GP10 4">https://media.procraft.cz/goods/images/tIUty1E5wLuq7esBFnukHdCFrrgE5FeSX1ENtOGn.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP10">https://media.procraft.cz/goods/images/V00ma39ihLg9nbQ9VUfLvCWknK3m2IP1bxTAhJPw.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP10 2">https://media.procraft.cz/goods/images/H89qujGeOxE8rWmx8elBD31PeJ9VMdITAu2U6rOj.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP10 3">https://media.procraft.cz/goods/images/7CbnDsL10pxU2voFHRo3tEmzVbnEJbtyAuGXPt9w.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP10 4">https://media.procraft.cz/goods/images/tIUty1E5wLuq7esBFnukHdCFrrgE5FeSX1ENtOGn.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -32566,30 +32586,9 @@
   </SHOPITEM>
   <SHOPITEM>
     <CODE>GP30</CODE>
-    <NAME>Elektrocentrála Procraft GP30</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Elektrocentr&amp;aacute;la Procraft GP30&lt;/h3&gt;
-&lt;p&gt;&lt;span style="background-color: #ffffff; color: #1f1f1f;"&gt;Elektrocentr&amp;aacute;la Procraft GP30 je určena k použit&amp;iacute; jako nez&amp;aacute;visl&amp;yacute; gener&amp;aacute;tor elektrick&amp;eacute;ho proudu při v&amp;yacute;padc&amp;iacute;ch elektřiny, jako zdroj energie při kempov&amp;aacute;n&amp;iacute;, na zahradě a podobně, kde nen&amp;iacute; elektrick&amp;aacute; s&amp;iacute;ť dostupn&amp;aacute;. D&amp;iacute;ky vysok&amp;eacute;mu v&amp;yacute;konu umožňuje nap&amp;aacute;jen&amp;iacute; nejen dom&amp;aacute;c&amp;iacute;ch spotřebičů, ale i spotřebičů indukčn&amp;iacute;ho typu. Elektrocentr&amp;aacute;la m&amp;aacute; palivovou n&amp;aacute;drž o objemu &lt;strong&gt;12 l&lt;/strong&gt;, č&amp;iacute;m zaruč&amp;iacute; dlouh&amp;yacute; nepřetržit&amp;yacute; provoz. Robustn&amp;iacute; ochrann&amp;yacute; r&amp;aacute;m umožňuje použit&amp;iacute; elektrocentr&amp;aacute;ly v jak&amp;yacute;koliv podm&amp;iacute;nk&amp;aacute;ch a taky usnadňuje transportov&amp;aacute;n&amp;iacute;. Souč&amp;aacute;st&amp;iacute; dod&amp;aacute;vky je kl&amp;iacute;č na sv&amp;iacute;čku. Balen&amp;iacute; karton. Přepětov&amp;aacute; ochrana AVR.&lt;/span&gt;&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;V&amp;yacute;kon: 2,5 kW&lt;/strong&gt;&amp;nbsp;trval&amp;yacute; /&lt;strong&gt; 2,8 kW&lt;/strong&gt;&amp;nbsp;maxim&amp;aacute;ln&amp;iacute; -&amp;nbsp;Bez probl&amp;eacute;mů zvl&amp;aacute;dne nap&amp;aacute;jet dom&amp;aacute;c&amp;iacute; spotřebiče i silov&amp;eacute; n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Napět&amp;iacute;: 220&amp;ndash;&lt;strong&gt;240 V&lt;/strong&gt; / &lt;strong&gt;12 V&lt;/strong&gt;&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Pro klasick&amp;eacute; i &lt;strong&gt;12 V&lt;/strong&gt; spotřebiče a n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Frekvence: 50 Hz&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Standardn&amp;iacute; v&amp;yacute;stup kompatibiln&amp;iacute; s evropsk&amp;yacute;mi zař&amp;iacute;zen&amp;iacute;mi.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Objem n&amp;aacute;drže: 12 litrů&lt;/strong&gt; - Umožňuje až 10 hodin provozu při spotřebě &lt;strong&gt;1,25 l&lt;/strong&gt;/h.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Manu&amp;aacute;ln&amp;iacute; startov&amp;aacute;n&amp;iacute;&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Spolehliv&amp;yacute; ručn&amp;iacute; start pomoc&amp;iacute; t&amp;aacute;hla.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;AVR&lt;/strong&gt;&amp;nbsp;(automatick&amp;aacute; regulace napět&amp;iacute;) -&amp;nbsp;Chr&amp;aacute;n&amp;iacute; připojen&amp;eacute; zař&amp;iacute;zen&amp;iacute; před kol&amp;iacute;s&amp;aacute;n&amp;iacute;m napět&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Robustn&amp;iacute; r&amp;aacute;m &lt;/strong&gt;- Pevn&amp;aacute; konstrukce, dvě rukojeti pro snadn&amp;eacute; přem&amp;iacute;stěn&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Spotřeba: &lt;strong&gt;360 g&lt;/strong&gt;/kWh&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Ekonomick&amp;yacute; provoz s ohledem na v&amp;yacute;kon.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hladina hluku: 67 dB&lt;/strong&gt;&amp;nbsp;(Lpa),&amp;nbsp;&lt;strong&gt;76 dB&lt;/strong&gt;&amp;nbsp;(Lwa) -&amp;nbsp;Přiměřen&amp;yacute; hluk vzhledem k v&amp;yacute;konov&amp;eacute; tř&amp;iacute;dě.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hmotnost: &lt;strong&gt;43 kg&lt;/strong&gt;&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Stabiln&amp;iacute; z&amp;aacute;klad pro bezpečn&amp;yacute; provoz.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Elektrocentr&amp;aacute;la Procraft GP30&lt;/p&gt;
-&lt;p&gt;Kl&amp;iacute;č na sv&amp;iacute;čku&lt;/p&gt;
-&lt;p&gt;Balen&amp;iacute;: karton&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Z&amp;aacute;ložn&amp;iacute;&amp;nbsp;&lt;strong&gt;zdroj&amp;nbsp;&lt;/strong&gt;energie pro dom&amp;aacute;cnosti, chaty nebo farmy&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nap&amp;aacute;jen&amp;iacute;&amp;nbsp;&lt;/strong&gt;elektrick&amp;eacute;ho n&amp;aacute;řad&amp;iacute; a strojů na stavb&amp;aacute;ch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt;&amp;nbsp;spotřebičů v m&amp;iacute;stech bez elektrick&amp;eacute; s&amp;iacute;tě&lt;/p&gt;
-&lt;p&gt;Nap&amp;aacute;jen&amp;iacute; indukčn&amp;iacute;ch a citliv&amp;yacute;ch zař&amp;iacute;zen&amp;iacute; d&amp;iacute;ky&amp;nbsp;&lt;strong&gt;AVR&lt;/strong&gt;&amp;nbsp;stabilizaci&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Procraft GP30&lt;/strong&gt; je robustn&amp;iacute; a v&amp;yacute;konn&amp;aacute; elektrocentr&amp;aacute;la, kter&amp;aacute; spojuje vysok&amp;yacute; v&amp;yacute;kon, dlouhou v&amp;yacute;drž a stabiln&amp;iacute; provoz. D&amp;iacute;ky velk&amp;eacute; n&amp;aacute;drži, AVR ochraně a snadn&amp;eacute; přepravě je ide&amp;aacute;ln&amp;iacute;m ře&amp;scaron;en&amp;iacute;m pro n&amp;aacute;ročn&amp;eacute; uživatele i profesion&amp;aacute;ln&amp;iacute; nasazen&amp;iacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <NAME>Benzínová elektrocentrála Procraft GP30</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benzínová elektrocentrála Procraft GP30&lt;/h3&gt;
+&lt;p&gt;&lt;span style="background-color: #ffffff; color: #1f1f1f;"&gt;Elektrocentrála Procraft GP30 je určena k použití jako nezávislý generátor elektrického proudu při výpadcích elektřiny, jako zdroj energie při kempování, na zahradě a podobně, kde není elektrická síť dostupná. Díky vysokému výkonu umožňuje napájení nejen domácích spotřebičů, ale i spotřebičů indukčního typu. Elektrocentrála má palivovou nádrž o objemu &lt;strong&gt;12 l&lt;/strong&gt;, čím zaručí dlouhý nepřetržitý provoz. Robustní ochranný rám umožňuje použití elektrocentrály v jakýkoliv podmínkách a taky usnadňuje transportování. Balení karton. Díky velké nádrži, AVR ochraně a snadné přepravě je ideálním řešením pro náročné uživatele i profesionální nasazení.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Přepětová ochrana AVR.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Výkon: 2,5 kW&lt;/strong&gt; trvalý /&lt;strong&gt; 2,8 kW&lt;/strong&gt; maximální - Bez problémů zvládne napájet domácí spotřebiče i silové nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napětí: 220–240 V / 12 V&lt;/strong&gt; - Pro klasické i 12V spotřebiče a nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Frekvence: 50 Hz&lt;/strong&gt; - Standardní výstup kompatibilní s evropskými zařízeními.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Objem nádrže: 12 litrů&lt;/strong&gt; - Umožňuje až 10 hodin provozu při spotřebě 1,25 l/h.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Manuální startování&lt;/strong&gt; - Spolehlivý ruční start pomocí táhla.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;AVR&lt;/strong&gt; (automatická regulace napětí) - Chrání připojené zařízení před kolísáním napětí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Robustní rám &lt;/strong&gt;- Pevná konstrukce, dvě rukojeti pro snadné přemístění.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Spotřeba: 360 g/kWh&lt;/strong&gt; - Ekonomický provoz s ohledem na výkon.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hladina hluku: 67 dB&lt;/strong&gt; (Lpa), &lt;strong&gt;97 dB&lt;/strong&gt; (Lwa) - Přiměřený hluk vzhledem k výkonové třídě.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hmotnost: 43 kg&lt;/strong&gt; - Stabilní základ pro bezpečný provoz.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrocentrála Procraft GP30&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Klíč na svíčku&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Balení: karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Záložní &lt;strong&gt;zdroj &lt;/strong&gt;energie pro domácnosti, chaty nebo farmy&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napájení &lt;/strong&gt;elektrického nářadí a strojů na stavbách&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; spotřebičů v místech bez elektrické sítě&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Napájení indukčních a citlivých zařízení díky &lt;strong&gt;AVR&lt;/strong&gt; stabilizaci&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Procraft GP30&lt;/strong&gt; je robustní a výkonná elektrocentrála, která spojuje vysoký výkon, dlouhou výdrž a stabilní provoz&lt;/li&gt;&lt;li&gt;Součástí dodávky je klíč na svíčku&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934252453</EAN>
     <SHORT_DESCRIPTION>Součástí balení: klíč na svíčku. Manuální spuštění Napětí (V) 220-240/12 Maximální výkon generátoru (kW) 2,8 Trvalý výkon generátoru (kW) 2,5 Síťová ochrana AVR Objem palivové nádrže (l) 12 Spotřeba paliva (l/h) 1,25 Hmotnost (kg) 42,5</SHORT_DESCRIPTION>
@@ -32610,8 +32609,8 @@
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Elektrocentrála Procraft GP30">https://media.procraft.cz/goods/images/HSMTD9tSwCN7uONnpwrvHD7E6XiOsLmzJx6jqCHn.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála Procraft GP30 2">https://media.procraft.cz/goods/images/i0vRawApmblhKlTTe0o8gY9tW8B6wBaLfXoeZMKk.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP30">https://media.procraft.cz/goods/images/HSMTD9tSwCN7uONnpwrvHD7E6XiOsLmzJx6jqCHn.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP30 2">https://media.procraft.cz/goods/images/i0vRawApmblhKlTTe0o8gY9tW8B6wBaLfXoeZMKk.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -32660,7 +32659,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický výkon LwA</NAME>
-        <VALUE>76 dB(A)</VALUE>
+        <VALUE>97 dB(A)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Objem motoru</NAME>
@@ -32688,30 +32687,9 @@
   </SHOPITEM>
   <SHOPITEM>
     <CODE>GP35</CODE>
-    <NAME>Elektrocentrála benzínová mod.GP35</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Elektrocentr&amp;aacute;la benz&amp;iacute;nov&amp;aacute; mod.GP35&lt;/h3&gt;
-&lt;p&gt;V&amp;yacute;konn&amp;aacute; a spolehliv&amp;aacute; elektrocentr&amp;aacute;la Procraft GP35 je ide&amp;aacute;ln&amp;iacute; jako nez&amp;aacute;visl&amp;yacute; zdroj elektrick&amp;eacute; energie pro dom&amp;aacute;cnost, stavbu i nouzov&amp;eacute; situace. D&amp;iacute;ky maxim&amp;aacute;ln&amp;iacute;mu v&amp;yacute;konu 3 kW a velk&amp;eacute; n&amp;aacute;drži zvl&amp;aacute;dne nap&amp;aacute;jet i n&amp;aacute;ročněj&amp;scaron;&amp;iacute; spotřebiče &amp;ndash; včetně indukčn&amp;iacute;ch zař&amp;iacute;zen&amp;iacute; &amp;ndash; po dlouhou dobu bez přeru&amp;scaron;en&amp;iacute;.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;V&amp;yacute;kon: 2.8&lt;/strong&gt;&amp;nbsp;trval&amp;yacute; /&lt;strong&gt; 3 kW&lt;/strong&gt;&amp;nbsp;maxim&amp;aacute;ln&amp;iacute; -&amp;nbsp;Bez probl&amp;eacute;mů zvl&amp;aacute;dne nap&amp;aacute;jet dom&amp;aacute;c&amp;iacute; spotřebiče i silov&amp;eacute; n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Napět&amp;iacute;: 220&amp;ndash;&lt;strong&gt;240 V&lt;/strong&gt; / &lt;strong&gt;12 V&lt;/strong&gt;&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Pro klasick&amp;eacute; i &lt;strong&gt;12 V&lt;/strong&gt; spotřebiče a n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Frekvence: 50 Hz&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Standardn&amp;iacute; v&amp;yacute;stup kompatibiln&amp;iacute; s evropsk&amp;yacute;mi zař&amp;iacute;zen&amp;iacute;mi.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Objem n&amp;aacute;drže: 15 litrů&lt;/strong&gt; - Umožňuje až 10 hodin provozu při spotřebě &lt;strong&gt;1,5 l&lt;/strong&gt;/h.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Manu&amp;aacute;ln&amp;iacute; startov&amp;aacute;n&amp;iacute;&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Spolehliv&amp;yacute; ručn&amp;iacute; start pomoc&amp;iacute; t&amp;aacute;hla.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;AVR&lt;/strong&gt;&amp;nbsp;(automatick&amp;aacute; regulace napět&amp;iacute;) -&amp;nbsp;Chr&amp;aacute;n&amp;iacute; připojen&amp;eacute; zař&amp;iacute;zen&amp;iacute; před kol&amp;iacute;s&amp;aacute;n&amp;iacute;m napět&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Robustn&amp;iacute; r&amp;aacute;m &lt;/strong&gt;- Pevn&amp;aacute; konstrukce, dvě rukojeti.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Spotřeba: &lt;strong&gt;360 g&lt;/strong&gt;/1kW&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Ekonomick&amp;yacute; provoz s ohledem na v&amp;yacute;kon.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hladina hluku: 69 dB&lt;/strong&gt; (Lpa), &lt;strong&gt;78&amp;nbsp;dB&lt;/strong&gt;&amp;nbsp;(Lwa) -&amp;nbsp;Přiměřen&amp;yacute; hluk vzhledem k v&amp;yacute;konov&amp;eacute; tř&amp;iacute;dě.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hmotnost: 43,4&amp;nbsp; kg&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Stabiln&amp;iacute; z&amp;aacute;klad pro bezpečn&amp;yacute; provoz.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Elektrocentr&amp;aacute;la Procraft GP35&lt;/p&gt;
-&lt;p&gt;Kl&amp;iacute;č na sv&amp;iacute;čku&lt;/p&gt;
-&lt;p&gt;Balen&amp;iacute;: karton&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Z&amp;aacute;ložn&amp;iacute;&amp;nbsp;&lt;strong&gt;zdroj&amp;nbsp;&lt;/strong&gt;energie pro dom&amp;aacute;cnosti, chaty nebo farmy&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nap&amp;aacute;jen&amp;iacute;&amp;nbsp;&lt;/strong&gt;elektrick&amp;eacute;ho n&amp;aacute;řad&amp;iacute; a strojů na stavb&amp;aacute;ch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt;&amp;nbsp;spotřebičů v m&amp;iacute;stech bez elektrick&amp;eacute; s&amp;iacute;tě&lt;/p&gt;
-&lt;p&gt;Nap&amp;aacute;jen&amp;iacute; indukčn&amp;iacute;ch a citliv&amp;yacute;ch zař&amp;iacute;zen&amp;iacute; d&amp;iacute;ky&amp;nbsp;&lt;strong&gt;AVR&lt;/strong&gt;&amp;nbsp;stabilizaci&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Procraft GP35&lt;/strong&gt;&amp;nbsp;je robustn&amp;iacute; a v&amp;yacute;konn&amp;aacute; elektrocentr&amp;aacute;la, kter&amp;aacute; spojuje vysok&amp;yacute; v&amp;yacute;kon, dlouhou v&amp;yacute;drž a stabiln&amp;iacute; provoz. D&amp;iacute;ky velk&amp;eacute; n&amp;aacute;drži, AVR ochraně a snadn&amp;eacute; přepravě je ide&amp;aacute;ln&amp;iacute;m ře&amp;scaron;en&amp;iacute;m pro n&amp;aacute;ročn&amp;eacute; uživatele i profesion&amp;aacute;ln&amp;iacute; nasazen&amp;iacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <NAME>Benzínová elektrocentrála Procraft GP35</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benzínová elektrocentrála Procraft GP35&lt;/h3&gt;
+&lt;p&gt;Výkonná a spolehlivá elektrocentrála Procraft GP35 je ideální jako nezávislý zdroj elektrické energie pro domácnost, stavbu i nouzové situace. Díky velké nádrži, AVR ochraně a snadné přepravě je ideálním řešením pro náročné uživatele i profesionální nasazení.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Díky maximálnímu výkonu 3 kW a velké nádrži zvládne napájet i náročnější spotřebiče – včetně indukčních zařízení – po dlouhou dobu bez přerušení.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Výkon: 2.8&lt;/strong&gt; trvalý /&lt;strong&gt; 3 kW&lt;/strong&gt; maximální - Bez problémů zvládne napájet domácí spotřebiče i silové nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napětí: 220–240 V / 12 V&lt;/strong&gt; - Pro klasické i 12V spotřebiče a nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Frekvence: 50 Hz&lt;/strong&gt; - Standardní výstup kompatibilní s evropskými zařízeními.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Objem nádrže: 15 litrů&lt;/strong&gt; - Umožňuje až 10 hodin provozu při spotřebě 1,5 l/h.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Manuální startování&lt;/strong&gt; - Spolehlivý ruční start pomocí táhla.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;AVR&lt;/strong&gt; (automatická regulace napětí) - Chrání připojené zařízení před kolísáním napětí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Robustní rám &lt;/strong&gt;- Pevná konstrukce, dvě rukojeti.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Spotřeba: 360g/1kW&lt;/strong&gt; - Ekonomický provoz s ohledem na výkon.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hladina hluku: 69 dB&lt;/strong&gt; (Lpa), &lt;strong&gt;97 dB&lt;/strong&gt; (Lwa) - Přiměřený hluk vzhledem k výkonové třídě.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hmotnost: 43,4 kg&lt;/strong&gt; - Stabilní základ pro bezpečný provoz.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrocentrála Procraft GP35&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Klíč na svíčku&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Balení: karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Záložní &lt;strong&gt;zdroj &lt;/strong&gt;energie pro domácnosti, chaty nebo farmy&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napájení &lt;/strong&gt;elektrického nářadí a strojů na stavbách&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; spotřebičů v místech bez elektrické sítě&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Napájení indukčních a citlivých zařízení díky &lt;strong&gt;AVR&lt;/strong&gt; stabilizaci&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Procraft GP35&lt;/strong&gt; je robustní a výkonná elektrocentrála, která spojuje vysoký výkon, dlouhou výdrž a stabilní provoz&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934252460</EAN>
     <SHORT_DESCRIPTION>Elektrocentrála benzínová Součástí balení: klíč na svíčku. Manuální spuštění Napětí (V) 220-240/12 Maximální výkon generátoru (kW) 3 Trvalý výkon generátoru (kW) 2,8 Síťová ochrana AVR Objem palivové nádrže (l) 15 Spotřeba paliva (l/h) 1,5</SHORT_DESCRIPTION>
@@ -32732,10 +32710,10 @@
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Elektrocentrála benzínová mod.GP35">https://media.procraft.cz/goods/images/UNOPnJevC5kO9Ew8Qj5EyDScISZCiwbkl5mD0qnp.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP35 2">https://media.procraft.cz/goods/images/JJP3abULBR77iz7CNQ2zjDDyHxJjRxufbmUpihrb.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP35 3">https://media.procraft.cz/goods/images/TAti7ZJJQjrnOiVU2Q4N1ctNix5xiT8UZQvKqBg1.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP35 4">https://media.procraft.cz/goods/images/w5NtSwtDYCt4gpPqaqQuOAwt4vvPyxeZ2oSpTq24.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP35">https://media.procraft.cz/goods/images/UNOPnJevC5kO9Ew8Qj5EyDScISZCiwbkl5mD0qnp.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP35 2">https://media.procraft.cz/goods/images/JJP3abULBR77iz7CNQ2zjDDyHxJjRxufbmUpihrb.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP35 3">https://media.procraft.cz/goods/images/TAti7ZJJQjrnOiVU2Q4N1ctNix5xiT8UZQvKqBg1.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP35 4">https://media.procraft.cz/goods/images/w5NtSwtDYCt4gpPqaqQuOAwt4vvPyxeZ2oSpTq24.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -32780,7 +32758,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický výkon LwA</NAME>
-        <VALUE>78 dB(A)</VALUE>
+        <VALUE>97 dB(A)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Objem motoru</NAME>
@@ -32808,32 +32786,9 @@
   </SHOPITEM>
   <SHOPITEM>
     <CODE>GP60</CODE>
-    <NAME>Elektrocentrála benzínová mod.GP60</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Elektrocentr&amp;aacute;la benz&amp;iacute;nov&amp;aacute; mod.GP60&lt;/h3&gt;
-&lt;p&gt;V&amp;yacute;konn&amp;aacute; a spolehliv&amp;aacute; elektrocentr&amp;aacute;la Procraft GP60 je ide&amp;aacute;ln&amp;iacute; jako nez&amp;aacute;visl&amp;yacute; zdroj elektrick&amp;eacute; energie pro dom&amp;aacute;cnost, stavbu i nouzov&amp;eacute; situace. D&amp;iacute;ky maxim&amp;aacute;ln&amp;iacute;mu v&amp;yacute;konu 5,5 kW a velk&amp;eacute; n&amp;aacute;drži zvl&amp;aacute;dne nap&amp;aacute;jet i n&amp;aacute;ročněj&amp;scaron;&amp;iacute; spotřebiče &amp;ndash; včetně indukčn&amp;iacute;ch zař&amp;iacute;zen&amp;iacute; &amp;ndash; po dlouhou dobu bez přeru&amp;scaron;en&amp;iacute;.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;V&amp;yacute;kon: 5,0 kW&lt;/strong&gt; trval&amp;yacute; /&lt;strong&gt; 5,5 kW&lt;/strong&gt; maxim&amp;aacute;ln&amp;iacute; -&amp;nbsp;Bez probl&amp;eacute;mů zvl&amp;aacute;dne nap&amp;aacute;jet dom&amp;aacute;c&amp;iacute; spotřebiče i silov&amp;eacute; n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Napět&amp;iacute;: 220&amp;ndash;&lt;strong&gt;240 V&lt;/strong&gt; / &lt;strong&gt;12 V&lt;/strong&gt;&lt;/strong&gt; -&amp;nbsp;Pro klasick&amp;eacute; i &lt;strong&gt;12 V&lt;/strong&gt; spotřebiče a n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Frekvence: 50 Hz&lt;/strong&gt; -&amp;nbsp;Standardn&amp;iacute; v&amp;yacute;stup kompatibiln&amp;iacute; s evropsk&amp;yacute;mi zař&amp;iacute;zen&amp;iacute;mi.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Objem n&amp;aacute;drže: 25 litrů&lt;/strong&gt; -&amp;nbsp;Umožňuje až 10 hodin provozu při spotřebě &lt;strong&gt;2,5 l&lt;/strong&gt;/h.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Manu&amp;aacute;ln&amp;iacute; startov&amp;aacute;n&amp;iacute;&lt;/strong&gt; -&amp;nbsp;Spolehliv&amp;yacute; ručn&amp;iacute; start pomoc&amp;iacute; t&amp;aacute;hla.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;AVR&lt;/strong&gt; (automatick&amp;aacute; regulace napět&amp;iacute;) -&amp;nbsp;Chr&amp;aacute;n&amp;iacute; připojen&amp;eacute; zař&amp;iacute;zen&amp;iacute; před kol&amp;iacute;s&amp;aacute;n&amp;iacute;m napět&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Robustn&amp;iacute; r&amp;aacute;m + transportn&amp;iacute; sada &lt;/strong&gt;-&amp;nbsp;Pevn&amp;aacute; konstrukce, dvě rukojeti a kolečka pro snadn&amp;eacute; přem&amp;iacute;stěn&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Spotřeba: &lt;strong&gt;313 g&lt;/strong&gt;/kWh&lt;/strong&gt; -&amp;nbsp;Ekonomick&amp;yacute; provoz s ohledem na v&amp;yacute;kon.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hladina hluku: 74 dB&lt;/strong&gt; (Lpa), &lt;strong&gt;83 dB&lt;/strong&gt; (Lwa) -&amp;nbsp;Přiměřen&amp;yacute; hluk vzhledem k v&amp;yacute;konov&amp;eacute; tř&amp;iacute;dě.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hmotnost: &lt;strong&gt;75,5 kg&lt;/strong&gt;&lt;/strong&gt; -&amp;nbsp;Stabiln&amp;iacute; z&amp;aacute;klad pro bezpečn&amp;yacute; provoz.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Elektrocentr&amp;aacute;la Procraft GP60&lt;/p&gt;
-&lt;p&gt;2 rukojeti, 2 kola&lt;/p&gt;
-&lt;p&gt;Elektrick&amp;aacute; z&amp;aacute;strčka&lt;/p&gt;
-&lt;p&gt;Kl&amp;iacute;č na sv&amp;iacute;čku&lt;/p&gt;
-&lt;p&gt;Balen&amp;iacute;: karton&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Z&amp;aacute;ložn&amp;iacute; &lt;strong&gt;zdroj &lt;/strong&gt;energie pro dom&amp;aacute;cnosti, chaty nebo farmy&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nap&amp;aacute;jen&amp;iacute; &lt;/strong&gt;elektrick&amp;eacute;ho n&amp;aacute;řad&amp;iacute; a strojů na stavb&amp;aacute;ch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; spotřebičů v m&amp;iacute;stech bez elektrick&amp;eacute; s&amp;iacute;tě&lt;/p&gt;
-&lt;p&gt;Nap&amp;aacute;jen&amp;iacute; indukčn&amp;iacute;ch a citliv&amp;yacute;ch zař&amp;iacute;zen&amp;iacute; d&amp;iacute;ky &lt;strong&gt;AVR&lt;/strong&gt; stabilizaci&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Procraft GP60&lt;/strong&gt; je robustn&amp;iacute; a v&amp;yacute;konn&amp;aacute; elektrocentr&amp;aacute;la, kter&amp;aacute; spojuje vysok&amp;yacute; v&amp;yacute;kon, dlouhou v&amp;yacute;drž a stabiln&amp;iacute; provoz. D&amp;iacute;ky velk&amp;eacute; n&amp;aacute;drži, AVR ochraně a snadn&amp;eacute; přepravě je ide&amp;aacute;ln&amp;iacute;m ře&amp;scaron;en&amp;iacute;m pro n&amp;aacute;ročn&amp;eacute; uživatele i profesion&amp;aacute;ln&amp;iacute; nasazen&amp;iacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <NAME>Benzínová elektrocentrála Procraft GP60</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benzínová elektrocentrála Procraft GP60&lt;/h3&gt;
+&lt;p&gt;Výkonná a spolehlivá elektrocentrála Procraft GP60 je ideální jako nezávislý zdroj elektrické energie pro domácnost, stavbu i nouzové situace. Díky velké nádrži, AVR ochraně a snadné přepravě je ideálním řešením pro náročné uživatele i profesionální nasazení.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Díky maximálnímu výkonu 5,5 kW a velké nádrži zvládne napájet i náročnější spotřebiče – včetně indukčních zařízení – po dlouhou dobu bez přerušení.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Výkon: 5,0 kW&lt;/strong&gt; trvalý /&lt;strong&gt; 5,5 kW&lt;/strong&gt; maximální - Bez problémů zvládne napájet domácí spotřebiče i silové nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napětí: 220–240 V / 12 V&lt;/strong&gt; - Pro klasické i 12V spotřebiče a nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Frekvence: 50 Hz&lt;/strong&gt; - Standardní výstup kompatibilní s evropskými zařízeními.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Objem nádrže: 25 litrů&lt;/strong&gt; - Umožňuje až 10 hodin provozu při spotřebě 2,5 l/h.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Manuální startování&lt;/strong&gt; - Spolehlivý ruční start pomocí táhla.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;AVR&lt;/strong&gt; (automatická regulace napětí) - Chrání připojené zařízení před kolísáním napětí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Robustní rám + transportní sada &lt;/strong&gt;- Pevná konstrukce, dvě rukojeti a kolečka pro snadné přemístění.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Spotřeba: 313 g/kWh&lt;/strong&gt; - Ekonomický provoz s ohledem na výkon.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hladina hluku: 74 dB&lt;/strong&gt; (Lpa), &lt;strong&gt;97 dB&lt;/strong&gt; (Lwa) - Přiměřený hluk vzhledem k výkonové třídě.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hmotnost: 75,5 kg&lt;/strong&gt; - Stabilní základ pro bezpečný provoz.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrocentrála Procraft GP60&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;2 rukojeti, 2 kola&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrická zástrčka&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Klíč na svíčku&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Balení: karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Záložní &lt;strong&gt;zdroj &lt;/strong&gt;energie pro domácnosti, chaty nebo farmy&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napájení &lt;/strong&gt;elektrického nářadí a strojů na stavbách&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; spotřebičů v místech bez elektrické sítě&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Napájení indukčních a citlivých zařízení díky &lt;strong&gt;AVR&lt;/strong&gt; stabilizaci&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Procraft GP60&lt;/strong&gt; je robustní a výkonná elektrocentrála, která spojuje vysoký výkon, dlouhou výdrž a stabilní provoz&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934252477</EAN>
     <SHORT_DESCRIPTION>Elektrocentrála benzínová Napětí (V) 220-240/12 Maximální výkon generátoru (kW) 5,5 Trvalý výkon generátoru (kW) 5 Síťová ochrana AVR Objem palivové nádrže (l) 25 Spotřeba paliva (l/h) 2,5</SHORT_DESCRIPTION>
@@ -32854,10 +32809,10 @@
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Elektrocentrála benzínová mod.GP60">https://media.procraft.cz/goods/images/xwfgx5U49sd2RwjsOFTQjsXo4NfZLZs59XE0axAn.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP60 2">https://media.procraft.cz/goods/images/IFJKXhqoLfG3DLnrX4DSnLVN9noe8w7YSGQFfRis.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP60 3">https://media.procraft.cz/goods/images/oruGPjgNFjq9JABqP5SO87bmaJkDl18u79yKuKR6.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP60 4">https://media.procraft.cz/goods/images/qZQs23sq6kCDO9EBd52yNxRvxndsBhrLbxWEfwH4.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP60">https://media.procraft.cz/goods/images/xwfgx5U49sd2RwjsOFTQjsXo4NfZLZs59XE0axAn.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP60 2">https://media.procraft.cz/goods/images/IFJKXhqoLfG3DLnrX4DSnLVN9noe8w7YSGQFfRis.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP60 3">https://media.procraft.cz/goods/images/oruGPjgNFjq9JABqP5SO87bmaJkDl18u79yKuKR6.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP60 4">https://media.procraft.cz/goods/images/qZQs23sq6kCDO9EBd52yNxRvxndsBhrLbxWEfwH4.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -32902,7 +32857,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický výkon LwA</NAME>
-        <VALUE>83 dB(A)</VALUE>
+        <VALUE>97 dB(A)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Objem motoru</NAME>
@@ -32930,32 +32885,9 @@
   </SHOPITEM>
   <SHOPITEM>
     <CODE>GP70</CODE>
-    <NAME>Elektrocentrála benzínová mod.GP70</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Elektrocentr&amp;aacute;la benz&amp;iacute;nov&amp;aacute; mod.GP70&lt;/h3&gt;
-&lt;p&gt;V&amp;yacute;konn&amp;aacute; a spolehliv&amp;aacute; elektrocentr&amp;aacute;la Procraft GP70 je ide&amp;aacute;ln&amp;iacute; jako nez&amp;aacute;visl&amp;yacute; zdroj elektrick&amp;eacute; energie pro dom&amp;aacute;cnost, stavbu i nouzov&amp;eacute; situace. D&amp;iacute;ky maxim&amp;aacute;ln&amp;iacute;mu v&amp;yacute;konu 6,5 kW a velk&amp;eacute; n&amp;aacute;drži zvl&amp;aacute;dne nap&amp;aacute;jet i n&amp;aacute;ročněj&amp;scaron;&amp;iacute; spotřebiče &amp;ndash; včetně indukčn&amp;iacute;ch zař&amp;iacute;zen&amp;iacute; &amp;ndash; po dlouhou dobu bez přeru&amp;scaron;en&amp;iacute;.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;V&amp;yacute;kon: 6,0 kW&lt;/strong&gt;&amp;nbsp;trval&amp;yacute; /&lt;strong&gt; 6,5 kW&lt;/strong&gt;&amp;nbsp;maxim&amp;aacute;ln&amp;iacute; -&amp;nbsp;Bez probl&amp;eacute;mů zvl&amp;aacute;dne nap&amp;aacute;jet dom&amp;aacute;c&amp;iacute; spotřebiče i silov&amp;eacute; n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Napět&amp;iacute;: 220&amp;ndash;&lt;strong&gt;240 V&lt;/strong&gt; / &lt;strong&gt;12 V&lt;/strong&gt;&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Pro klasick&amp;eacute; i &lt;strong&gt;12 V&lt;/strong&gt; spotřebiče a n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Frekvence: 50 Hz&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Standardn&amp;iacute; v&amp;yacute;stup kompatibiln&amp;iacute; s evropsk&amp;yacute;mi zař&amp;iacute;zen&amp;iacute;mi.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Objem n&amp;aacute;drže: 25 litrů&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Umožňuje až 10 hodin provozu při spotřebě &lt;strong&gt;2,5 l&lt;/strong&gt;/h.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Elektronick&amp;yacute; start&lt;/strong&gt; - Rychl&amp;eacute; a pohodln&amp;eacute; spu&amp;scaron;těn&amp;iacute; bez n&amp;aacute;mahy.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;AVR&lt;/strong&gt;&amp;nbsp;(automatick&amp;aacute; regulace napět&amp;iacute;) -&amp;nbsp;Chr&amp;aacute;n&amp;iacute; připojen&amp;eacute; zař&amp;iacute;zen&amp;iacute; před kol&amp;iacute;s&amp;aacute;n&amp;iacute;m napět&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Robustn&amp;iacute; r&amp;aacute;m + transportn&amp;iacute; sada&amp;nbsp;&lt;/strong&gt;-&amp;nbsp;Pevn&amp;aacute; konstrukce, dvě rukojeti a kolečka pro snadn&amp;eacute; přem&amp;iacute;stěn&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Spotřeba: &lt;strong&gt;313 g&lt;/strong&gt;/kWh&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Ekonomick&amp;yacute; provoz s ohledem na v&amp;yacute;kon.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hladina hluku: 76 dB&lt;/strong&gt;&amp;nbsp;(Lpa),&amp;nbsp;&lt;strong&gt;85 dB&lt;/strong&gt;&amp;nbsp;(Lwa) -&amp;nbsp;Přiměřen&amp;yacute; hluk vzhledem k v&amp;yacute;konov&amp;eacute; tř&amp;iacute;dě.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hmotnost: &lt;strong&gt;89,5 kg&lt;/strong&gt;&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Stabiln&amp;iacute; z&amp;aacute;klad pro bezpečn&amp;yacute; provoz.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Elektrocentr&amp;aacute;la Procraft GP70&lt;/p&gt;
-&lt;p&gt;2 rukojeti, 2 kola&lt;/p&gt;
-&lt;p&gt;Elektrick&amp;aacute; z&amp;aacute;strčka&lt;/p&gt;
-&lt;p&gt;Kl&amp;iacute;č na sv&amp;iacute;čku&lt;/p&gt;
-&lt;p&gt;Balen&amp;iacute;: karton&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Z&amp;aacute;ložn&amp;iacute;&amp;nbsp;&lt;strong&gt;zdroj&amp;nbsp;&lt;/strong&gt;energie pro dom&amp;aacute;cnosti, chaty nebo farmy&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nap&amp;aacute;jen&amp;iacute;&amp;nbsp;&lt;/strong&gt;elektrick&amp;eacute;ho n&amp;aacute;řad&amp;iacute; a strojů na stavb&amp;aacute;ch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt;&amp;nbsp;spotřebičů v m&amp;iacute;stech bez elektrick&amp;eacute; s&amp;iacute;tě&lt;/p&gt;
-&lt;p&gt;Nap&amp;aacute;jen&amp;iacute; indukčn&amp;iacute;ch a citliv&amp;yacute;ch zař&amp;iacute;zen&amp;iacute; d&amp;iacute;ky&amp;nbsp;&lt;strong&gt;AVR&lt;/strong&gt;&amp;nbsp;stabilizaci&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Procraft GP70&lt;/strong&gt; je robustn&amp;iacute; a v&amp;yacute;konn&amp;aacute; elektrocentr&amp;aacute;la, kter&amp;aacute; spojuje vysok&amp;yacute; v&amp;yacute;kon, dlouhou v&amp;yacute;drž a stabiln&amp;iacute; provoz. D&amp;iacute;ky velk&amp;eacute; n&amp;aacute;drži, AVR ochraně a snadn&amp;eacute; přepravě je ide&amp;aacute;ln&amp;iacute;m ře&amp;scaron;en&amp;iacute;m pro n&amp;aacute;ročn&amp;eacute; uživatele i profesion&amp;aacute;ln&amp;iacute; nasazen&amp;iacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <NAME>Benzínová elektrocentrála Procraft GP70</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benzínová elektrocentrála Procraft GP70&lt;/h3&gt;
+&lt;p&gt;Výkonná a spolehlivá elektrocentrála Procraft GP70 je ideální jako nezávislý zdroj elektrické energie pro domácnost, stavbu i nouzové situace. Díky velké nádrži, AVR ochraně a snadné přepravě je ideálním řešením pro náročné uživatele i profesionální nasazení.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Díky maximálnímu výkonu 6,5 kW a velké nádrži zvládne napájet i náročnější spotřebiče – včetně indukčních zařízení – po dlouhou dobu bez přerušení.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Výkon: 6,0 kW&lt;/strong&gt; trvalý /&lt;strong&gt; 6,5 kW&lt;/strong&gt; maximální - Bez problémů zvládne napájet domácí spotřebiče i silové nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napětí: 220–240 V / 12 V&lt;/strong&gt; - Pro klasické i 12V spotřebiče a nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Frekvence: 50 Hz&lt;/strong&gt; - Standardní výstup kompatibilní s evropskými zařízeními.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Objem nádrže: 25 litrů&lt;/strong&gt; - Umožňuje až 10 hodin provozu při spotřebě 2,5 l/h.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Elektronický start&lt;/strong&gt; - Rychlé a pohodlné spuštění bez námahy.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;AVR&lt;/strong&gt; (automatická regulace napětí) - Chrání připojené zařízení před kolísáním napětí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Robustní rám + transportní sada &lt;/strong&gt;- Pevná konstrukce, dvě rukojeti a kolečka pro snadné přemístění.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Spotřeba: 313 g/kWh&lt;/strong&gt; - Ekonomický provoz s ohledem na výkon.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hladina hluku: 76 dB&lt;/strong&gt; (Lpa), &lt;strong&gt;97 dB&lt;/strong&gt; (Lwa) - Přiměřený hluk vzhledem k výkonové třídě.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hmotnost: 89,5 kg&lt;/strong&gt; - Stabilní základ pro bezpečný provoz.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrocentrála Procraft GP70&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;2 rukojeti, 2 kola&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrická zástrčka&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Klíč na svíčku&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Balení: karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Záložní &lt;strong&gt;zdroj &lt;/strong&gt;energie pro domácnosti, chaty nebo farmy&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napájení &lt;/strong&gt;elektrického nářadí a strojů na stavbách&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; spotřebičů v místech bez elektrické sítě&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Napájení indukčních a citlivých zařízení díky &lt;strong&gt;AVR&lt;/strong&gt; stabilizaci&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Procraft GP70&lt;/strong&gt; je robustní a výkonná elektrocentrála, která spojuje vysoký výkon, dlouhou výdrž a stabilní provoz&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934252484</EAN>
     <SHORT_DESCRIPTION>Součástí balení: elektrická zástrčka, 2 rukojeti, 2 kola, klíč na svíčku. Elektronický start Napětí (V) 220-240/12 Maximální výkon generátoru (kW) 6,5 Trvalý výkon generátoru (kW) 6 Síťová ochrana AVR Objem palivové nádrže (l) 25</SHORT_DESCRIPTION>
@@ -32976,12 +32908,12 @@
     <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Elektrocentrála benzínová mod.GP70">https://media.procraft.cz/goods/images/DIawavBSL9cNqfGuwXzytDPJjus8lPAzOKmIc33n.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP70 2">https://media.procraft.cz/goods/images/Pk71YYyxsAhH1Dz3hn4kqo9lmOM9DPcRhkZWL7AM.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP70 3">https://media.procraft.cz/goods/images/mf2Uo5bubp2wGzdi9GSsUSe8pna5twmWFF1lnO8J.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP70 4">https://media.procraft.cz/goods/images/foN5YluR1BVuxXw5cm0JN2sk8KbG2xZM6QMeYxrj.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP70 5">https://media.procraft.cz/goods/images/JuyOlbnvi8CVefY9AxZ7FXIrKgvPsEo21eJik5e9.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP70 6">https://media.procraft.cz/goods/images/Z56FoQfIaRlwqeaG8L9nPLV7VRrW0x83uNeztIMj.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP70">https://media.procraft.cz/goods/images/DIawavBSL9cNqfGuwXzytDPJjus8lPAzOKmIc33n.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP70 2">https://media.procraft.cz/goods/images/Pk71YYyxsAhH1Dz3hn4kqo9lmOM9DPcRhkZWL7AM.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP70 3">https://media.procraft.cz/goods/images/mf2Uo5bubp2wGzdi9GSsUSe8pna5twmWFF1lnO8J.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP70 4">https://media.procraft.cz/goods/images/foN5YluR1BVuxXw5cm0JN2sk8KbG2xZM6QMeYxrj.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP70 5">https://media.procraft.cz/goods/images/JuyOlbnvi8CVefY9AxZ7FXIrKgvPsEo21eJik5e9.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP70 6">https://media.procraft.cz/goods/images/Z56FoQfIaRlwqeaG8L9nPLV7VRrW0x83uNeztIMj.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -33026,7 +32958,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický výkon LwA</NAME>
-        <VALUE>85 dB(A)</VALUE>
+        <VALUE>97 dB(A)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Objem motoru</NAME>
@@ -33054,31 +32986,9 @@
   </SHOPITEM>
   <SHOPITEM>
     <CODE>GP80</CODE>
-    <NAME>Elektrocentrála benzínová mod.GP80</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Elektrocentr&amp;aacute;la benz&amp;iacute;nov&amp;aacute; mod.GP80&lt;/h3&gt;
-&lt;p&gt;Elektrocentr&amp;aacute;la Procraft GP80 je určena k použit&amp;iacute; jako nez&amp;aacute;visl&amp;yacute; gener&amp;aacute;tor elektrick&amp;eacute;ho proudu při v&amp;yacute;padc&amp;iacute;ch elektřiny, jako zdroj energie při stavebnictv&amp;iacute;, v dom&amp;aacute;cnosti, kde nen&amp;iacute; elektrick&amp;aacute; s&amp;iacute;ť dostupn&amp;aacute;. D&amp;iacute;ky vysok&amp;eacute;mu v&amp;yacute;konu umožňuje nap&amp;aacute;jen&amp;iacute; nejen dom&amp;aacute;c&amp;iacute;ch spotřebičů, ale i spotřebičů indukčn&amp;iacute;ho typu. Elektrocentr&amp;aacute;la m&amp;aacute; palivovou n&amp;aacute;drž o objemu &lt;strong&gt;25 l&lt;/strong&gt;, č&amp;iacute;m zaruč&amp;iacute; dlouh&amp;yacute; nepřetržit&amp;yacute; provoz. Elektronick&amp;yacute; start zaji&amp;scaron;ťuje rychl&amp;eacute; spu&amp;scaron;těn&amp;iacute; benzinov&amp;eacute;ho motoru. Robustn&amp;iacute; ochrann&amp;yacute; r&amp;aacute;m umožňuje použit&amp;iacute; elektrocentr&amp;aacute;ly v jak&amp;yacute;koliv podm&amp;iacute;nk&amp;aacute;ch a taky usnadňuje transportov&amp;aacute;n&amp;iacute;. Souč&amp;aacute;st&amp;iacute; dod&amp;aacute;vky jsou elektrick&amp;aacute; z&amp;aacute;strčka, 2 rukojeti, 2 kola, kl&amp;iacute;č na sv&amp;iacute;čku. Balen&amp;iacute; karton. Přepětov&amp;aacute; ochrana AVR.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;V&amp;yacute;kon: 7,0 kW&lt;/strong&gt;&amp;nbsp;trval&amp;yacute; /&lt;strong&gt; 7,5 kW&lt;/strong&gt;&amp;nbsp;maxim&amp;aacute;ln&amp;iacute; -&amp;nbsp;Bez probl&amp;eacute;mů zvl&amp;aacute;dne nap&amp;aacute;jet dom&amp;aacute;c&amp;iacute; spotřebiče i silov&amp;eacute; n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Napět&amp;iacute;: 220&amp;ndash;&lt;strong&gt;240 V&lt;/strong&gt; / &lt;strong&gt;12 V&lt;/strong&gt;&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Pro klasick&amp;eacute; i &lt;strong&gt;12 V&lt;/strong&gt; spotřebiče a n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Frekvence: 50 Hz&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Standardn&amp;iacute; v&amp;yacute;stup kompatibiln&amp;iacute; s evropsk&amp;yacute;mi zař&amp;iacute;zen&amp;iacute;mi.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Objem n&amp;aacute;drže: 25 litrů&lt;/strong&gt; - Umožňuje dlouh&amp;yacute; nepřetržit&amp;yacute; při spotřebě &lt;strong&gt;3,5 l&lt;/strong&gt;/h.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Elektronick&amp;yacute; start&lt;/strong&gt;&amp;nbsp;- Rychl&amp;eacute; a pohodln&amp;eacute; spu&amp;scaron;těn&amp;iacute; bez n&amp;aacute;mahy.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;AVR&lt;/strong&gt;&amp;nbsp;(automatick&amp;aacute; regulace napět&amp;iacute;) -&amp;nbsp;Chr&amp;aacute;n&amp;iacute; připojen&amp;eacute; zař&amp;iacute;zen&amp;iacute; před kol&amp;iacute;s&amp;aacute;n&amp;iacute;m napět&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Robustn&amp;iacute; r&amp;aacute;m + transportn&amp;iacute; sada&amp;nbsp;&lt;/strong&gt;- Pevn&amp;aacute; konstrukce, dvě rukojeti a kolečka pro snadn&amp;eacute; přem&amp;iacute;stěn&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hladina hluku: 76 dB&lt;/strong&gt;&amp;nbsp;(Lpa),&amp;nbsp;&lt;strong&gt;85 dB&lt;/strong&gt;&amp;nbsp;(Lwa) -&amp;nbsp;Přiměřen&amp;yacute; hluk vzhledem k v&amp;yacute;konov&amp;eacute; tř&amp;iacute;dě.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hmotnost: &lt;strong&gt;93,3 kg&lt;/strong&gt;&lt;/strong&gt;&amp;nbsp;-&amp;nbsp;Stabiln&amp;iacute; z&amp;aacute;klad pro bezpečn&amp;yacute; provoz.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Elektrocentr&amp;aacute;la Procraft GP80&lt;/p&gt;
-&lt;p&gt;2 rukojeti, 2 kola&lt;/p&gt;
-&lt;p&gt;Elektrick&amp;aacute; z&amp;aacute;strčka&lt;/p&gt;
-&lt;p&gt;Kl&amp;iacute;č na sv&amp;iacute;čku&lt;/p&gt;
-&lt;p&gt;Balen&amp;iacute;: karton&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Z&amp;aacute;ložn&amp;iacute;&amp;nbsp;&lt;strong&gt;zdroj&amp;nbsp;&lt;/strong&gt;energie pro dom&amp;aacute;cnosti, chaty nebo farmy&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nap&amp;aacute;jen&amp;iacute;&amp;nbsp;&lt;/strong&gt;elektrick&amp;eacute;ho n&amp;aacute;řad&amp;iacute; a strojů na stavb&amp;aacute;ch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt;&amp;nbsp;spotřebičů v m&amp;iacute;stech bez elektrick&amp;eacute; s&amp;iacute;tě&lt;/p&gt;
-&lt;p&gt;Nap&amp;aacute;jen&amp;iacute; indukčn&amp;iacute;ch a citliv&amp;yacute;ch zař&amp;iacute;zen&amp;iacute; d&amp;iacute;ky&amp;nbsp;&lt;strong&gt;AVR&lt;/strong&gt;&amp;nbsp;stabilizaci&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Procraft GP80&lt;/strong&gt; je robustn&amp;iacute; a v&amp;yacute;konn&amp;aacute; elektrocentr&amp;aacute;la, kter&amp;aacute; spojuje vysok&amp;yacute; v&amp;yacute;kon, dlouhou v&amp;yacute;drž a stabiln&amp;iacute; provoz. D&amp;iacute;ky velk&amp;eacute; n&amp;aacute;drži, AVR ochraně a snadn&amp;eacute; přepravě je ide&amp;aacute;ln&amp;iacute;m ře&amp;scaron;en&amp;iacute;m pro n&amp;aacute;ročn&amp;eacute; uživatele i profesion&amp;aacute;ln&amp;iacute; nasazen&amp;iacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <NAME>Benzínová elektrocentrála Procraft GP80</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Benzínová elektrocentrála Procraft GP80&lt;/h3&gt;
+&lt;p&gt;Elektrocentrála Procraft GP80 je určena k použití jako nezávislý generátor elektrického proudu při výpadcích elektřiny, jako zdroj energie při stavebnictví, v domácnosti, kde není elektrická síť dostupná. Díky vysokému výkonu umožňuje napájení nejen domácích spotřebičů, ale i spotřebičů indukčního typu. Elektrocentrála má palivovou nádrž o objemu &lt;strong&gt;25 l&lt;/strong&gt;, čím zaručí dlouhý nepřetržitý provoz. Elektronický start zajišťuje rychlé spuštění benzinového motoru. Robustní ochranný rám umožňuje použití elektrocentrály v jakýkoliv podmínkách a taky usnadňuje transportování. Balení karton. Díky velké nádrži, AVR ochraně a snadné přepravě je ideálním řešením pro náročné uživatele i profesionální nasazení.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Přepětová ochrana AVR.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Výkon: 7,0 kW&lt;/strong&gt; trvalý /&lt;strong&gt; 7,5 kW&lt;/strong&gt; maximální - Bez problémů zvládne napájet domácí spotřebiče i silové nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napětí: 220–240 V / 12 V&lt;/strong&gt; - Pro klasické i 12V spotřebiče a nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Frekvence: 50 Hz&lt;/strong&gt; - Standardní výstup kompatibilní s evropskými zařízeními.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Objem nádrže: 25 litrů&lt;/strong&gt; - Umožňuje dlouhý nepřetržitý při spotřebě 3,5 l/h.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Elektronický start&lt;/strong&gt; - Rychlé a pohodlné spuštění bez námahy.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;AVR&lt;/strong&gt; (automatická regulace napětí) - Chrání připojené zařízení před kolísáním napětí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Robustní rám + transportní sada &lt;/strong&gt;- Pevná konstrukce, dvě rukojeti a kolečka pro snadné přemístění.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hladina hluku: 76 dB&lt;/strong&gt; (Lpa), &lt;strong&gt;97 dB&lt;/strong&gt; (Lwa) - Přiměřený hluk vzhledem k výkonové třídě.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hmotnost: 93,3 kg&lt;/strong&gt; - Stabilní základ pro bezpečný provoz.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrocentrála Procraft GP80&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;2 rukojeti, 2 kola&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrická zástrčka&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Klíč na svíčku&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Balení: karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Záložní &lt;strong&gt;zdroj &lt;/strong&gt;energie pro domácnosti, chaty nebo farmy&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napájení &lt;/strong&gt;elektrického nářadí a strojů na stavbách&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; spotřebičů v místech bez elektrické sítě&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Napájení indukčních a citlivých zařízení díky &lt;strong&gt;AVR&lt;/strong&gt; stabilizaci&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Procraft GP80&lt;/strong&gt; je robustní a výkonná elektrocentrála, která spojuje vysoký výkon, dlouhou výdrž a stabilní provoz&lt;/li&gt;&lt;li&gt;Součástí dodávky jsou elektrická zástrčka, 2 rukojeti, 2 kola, klíč na svíčku&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934252491</EAN>
     <SHORT_DESCRIPTION>Součástí balení: elektrická zástrčka, 2 rukojeti, 2 kola, klíč na svíčku. Elektronický start Napětí (V) 220-240/12 Maximální výkon generátoru (kW) 7,5 Trvalý výkon generátoru (kW) 7 Síťová ochrana AVR</SHORT_DESCRIPTION>
@@ -33099,12 +33009,12 @@
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Elektrocentrála benzínová mod.GP80">https://media.procraft.cz/goods/images/UXol4Rjh2hGU6aeghEgXEKtezL8c7jwfzp6wb6vq.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP80 2">https://media.procraft.cz/goods/images/cpvahJUjGl95SQ54V9qvbHeWoGxXsfVWo3SLOUxO.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP80 3">https://media.procraft.cz/goods/images/qCQRgCiT45UuT9dKAKnVGDt3O3vnkoogig9RMIoG.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP80 4">https://media.procraft.cz/goods/images/MsLqIvWsi6YvHgu5XwLGMSwieYL6ejYPMN7XRvH2.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP80 5">https://media.procraft.cz/goods/images/bW4XQY4D5xDJrd6kAYwMVq0YanRxyKOvKEk4Nd59.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP80 6">https://media.procraft.cz/goods/images/My7DHlCkMq0vk9SteNCzsCW8iu0fxo3QYrATWmA0.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP80">https://media.procraft.cz/goods/images/UXol4Rjh2hGU6aeghEgXEKtezL8c7jwfzp6wb6vq.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP80 2">https://media.procraft.cz/goods/images/cpvahJUjGl95SQ54V9qvbHeWoGxXsfVWo3SLOUxO.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP80 3">https://media.procraft.cz/goods/images/qCQRgCiT45UuT9dKAKnVGDt3O3vnkoogig9RMIoG.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP80 4">https://media.procraft.cz/goods/images/MsLqIvWsi6YvHgu5XwLGMSwieYL6ejYPMN7XRvH2.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP80 5">https://media.procraft.cz/goods/images/bW4XQY4D5xDJrd6kAYwMVq0YanRxyKOvKEk4Nd59.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP80 6">https://media.procraft.cz/goods/images/My7DHlCkMq0vk9SteNCzsCW8iu0fxo3QYrATWmA0.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -33149,7 +33059,7 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Akustický výkon LwA</NAME>
-        <VALUE>87 dB(A)</VALUE>
+        <VALUE>97 dB(A)</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Objem motoru</NAME>
@@ -33177,7 +33087,7 @@
   </SHOPITEM>
   <SHOPITEM>
     <CODE>GP85</CODE>
-    <NAME>Elektrocentrála benzínová mod.GP85</NAME>
+    <NAME>Benzínová elektrocentrála Procraft GP85</NAME>
     <DESCRIPTION>&lt;p&gt;&lt;h3 class="mb-2"&gt;Elektrocentr&amp;aacute;la benz&amp;iacute;nov&amp;aacute; mod.GP85&lt;/h3&gt;
 &lt;p&gt;Elektrocentr&amp;aacute;la Procraft GP85 je určena k použit&amp;iacute; jako nez&amp;aacute;visl&amp;yacute; gener&amp;aacute;tor elektrick&amp;eacute;ho proudu při v&amp;yacute;padc&amp;iacute;ch elektřiny, jako zdroj energie při stavebnictv&amp;iacute;, v dom&amp;aacute;cnosti, kde nen&amp;iacute; elektrick&amp;aacute; s&amp;iacute;ť dostupn&amp;aacute;. D&amp;iacute;ky vysok&amp;eacute;mu v&amp;yacute;konu umožňuje nap&amp;aacute;jen&amp;iacute; nejen dom&amp;aacute;c&amp;iacute;ch spotřebičů, ale i spotřebičů indukčn&amp;iacute;ho typu. Elektrocentr&amp;aacute;la m&amp;aacute; palivovou n&amp;aacute;drž o objemu &lt;strong&gt;25 l&lt;/strong&gt;, č&amp;iacute;m zaruč&amp;iacute; dlouh&amp;yacute; nepřetržit&amp;yacute; provoz. Elektronick&amp;yacute; start zaji&amp;scaron;ťuje rychl&amp;eacute; spu&amp;scaron;těn&amp;iacute; benzinov&amp;eacute;ho motoru. Robustn&amp;iacute; ochrann&amp;yacute; r&amp;aacute;m umožňuje použit&amp;iacute; elektrocentr&amp;aacute;ly v jak&amp;yacute;koliv podm&amp;iacute;nk&amp;aacute;ch a taky usnadňuje transportov&amp;aacute;n&amp;iacute;. Souč&amp;aacute;st&amp;iacute; dod&amp;aacute;vky jsou elektrick&amp;aacute; z&amp;aacute;strčka, 2 rukojeti, 2 kola, kl&amp;iacute;č na sv&amp;iacute;čku. Balen&amp;iacute; karton. Přepětov&amp;aacute; ochrana AVR.&lt;/p&gt;
 &lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
@@ -33222,9 +33132,9 @@
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
-      <IMAGE description="Elektrocentrála benzínová mod.GP85">https://media.procraft.cz/goods/images/JbXlocizMJrvZcJIfouUDD48FlK0DTaEz62PXTqq.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP85 2">https://media.procraft.cz/goods/images/nCY0B9OxgO5GTggCT8A6XpdwQK6JzTkTullQqyiP.jpg</IMAGE>
-      <IMAGE description="Elektrocentrála benzínová mod.GP85 3">https://media.procraft.cz/goods/images/fOpqfcSkXpvwFKlxUHysCluq3GZRRUikd0HJsuOd.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP85">https://media.procraft.cz/goods/images/JbXlocizMJrvZcJIfouUDD48FlK0DTaEz62PXTqq.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP85 2">https://media.procraft.cz/goods/images/nCY0B9OxgO5GTggCT8A6XpdwQK6JzTkTullQqyiP.jpg</IMAGE>
+      <IMAGE description="Benzínová elektrocentrála Procraft GP85 3">https://media.procraft.cz/goods/images/fOpqfcSkXpvwFKlxUHysCluq3GZRRUikd0HJsuOd.jpg</IMAGE>
     </IMAGES>
     <INFORMATION_PARAMETERS>
       <INFORMATION_PARAMETER>
@@ -34893,7 +34803,7 @@
     <CODE>BR16-3/8</CODE>
     <NAME>Vodicí lišta Procraft BR16-3/8</NAME>
     <DESCRIPTION>&lt;p&gt;&lt;h3 class="PDq2pG_selectionAnchorContainer" data-section-id="5jo584" data-start="0" data-end="51"&gt;Vodic&amp;iacute; li&amp;scaron;ta Procraft BR16-3/8 pro K2000, 16"&lt;/h3&gt;
-&lt;p data-start="53" data-end="267"&gt;Origin&amp;aacute;ln&amp;iacute; vodic&amp;iacute; li&amp;scaron;ta Procraft BR16-3/8 určen&amp;aacute; pro aku řetězovou pilu &lt;strong data-start="125" data-end="145"&gt;Procraft K2000, &lt;/strong&gt;&lt;strong&gt;PCA42/2&lt;/strong&gt;&lt;strong data-start="125" data-end="145"&gt;.&lt;/strong&gt;&amp;nbsp;Li&amp;scaron;ta o d&amp;eacute;lce &lt;strong data-start="161" data-end="176"&gt;16" (&lt;strong&gt;40 cm&lt;/strong&gt;)&lt;/strong&gt; zaji&amp;scaron;ťuje přesn&amp;eacute; veden&amp;iacute; řetězu, stabiln&amp;iacute; řez a vysokou odolnost při pravideln&amp;eacute;m použ&amp;iacute;v&amp;aacute;n&amp;iacute;.&lt;/p&gt;
+&lt;p data-start="53" data-end="267"&gt;Origin&amp;aacute;ln&amp;iacute; vodic&amp;iacute; li&amp;scaron;ta Procraft BR16-3/8 určen&amp;aacute; pro řetězovou pilu &lt;strong data-start="125" data-end="145"&gt;Procraft K2000, &lt;/strong&gt;&lt;strong&gt;PCA42/2&lt;/strong&gt;&lt;strong data-start="125" data-end="145"&gt;.&lt;/strong&gt;&amp;nbsp;Li&amp;scaron;ta o d&amp;eacute;lce &lt;strong data-start="161" data-end="176"&gt;16" (&lt;strong&gt;40 cm&lt;/strong&gt;)&lt;/strong&gt; zaji&amp;scaron;ťuje přesn&amp;eacute; veden&amp;iacute; řetězu, stabiln&amp;iacute; řez a vysokou odolnost při pravideln&amp;eacute;m použ&amp;iacute;v&amp;aacute;n&amp;iacute;.&lt;/p&gt;
 &lt;p data-start="269" data-end="292"&gt;&lt;strong data-start="269" data-end="292"&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul data-start="293" data-end="593"&gt;
 &lt;li data-section-id="yxywja" data-start="293" data-end="327"&gt;Origin&amp;aacute;ln&amp;iacute; vodic&amp;iacute; li&amp;scaron;ta Procraft&lt;/li&gt;
@@ -36850,7 +36760,7 @@
   <SHOPITEM>
     <CODE>PSS1900</CODE>
     <NAME>Pila ocaska Procraft PSS1900</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(119, 119, 119);"&gt;Pokosová pila Procraft PSS1900 je určena k řezání dřeva, kovu a plastu. Silný motor s příkonem &lt;strong&gt;900 W&lt;/strong&gt; a vysokých otáček až 2800 zaručuje vysoký řezný výkon. Regulace otáček umožňuje nastavení optimálních parametrů při práci s různými materiály. Rychloupínací sklíčidlo umožňuje snadnou a rychlou výměnu pilových listů. Díky konstrukci a nízké hmotnosti zajišťuje možnost práci ve stísněných prostorech. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je pilový list&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(119, 119, 119);"&gt;Pila ocaska Procraft PSS1900 je určena k řezání dřeva, kovu a plastu. Silný motor s příkonem &lt;strong&gt;900 W&lt;/strong&gt; a vysokých otáček až 2800 zaručuje vysoký řezný výkon. Regulace otáček umožňuje nastavení optimálních parametrů při práci s různými materiály. Rychloupínací sklíčidlo umožňuje snadnou a rychlou výměnu pilových listů. Díky konstrukci a nízké hmotnosti zajišťuje možnost práci ve stísněných prostorech. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je pilový list&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934252972</EAN>
     <SHORT_DESCRIPTION>Součástí balení: pilový list. Regulace otáček, rychloupínání Příkon (W) 900 Otáčky (ot./min) 0-2800 Max. hloubka řezání dřevo (mm) 150 Hmotnost (kg) 3</SHORT_DESCRIPTION>
@@ -38296,30 +38206,11 @@
   <SHOPITEM>
     <CODE>DP35</CODE>
     <NAME>Dieselová elektrocentrála Procraft DP35</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Dieselov&amp;aacute; elektrocentr&amp;aacute;la Procraft DP35&lt;/h3&gt;
-&lt;p&gt;Robustn&amp;iacute; a spolehliv&amp;aacute; dieselov&amp;aacute; elektrocentr&amp;aacute;la Procraft DP35 slouž&amp;iacute; jako nez&amp;aacute;visl&amp;yacute; zdroj elektrick&amp;eacute;ho proudu pro stavbu, dom&amp;aacute;cnost i nouzov&amp;eacute; situace. D&amp;iacute;ky vysok&amp;eacute;mu v&amp;yacute;konu a &amp;uacute;sporn&amp;eacute;mu provozu zvl&amp;aacute;dne nap&amp;aacute;jet běžn&amp;eacute; i v&amp;yacute;konněj&amp;scaron;&amp;iacute; spotřebiče, a to po dlouhou dobu bez přeru&amp;scaron;en&amp;iacute;.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;V&amp;yacute;kon: 3,0 kW trval&amp;yacute; / 3,3 kW max&lt;/strong&gt; -&amp;nbsp;Zvl&amp;aacute;dne nap&amp;aacute;jet vět&amp;scaron;inu běžn&amp;yacute;ch spotřebičů i n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Napět&amp;iacute;: 220&amp;ndash;&lt;strong&gt;240 V&lt;/strong&gt; / &lt;strong&gt;12 V&lt;/strong&gt;&lt;/strong&gt; (jednof&amp;aacute;zov&amp;aacute;) -&amp;nbsp;Možnost připojen&amp;iacute; jak dom&amp;aacute;c&amp;iacute;ch spotřebičů, tak zař&amp;iacute;zen&amp;iacute; na &lt;strong&gt;12 V&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Palivo: Diesel&lt;/strong&gt; -&amp;nbsp;&amp;Uacute;sporněj&amp;scaron;&amp;iacute; a vhodněj&amp;scaron;&amp;iacute; pro dlouhodob&amp;yacute; provoz než benz&amp;iacute;n.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Objem n&amp;aacute;drže: &lt;strong&gt;12,5 l&lt;/strong&gt;&lt;/strong&gt; -&amp;nbsp;Zaji&amp;scaron;ťuje dlouh&amp;yacute; provoz bez nutnosti čast&amp;eacute;ho doplňov&amp;aacute;n&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Elektronick&amp;yacute; start&lt;/strong&gt; -&amp;nbsp;Rychl&amp;eacute; a pohodln&amp;eacute; spu&amp;scaron;těn&amp;iacute; bez n&amp;aacute;mahy.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Robustn&amp;iacute; kovov&amp;yacute; r&amp;aacute;m&lt;/strong&gt; -&amp;nbsp;Chr&amp;aacute;n&amp;iacute; stroj a usnadňuje manipulaci i v n&amp;aacute;ročn&amp;eacute;m ter&amp;eacute;nu.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hmotnost: &lt;strong&gt;72 kg&lt;/strong&gt;&lt;/strong&gt; -&amp;nbsp;Stabiln&amp;iacute; z&amp;aacute;klad pro bezpečn&amp;yacute; provoz.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Elektrocentr&amp;aacute;la Procraft DP35&lt;/p&gt;
-&lt;p&gt;Elektrick&amp;aacute; z&amp;aacute;suvka&lt;/p&gt;
-&lt;p&gt;Kl&amp;iacute;č na sv&amp;iacute;čku&lt;/p&gt;
-&lt;p&gt;Balen&amp;iacute;: karton&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Z&amp;aacute;ložn&amp;iacute;&lt;strong&gt; zdroj&lt;/strong&gt; elektrick&amp;eacute; energie pro dom&amp;aacute;cnosti, chalupy, zahrady&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nap&amp;aacute;jen&amp;iacute;&lt;/strong&gt; elektrick&amp;eacute;ho n&amp;aacute;řad&amp;iacute; a zař&amp;iacute;zen&amp;iacute; na stavb&amp;aacute;ch a mont&amp;aacute;ž&amp;iacute;ch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; indukčn&amp;iacute;ch spotřebičů a citlivěj&amp;scaron;&amp;iacute; elektroniky&lt;/p&gt;
-&lt;p&gt;Situace, kde nen&amp;iacute; dostupn&amp;aacute; elektrick&amp;aacute; s&amp;iacute;ť nebo hroz&amp;iacute; &lt;strong&gt;v&amp;yacute;padky proudu&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Procraft DP35&lt;/strong&gt; je v&amp;yacute;konn&amp;aacute; dieselov&amp;aacute; elektrocentr&amp;aacute;la určen&amp;aacute; pro n&amp;aacute;ročn&amp;eacute; podm&amp;iacute;nky a dlouhodob&amp;eacute; použit&amp;iacute;. Nab&amp;iacute;z&amp;iacute; solidn&amp;iacute; v&amp;yacute;kon, &amp;uacute;sporn&amp;yacute; chod, jednoduch&amp;eacute; ovl&amp;aacute;d&amp;aacute;n&amp;iacute; a spolehliv&amp;yacute; elektronick&amp;yacute; start. Ide&amp;aacute;ln&amp;iacute; volba pro každ&amp;eacute;ho, kdo potřebuje nez&amp;aacute;visl&amp;yacute; zdroj elektřiny s dlouhou v&amp;yacute;drž&amp;iacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Dieselová elektrocentrála Procraft DP35&lt;/h3&gt;
+&lt;p&gt;Robustní a spolehlivá dieselová elektrocentrála Procraft DP35 slouží jako nezávislý zdroj elektrického proudu pro stavbu, domácnost i nouzové situace. Nabízí solidní výkon, úsporný chod, jednoduché ovládání a spolehlivý elektronický start. Ideální volba pro každého, kdo potřebuje nezávislý zdroj elektřiny s dlouhou výdrží.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Díky vysokému výkonu a úspornému provozu zvládne napájet běžné i výkonnější spotřebiče, a to po dlouhou dobu bez přerušení.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Výkon: 3,0 kW trvalý / 3,3 kW max&lt;/strong&gt; - Zvládne napájet většinu běžných spotřebičů i nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napětí: 220–240 V / 12 V&lt;/strong&gt; (jednofázová) - Možnost připojení jak domácích spotřebičů, tak zařízení na 12 V.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Palivo: Diesel&lt;/strong&gt; - Úspornější a vhodnější pro dlouhodobý provoz než benzín.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Objem nádrže: 12,5 l&lt;/strong&gt; - Zajišťuje dlouhý provoz bez nutnosti častého doplňování.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Elektronický start&lt;/strong&gt; - Rychlé a pohodlné spuštění bez námahy.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Robustní kovový rám&lt;/strong&gt; - Chrání stroj a usnadňuje manipulaci i v náročném terénu.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hmotnost: 72 kg&lt;/strong&gt; - Stabilní základ pro bezpečný provoz.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrocentrála Procraft DP35&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrická zásuvka&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Balení: karton&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Záložní&lt;strong&gt; zdroj&lt;/strong&gt; elektrické energie pro domácnosti, chalupy, zahrady&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napájení&lt;/strong&gt; elektrického nářadí a zařízení na stavbách a montážích&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; indukčních spotřebičů a citlivější elektroniky&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Situace, kde není dostupná elektrická síť nebo hrozí &lt;strong&gt;výpadky proudu&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Procraft DP35&lt;/strong&gt; je výkonná dieselová elektrocentrála určená pro náročné podmínky a dlouhodobé použití&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934299755</EAN>
-    <SHORT_DESCRIPTION>Součástí balení: elektrická zástrčka, klíč na svíčku. Elektronický start Napětí (V) 220-240/12V Počet fází: jednofázové Trvalý výkon generátoru (kW) 3 Maximální výkon generátoru (kW) 3,3</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Součástí balení: elektrická zástrčka. Elektronický start Napětí (V) 220-240/12V Počet fází: jednofázové Trvalý výkon generátoru (kW) 3 Maximální výkon generátoru (kW) 3,3</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>15000</PRICE>
     <STANDARD_PRICE>15000</STANDARD_PRICE>
@@ -38396,27 +38287,8 @@
   <SHOPITEM>
     <CODE>DP55</CODE>
     <NAME>Dieselová elektrocentrála Procraft DP55</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Dieselov&amp;aacute; elektrocentr&amp;aacute;la Procraft DP55&lt;/h3&gt;
-&lt;p&gt;Dieselov&amp;aacute; elektrocentr&amp;aacute;la Procraft DP55 je určena k použit&amp;iacute; jako nez&amp;aacute;visl&amp;yacute; gener&amp;aacute;tor elektrick&amp;eacute;ho proudu při v&amp;yacute;padc&amp;iacute;ch elektřiny, jako zdroj energie při stavebnictv&amp;iacute;, v dom&amp;aacute;cnosti, kde nen&amp;iacute; elektrick&amp;aacute; s&amp;iacute;ť dostupn&amp;aacute;. V&amp;yacute;hodou je niž&amp;scaron;&amp;iacute; spotřeba paliva a dlouhodoběj&amp;scaron;&amp;iacute; použit&amp;iacute; než u benzinov&amp;yacute;ch elektrocentr&amp;aacute;l. D&amp;iacute;ky vysok&amp;eacute;mu v&amp;yacute;konu umožňuje nap&amp;aacute;jen&amp;iacute; nejen dom&amp;aacute;c&amp;iacute;ch spotřebičů, ale i spotřebičů indukčn&amp;iacute;ho typu. Elektrocentr&amp;aacute;la m&amp;aacute; palivovou n&amp;aacute;drž o objemu &lt;strong&gt;12,5 l&lt;/strong&gt;, č&amp;iacute;m zaruč&amp;iacute; dlouh&amp;yacute; nepřetržit&amp;yacute; provoz. Elektronick&amp;yacute; start zaji&amp;scaron;ťuje rychl&amp;eacute; spu&amp;scaron;těn&amp;iacute; motoru. Robustn&amp;iacute; ochrann&amp;yacute; r&amp;aacute;m umožňuje použit&amp;iacute; elektrocentr&amp;aacute;ly v jak&amp;yacute;koliv podm&amp;iacute;nk&amp;aacute;ch a taky usnadňuje transportov&amp;aacute;n&amp;iacute;. Souč&amp;aacute;st&amp;iacute; dod&amp;aacute;vky je elektrick&amp;aacute; z&amp;aacute;strčka, kl&amp;iacute;č na sv&amp;iacute;čku. Balen&amp;iacute; karton.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;V&amp;yacute;kon: 4.5 kW trval&amp;yacute; / 5.0 kW max&lt;/strong&gt; -&amp;nbsp;Zvl&amp;aacute;dne nap&amp;aacute;jet vět&amp;scaron;inu běžn&amp;yacute;ch spotřebičů i n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Napět&amp;iacute;: 220&amp;ndash;&lt;strong&gt;240 V&lt;/strong&gt; &lt;/strong&gt;(jednof&amp;aacute;zov&amp;eacute;) - Možnost připojen&amp;iacute; jak dom&amp;aacute;c&amp;iacute;ch spotřebičů.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Palivo: Diesel&lt;/strong&gt; -&amp;nbsp;&amp;Uacute;sporněj&amp;scaron;&amp;iacute; a vhodněj&amp;scaron;&amp;iacute; pro dlouhodob&amp;yacute; provoz než benz&amp;iacute;n.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Objem n&amp;aacute;drže: &lt;strong&gt;12,5 l&lt;/strong&gt;&lt;/strong&gt; -&amp;nbsp;Zaji&amp;scaron;ťuje dlouh&amp;yacute; provoz bez nutnosti čast&amp;eacute;ho doplňov&amp;aacute;n&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Elektronick&amp;yacute; start&lt;/strong&gt; -&amp;nbsp;Rychl&amp;eacute; a pohodln&amp;eacute; spu&amp;scaron;těn&amp;iacute; bez n&amp;aacute;mahy.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Robustn&amp;iacute; kovov&amp;yacute; r&amp;aacute;m&lt;/strong&gt; -&amp;nbsp;Chr&amp;aacute;n&amp;iacute; stroj a usnadňuje manipulaci i v n&amp;aacute;ročn&amp;eacute;m ter&amp;eacute;nu.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hmotnost: &lt;strong&gt;111 kg&lt;/strong&gt;&lt;/strong&gt; -&amp;nbsp;Stabiln&amp;iacute; z&amp;aacute;klad pro bezpečn&amp;yacute; provoz.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Elektrocentr&amp;aacute;la Procraft DP55&lt;/p&gt;
-&lt;p&gt;Elektrick&amp;aacute; z&amp;aacute;suvka&lt;/p&gt;
-&lt;p&gt;Kl&amp;iacute;č na sv&amp;iacute;čku&lt;/p&gt;
-&lt;p&gt;Balen&amp;iacute;: karton&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Z&amp;aacute;ložn&amp;iacute;&lt;strong&gt; zdroj&lt;/strong&gt; elektrick&amp;eacute; energie pro dom&amp;aacute;cnosti, chalupy, zahrady&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nap&amp;aacute;jen&amp;iacute;&lt;/strong&gt; elektrick&amp;eacute;ho n&amp;aacute;řad&amp;iacute; a zař&amp;iacute;zen&amp;iacute; na stavb&amp;aacute;ch a mont&amp;aacute;ž&amp;iacute;ch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; indukčn&amp;iacute;ch spotřebičů a citlivěj&amp;scaron;&amp;iacute; elektroniky&lt;/p&gt;
-&lt;p&gt;Situace, kde nen&amp;iacute; dostupn&amp;aacute; elektrick&amp;aacute; s&amp;iacute;ť nebo hroz&amp;iacute; &lt;strong&gt;v&amp;yacute;padky proudu&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Procraft DP55&lt;/strong&gt;&amp;nbsp;je v&amp;yacute;konn&amp;aacute; dieselov&amp;aacute; elektrocentr&amp;aacute;la určen&amp;aacute; pro n&amp;aacute;ročn&amp;eacute; podm&amp;iacute;nky a dlouhodob&amp;eacute; použit&amp;iacute;. Nab&amp;iacute;z&amp;iacute; solidn&amp;iacute; v&amp;yacute;kon, &amp;uacute;sporn&amp;yacute; chod, jednoduch&amp;eacute; ovl&amp;aacute;d&amp;aacute;n&amp;iacute; a spolehliv&amp;yacute; elektronick&amp;yacute; start. Ide&amp;aacute;ln&amp;iacute; volba pro každ&amp;eacute;ho, kdo potřebuje nez&amp;aacute;visl&amp;yacute; zdroj elektřiny s dlouhou v&amp;yacute;drž&amp;iacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Dieselová elektrocentrála Procraft DP55&lt;/h3&gt;
+&lt;p&gt;Dieselová elektrocentrála Procraft DP55 je určena k použití jako nezávislý generátor elektrického proudu při výpadcích elektřiny, jako zdroj energie při stavebnictví, v domácnosti, kde není elektrická síť dostupná. Výhodou je nižší spotřeba paliva a dlouhodobější použití než u benzinových elektrocentrál. Díky vysokému výkonu umožňuje napájení nejen domácích spotřebičů, ale i spotřebičů indukčního typu. Elektrocentrála má palivovou nádrž o objemu &lt;strong&gt;12,5 l&lt;/strong&gt;, čím zaručí dlouhý nepřetržitý provoz. Elektronický start zajišťuje rychlé spuštění motoru. Robustní ochranný rám umožňuje použití elektrocentrály v jakýkoliv podmínkách a taky usnadňuje transportování. Nabízí solidní výkon, úsporný chod, jednoduché ovládání a spolehlivý elektronický start. Ideální volba pro každého, kdo potřebuje nezávislý zdroj elektřiny s dlouhou výdrží.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Balení karton.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Výkon: 4.5 kW trvalý / 5.0 kW max&lt;/strong&gt; - Zvládne napájet většinu běžných spotřebičů i nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napětí: 220–240 V &lt;/strong&gt;(jednofázové) - Možnost připojení jak domácích spotřebičů.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Palivo: Diesel&lt;/strong&gt; - Úspornější a vhodnější pro dlouhodobý provoz než benzín.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Objem nádrže: 12,5 l&lt;/strong&gt; - Zajišťuje dlouhý provoz bez nutnosti častého doplňování.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Elektronický start&lt;/strong&gt; - Rychlé a pohodlné spuštění bez námahy.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Robustní kovový rám&lt;/strong&gt; - Chrání stroj a usnadňuje manipulaci i v náročném terénu.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hmotnost: 111 kg&lt;/strong&gt; - Stabilní základ pro bezpečný provoz.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrocentrála Procraft DP55&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrická zásuvka&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Záložní&lt;strong&gt; zdroj&lt;/strong&gt; elektrické energie pro domácnosti, chalupy, zahrady&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napájení&lt;/strong&gt; elektrického nářadí a zařízení na stavbách a montážích&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; indukčních spotřebičů a citlivější elektroniky&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Situace, kde není dostupná elektrická síť nebo hrozí &lt;strong&gt;výpadky proudu&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Procraft DP55&lt;/strong&gt; je výkonná dieselová elektrocentrála určená pro náročné podmínky a dlouhodobé použití&lt;/li&gt;&lt;li&gt;Součástí dodávky je elektrická zástrčka&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934257762</EAN>
     <SHORT_DESCRIPTION>Elektrocentrála naftova Procraft DP55 výkon maximální: 5kW, výkon provozní: 4,5kW, napětí/frekvence: 220-240V/50Hz, objem nádrže: 12,5l, startování: ruční a elektronické, hmotnost: 111kg, počet fází 1</SHORT_DESCRIPTION>
@@ -38493,27 +38365,8 @@
   <SHOPITEM>
     <CODE>DP80/3</CODE>
     <NAME>Dieselová elektrocentrála Procraft DP80/3</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Dieselov&amp;aacute; elektrocentr&amp;aacute;la Procraft DP80/3&lt;/h3&gt;
-&lt;p&gt;Dieselov&amp;aacute; elektrocentr&amp;aacute;la Procraft DP80/3 je určena k použit&amp;iacute; jako nez&amp;aacute;visl&amp;yacute; gener&amp;aacute;tor elektrick&amp;eacute;ho proudu při v&amp;yacute;padc&amp;iacute;ch elektřiny, jako zdroj energie při stavebnictv&amp;iacute;, v dom&amp;aacute;cnosti, kde nen&amp;iacute; elektrick&amp;aacute; s&amp;iacute;ť dostupn&amp;aacute;. V&amp;yacute;hodou je niž&amp;scaron;&amp;iacute; spotřeba paliva a dlouhodoběj&amp;scaron;&amp;iacute; použit&amp;iacute; než u benzinov&amp;yacute;ch elektrocentr&amp;aacute;l. D&amp;iacute;ky vysok&amp;eacute;mu v&amp;yacute;konu umožňuje nap&amp;aacute;jen&amp;iacute; nejen dom&amp;aacute;c&amp;iacute;ch spotřebičů, ale i spotřebičů indukčn&amp;iacute;ho typu. Elektrocentr&amp;aacute;la m&amp;aacute; palivovou n&amp;aacute;drž o objemu &lt;strong&gt;12,5 l&lt;/strong&gt;, č&amp;iacute;m zaruč&amp;iacute; dlouh&amp;yacute; nepřetržit&amp;yacute; provoz. Elektronick&amp;yacute; start zaji&amp;scaron;ťuje rychl&amp;eacute; spu&amp;scaron;těn&amp;iacute; motoru. Robustn&amp;iacute; ochrann&amp;yacute; r&amp;aacute;m umožňuje použit&amp;iacute; elektrocentr&amp;aacute;ly v jak&amp;yacute;koliv podm&amp;iacute;nk&amp;aacute;ch a taky usnadňuje transportov&amp;aacute;n&amp;iacute;. Souč&amp;aacute;st&amp;iacute; dod&amp;aacute;vky je elektrick&amp;aacute; z&amp;aacute;strčka, kl&amp;iacute;č na sv&amp;iacute;čku. Balen&amp;iacute; karton.&lt;/p&gt;
-&lt;h3&gt;Kl&amp;iacute;čov&amp;eacute; vlastnosti:&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;V&amp;yacute;kon: 7.0 kW trval&amp;yacute; / 7.5 kW max&lt;/strong&gt; -&amp;nbsp;Zvl&amp;aacute;dne nap&amp;aacute;jet vět&amp;scaron;inu běžn&amp;yacute;ch spotřebičů i n&amp;aacute;řad&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Napět&amp;iacute;: 220&amp;ndash;&lt;strong&gt;240 V&lt;/strong&gt; / 380-&lt;strong&gt;400 V&lt;/strong&gt;&lt;/strong&gt; (tř&amp;iacute;f&amp;aacute;zov&amp;eacute;) - Možnost připojen&amp;iacute; jak dom&amp;aacute;c&amp;iacute;ch spotřebičů.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Palivo: Diesel&lt;/strong&gt; -&amp;nbsp;&amp;Uacute;sporněj&amp;scaron;&amp;iacute; a vhodněj&amp;scaron;&amp;iacute; pro dlouhodob&amp;yacute; provoz než benz&amp;iacute;n.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Objem n&amp;aacute;drže: &lt;strong&gt;12,5 l&lt;/strong&gt;&lt;/strong&gt; -&amp;nbsp;Zaji&amp;scaron;ťuje dlouh&amp;yacute; provoz bez nutnosti čast&amp;eacute;ho doplňov&amp;aacute;n&amp;iacute;.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Elektronick&amp;yacute; start&lt;/strong&gt; -&amp;nbsp;Rychl&amp;eacute; a pohodln&amp;eacute; spu&amp;scaron;těn&amp;iacute; bez n&amp;aacute;mahy.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Robustn&amp;iacute; kovov&amp;yacute; r&amp;aacute;m&lt;/strong&gt; -&amp;nbsp;Chr&amp;aacute;n&amp;iacute; stroj a usnadňuje manipulaci i v n&amp;aacute;ročn&amp;eacute;m ter&amp;eacute;nu.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hmotnost: &lt;strong&gt;123 kg&lt;/strong&gt;&lt;/strong&gt; -&amp;nbsp;Stabiln&amp;iacute; z&amp;aacute;klad pro bezpečn&amp;yacute; provoz.&lt;/p&gt;
-&lt;h3&gt;Obsah balen&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Elektrocentr&amp;aacute;la Procraft DP80/3&lt;/p&gt;
-&lt;p&gt;Elektrick&amp;aacute; z&amp;aacute;suvka&lt;/p&gt;
-&lt;p&gt;Kl&amp;iacute;č na sv&amp;iacute;čku&lt;/p&gt;
-&lt;p&gt;Balen&amp;iacute;: karton&lt;/p&gt;
-&lt;h3&gt;Ide&amp;aacute;ln&amp;iacute; použit&amp;iacute;:&lt;/h3&gt;
-&lt;p&gt;Z&amp;aacute;ložn&amp;iacute;&lt;strong&gt; zdroj&lt;/strong&gt; elektrick&amp;eacute; energie pro dom&amp;aacute;cnosti, chalupy, zahrady&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Nap&amp;aacute;jen&amp;iacute;&lt;/strong&gt; elektrick&amp;eacute;ho n&amp;aacute;řad&amp;iacute; a zař&amp;iacute;zen&amp;iacute; na stavb&amp;aacute;ch a mont&amp;aacute;ž&amp;iacute;ch&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; indukčn&amp;iacute;ch spotřebičů a citlivěj&amp;scaron;&amp;iacute; elektroniky&lt;/p&gt;
-&lt;p&gt;Situace, kde nen&amp;iacute; dostupn&amp;aacute; elektrick&amp;aacute; s&amp;iacute;ť nebo hroz&amp;iacute; &lt;strong&gt;v&amp;yacute;padky proudu&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Procraft DP80/3&lt;/strong&gt;&amp;nbsp;je v&amp;yacute;konn&amp;aacute; dieselov&amp;aacute; elektrocentr&amp;aacute;la určen&amp;aacute; pro n&amp;aacute;ročn&amp;eacute; podm&amp;iacute;nky a dlouhodob&amp;eacute; použit&amp;iacute;. Nab&amp;iacute;z&amp;iacute; solidn&amp;iacute; v&amp;yacute;kon, &amp;uacute;sporn&amp;yacute; chod, jednoduch&amp;eacute; ovl&amp;aacute;d&amp;aacute;n&amp;iacute; a spolehliv&amp;yacute; elektronick&amp;yacute; start. Ide&amp;aacute;ln&amp;iacute; volba pro každ&amp;eacute;ho, kdo potřebuje nez&amp;aacute;visl&amp;yacute; zdroj elektřiny s dlouhou v&amp;yacute;drž&amp;iacute;.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;h3&gt;Dieselová elektrocentrála Procraft DP80/3&lt;/h3&gt;
+&lt;p&gt;Dieselová elektrocentrála Procraft DP80/3 je určena k použití jako nezávislý generátor elektrického proudu při výpadcích elektřiny, jako zdroj energie při stavebnictví, v domácnosti, kde není elektrická síť dostupná. Výhodou je nižší spotřeba paliva a dlouhodobější použití než u benzinových elektrocentrál. Díky vysokému výkonu umožňuje napájení nejen domácích spotřebičů, ale i spotřebičů indukčního typu. Elektrocentrála má palivovou nádrž o objemu &lt;strong&gt;12,5 l&lt;/strong&gt;, čím zaručí dlouhý nepřetržitý provoz. Elektronický start zajišťuje rychlé spuštění motoru. Robustní ochranný rám umožňuje použití elektrocentrály v jakýkoliv podmínkách a taky usnadňuje transportování. Nabízí solidní výkon, úsporný chod, jednoduché ovládání a spolehlivý elektronický start. Ideální volba pro každého, kdo potřebuje nezávislý zdroj elektřiny s dlouhou výdrží.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Balení karton.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Klíčové vlastnosti:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Výkon: 7.0 kW trvalý / 7.5 kW max&lt;/strong&gt; - Zvládne napájet většinu běžných spotřebičů i nářadí.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napětí: 220–240 V / 380-400 V&lt;/strong&gt; (třífázové) - Možnost připojení jak domácích spotřebičů.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Palivo: Diesel&lt;/strong&gt; - Úspornější a vhodnější pro dlouhodobý provoz než benzín.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Objem nádrže: 12,5 l&lt;/strong&gt; - Zajišťuje dlouhý provoz bez nutnosti častého doplňování.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Elektronický start&lt;/strong&gt; - Rychlé a pohodlné spuštění bez námahy.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Robustní kovový rám&lt;/strong&gt; - Chrání stroj a usnadňuje manipulaci i v náročném terénu.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Hmotnost: 123 kg&lt;/strong&gt; - Stabilní základ pro bezpečný provoz.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Obsah balení:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrocentrála Procraft DP80/3&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Elektrická zásuvka&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;h3&gt;Ideální použití:&lt;/h3&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Záložní&lt;strong&gt; zdroj&lt;/strong&gt; elektrické energie pro domácnosti, chalupy, zahrady&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Napájení&lt;/strong&gt; elektrického nářadí a zařízení na stavbách a montážích&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Provoz&lt;/strong&gt; indukčních spotřebičů a citlivější elektroniky&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Situace, kde není dostupná elektrická síť nebo hrozí &lt;strong&gt;výpadky proudu&lt;/strong&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Procraft DP80/3&lt;/strong&gt; je výkonná dieselová elektrocentrála určená pro náročné podmínky a dlouhodobé použití&lt;/li&gt;&lt;li&gt;Součástí dodávky je elektrická zástrčka&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934257786</EAN>
     <SHORT_DESCRIPTION>Elektrocentrála naftova Procraft DP80/3 výkon maximální:7,5kW, výkon provozní: 7kW, napětí/frekvence: 220-240V, 380-400V/50Hz, objem nádrže: 12,5l, startování: ruční a elektronické, hmotnost: 123kg, počet fází 3</SHORT_DESCRIPTION>
@@ -41408,6 +41261,7 @@
   <SHOPITEM>
     <CODE>H/P-1</CODE>
     <NAME>Nůž křovinořezu (kotouč) (D255*25.4) 40T zaoblený PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Kotoučový nůž pro křovinořezy Procraft o průměru &lt;strong&gt;255 mm&lt;/strong&gt; se 40 zuby a zaobleným tvarem. Upínací otvor má průměr &lt;strong&gt;25,4 mm&lt;/strong&gt;.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Průměr &lt;strong&gt;255 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;40 zubů&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Upínací otvor &lt;strong&gt;25,4 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791962</EAN>
     <SHORT_DESCRIPTION>Nůž křovinořezu (kotouč) (D255*25.4) 40T zaoblený PROCRAFT</SHORT_DESCRIPTION>
@@ -43648,6 +43502,7 @@
   <SHOPITEM>
     <CODE>H/P-3/R</CODE>
     <NAME>Nůž křovinořezu (kotouč) (D255*25.4) 40T s vnitřními čepelemi pro vysokou trávu (red) PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Kotouč pro křovinořezy Procraft určený na sečení vysoké trávy. Má průměr &lt;strong&gt;255 mm&lt;/strong&gt;, 40 zubů a vnitřní čepele.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Průměr &lt;strong&gt;255 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Upínací otvor &lt;strong&gt;25,4 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;40 zubů&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Vnitřní čepele&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Před objednáním si ověřte, že kotouč odpovídá vašemu stroji.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791986</EAN>
     <SHORT_DESCRIPTION>Nůž křovinořezu (kotouč) (D255*25.4) 40T s vnitřními čepelemi pro vysokou trávu (red) PROCRAFT</SHORT_DESCRIPTION>
@@ -44829,6 +44684,7 @@
   <SHOPITEM>
     <CODE>IG-62</CODE>
     <NAME>Pistole na huštění pneumatik Procraft IG62</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Pistole na huštění pneumatik pro připojení ke kompresoru. Dofouknete s ní pneumatiky auta, kola nebo jiné výbavy v rozsahu tlaku do 12 bar.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pracovní tlak 0–12 bar&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Připojovací závit 1/4″&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258530</EAN>
     <SHORT_DESCRIPTION>Pistole na huštění pneumatik Procraft IG62 Pracovní tlak: 0-12 bar Závit: 1/4"</SHORT_DESCRIPTION>
@@ -45273,10 +45129,10 @@
   <SHOPITEM>
     <CODE>BH2200</CODE>
     <NAME>Kombinované vrtací a sekací kladivo SDS Plus Procraft BH2200</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(119, 119, 119);"&gt;Kombinované kladivo Procraft BH2200 je určeno k práci se stavebními materiály jako jsou cihly, beton nebo kámen. Tři přepínatelné funkce umožňuje všestranné využití kladiva: vrtání, vrtání s příklepem, sekací funkce. Regulace otáček a příklepů umožňuje nastavení optimálních parametrů při práci s různými materiály. Protože kladivo má rukojeť tvaru „D“, chrání vaši ruku před zraněním a zajišťuje pohodlné držení. Jako příslušenství lze použít SDS Plus příklepové vrtáky do betonu, ploché - špičaté nebo tvarované sekáče na stavební materiály, hadovité (spitálové) vrtáky a dláta do dřeva. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je plochý a špičatý sekáč, tři vrtáky a přepravní kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(119, 119, 119);"&gt;Kombinované kladivo Procraft BH2200 je určeno k práci se stavebními materiály jako jsou cihly, beton nebo kámen. Tři přepínatelné funkce umožňuje všestranné využití kladiva: vrtání, vrtání s příklepem, sekací funkce. Regulace otáček a příklepů umožňuje nastavení optimálních parametrů při práci s různými materiály. Protože kladivo má rukojeť tvaru „D“, chrání vaši ruku před zraněním a zajišťuje pohodlné držení. Jako příslušenství lze použít SDS Plus příklepové vrtáky do betonu, ploché - špičaté nebo tvarované sekáče na stavební materiály, hadovité (spirálové) vrtáky a dláta do dřeva. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je plochý a špičatý sekáč, tři vrtáky a přepravní kufr&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622485678</EAN>
-    <SHORT_DESCRIPTION>Součástí balení: uhlíkové kartáče, přídavná rukojeť Rychloupínací sklíčidlo SDS-plus, režimy: vrtání, vrtání s příklepem, sekání Příkon (W) 1500 Otáčky (ot./min) 0-950 Síla jednotlivého úderů (J) 6 Hmotnost (kg) 5,8</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Součástí balení: uhlíkové kartáče, přídavná rukojeť Rychloupínací sklíčidlo SDS-plus, režimy: vrtání, vrtání s příklepem, sekání Příkon (W) 1500 Otáčky (ot./min) 0-950 Síla jednotlivého úderu (J) 6 Hmotnost (kg) 5,8</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>2457</PRICE>
     <STANDARD_PRICE>2457</STANDARD_PRICE>
@@ -48984,6 +48840,7 @@
   <SHOPITEM>
     <CODE>H-2T</CODE>
     <NAME>Nůž křovinořezu (305*90*25.4) 2T PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Nůž do křovinořezů Procraft o rozměrech 305 × 90 × &lt;strong&gt;25,4 mm&lt;/strong&gt;, dvouzubý.&lt;/p&gt;&lt;p&gt;Před objednáním si ověřte, že nůž odpovídá vašemu stroji.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791702</EAN>
     <SHORT_DESCRIPTION>Nůž křovinořezu (305*90*25.4) 2T PROCRAFT</SHORT_DESCRIPTION>
@@ -52922,11 +52779,11 @@
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Počet kmitů</NAME>
-        <VALUE>2,5 /min</VALUE>
+        <VALUE>12000-24000 /min</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Průměr vibrace (excentricita)</NAME>
-        <VALUE>12000-24000 mm</VALUE>
+        <VALUE>2,5 mm</VALUE>
       </INFORMATION_PARAMETER>
       <INFORMATION_PARAMETER>
         <NAME>Úroveň vibrací</NAME>
@@ -53642,7 +53499,7 @@
   <SHOPITEM>
     <CODE>LE-3D</CODE>
     <NAME>Laser zelený liniový, křížový samonivelační Procraft LE-3D</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(119, 119, 119);"&gt;Zelený liniový laser Procraft LE-3D je určen k stanovení svislých a vodorovných linií v interiéru. Zelená čára laseru zaručuje lepší viditelnost ke denním světle. Možnost nainstalování na stativ se závitem 5/8». Univerzální napájení přímo ze sítě, pomocí baterie &lt;strong&gt;1,5 V&lt;/strong&gt; typ AA nebo pomocí dodávaného akumulátoru. Díky automatické samonivelaci v rozsahu ±3° usnadní a zrychlí práci. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je akumulátor, ochranné pouzdro, laserové brýle a napájecí adaptér&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(119, 119, 119);"&gt;Zelený liniový laser Procraft LE-3D je určen k stanovení svislých a vodorovných linií v interiéru. Zelená čára laseru zaručuje lepší viditelnost při denním světle. Možnost nainstalování na stativ se závitem 5/8». Univerzální napájení přímo ze sítě, pomocí baterie &lt;strong&gt;1,5 V&lt;/strong&gt; typ AA nebo pomocí dodávaného akumulátoru. Díky automatické samonivelaci v rozsahu ±3° usnadní a zrychlí práci. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je akumulátor, ochranné pouzdro, laserové brýle a napájecí adaptér&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622486224</EAN>
     <SHORT_DESCRIPTION>Součástí balení: akumulátor, ochranné pouzdro, laserové brýle a napájecí adaptér. Paprsky 1x horizontální + 2x vertikální + 1bod na podlaze Akumulátor: LI-ion 3,7V, 2Ah Závit 5/8 Pracovní rozsah: uvnitř 20-50m, venku 10-30m Přesnost měření: ±0,2mm/m</SHORT_DESCRIPTION>
@@ -53807,7 +53664,7 @@
   <SHOPITEM>
     <CODE>LE-5D</CODE>
     <NAME>Laser zelený liniový, křížový samonivelační Procraft LE-5D</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(119, 119, 119);"&gt;Zelený liniový laser Procraft LE-5D je určen k stanovení svislých a vodorovných linií v interiéru. Zelená čára laseru zaručuje lepší viditelnost ke denním světle. Možnost nainstalování na stativ se závitem 5/8». Univerzální napájení přímo ze sítě, pomocí baterie &lt;strong&gt;1,5 V&lt;/strong&gt; typ AA nebo pomocí dodávaného akumulátoru. Díky automatické samonivelaci v rozsahu ±3° usnadní a zrychlí práci. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je akumulátor, ochranné pouzdro, laserové brýle a napájecí adaptér&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="background-color: rgb(255, 255, 255); color: rgb(119, 119, 119);"&gt;Zelený liniový laser Procraft LE-5D je určen k stanovení svislých a vodorovných linií v interiéru. Zelená čára laseru zaručuje lepší viditelnost při denním světle. Možnost nainstalování na stativ se závitem 5/8». Univerzální napájení přímo ze sítě, pomocí baterie &lt;strong&gt;1,5 V&lt;/strong&gt; typ AA nebo pomocí dodávaného akumulátoru. Díky automatické samonivelaci v rozsahu ±3° usnadní a zrychlí práci. Balení karton.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je akumulátor, ochranné pouzdro, laserové brýle a napájecí adaptér&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622486217</EAN>
     <SHORT_DESCRIPTION>Součástí balení: akumulátor, ochranné pouzdro, laserové brýle a napájecí adaptér. Paprsky 1x horizontální + 4x vertikální + 1bod na podlaze Akumulátor: LI-ion 3,7V, 2Ah Pracovní rozsah: uvnitř 20-50 m venku 10-30</SHORT_DESCRIPTION>
@@ -54893,6 +54750,7 @@
   <SHOPITEM>
     <CODE>H-2T/B</CODE>
     <NAME>Nůž křovinořezu 2T (zahnutý) PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Zahnutý dvouzubý nůž pro křovinořezy Procraft. Před objednáním si ověřte, že nůž odpovídá vašemu stroji.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791726</EAN>
     <SHORT_DESCRIPTION>Nůž křovinořezu 2T (zahnutý) PROCRAFT</SHORT_DESCRIPTION>
@@ -55066,10 +54924,10 @@
   <SHOPITEM>
     <CODE>GSB-0.9</CODE>
     <NAME>Lopata srdcová ocelová (kladívkový lák) bez násady Procraft GSB-0.9</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0); background-color: transparent;"&gt;Lopata rovná drenážní Procraft GSB-0.9 je vysoce odolné a precizně zpracované nářadí určené pro detailní zemní práce, výkopy drenážních kanálů, rýh a stavební úpravy. Díky robustní ocelové konstrukci a speciální kladívkové povrchové úpravě nabízí dlouhou životnost a vysokou odolnost proti korozi.&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong style="color: rgb(0, 0, 0); background-color: transparent;"&gt;Klíčové vlastnosti:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong style="background-color: transparent;"&gt;Odolná ocelová konstrukce&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt; Vyrobeno z kvalitní oceli 1050MN s tvrdostí 40–48 HRC.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt; Speciální kladívkový lak chrání lopatu před korozí a opotřebením.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong style="background-color: transparent;"&gt;Praktický tvar pro úzké výkopy&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt; Rovná pracovní plocha umožňuje přesné kopání a čištění rýh.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt; Ideální pro drenážní a meliorační práce i stavební úpravy.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong style="background-color: transparent;"&gt;Nízká hmotnost a snadná manipulace&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt; Váha pouze &lt;strong&gt;0,9 kg&lt;/strong&gt; zajišťuje pohodlnou práci bez zbytečné únavy.&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;&lt;strong style="color: rgb(0, 0, 0); background-color: transparent;"&gt;Technické parametry:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Šířka lopaty: &lt;strong&gt;260 mm&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Výška lopaty: &lt;strong&gt;285 mm&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Materiál: Ocel 1050MN&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Tvrdost materiálu: 40–48 HRC&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Povrchová úprava: Kladívkový lak proti korozi&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Hmotnost: &lt;strong&gt;0,9 kg&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Dodáváno bez násady (možnost osazení kompatibilní násadou).&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;&lt;strong style="color: rgb(0, 0, 0); background-color: transparent;"&gt;Využití:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Drenážní výkopy a instalace odvodňovacích systémů.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Přesné stavební práce v omezených prostorech.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Údržba zahrad, rýh a příkopů.&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0); background-color: transparent;"&gt;Lopata Procraft GSB-0.9 spojuje odolnost, lehkost a efektivitu pro profesionální i domácí použití.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0); background-color: transparent;"&gt;Srdcová drenážní lopata Procraft GSB-0.9 je vysoce odolné a precizně zpracované nářadí určené pro detailní zemní práce, výkopy drenážních kanálů, rýh a stavební úpravy. Díky robustní ocelové konstrukci a speciální kladívkové povrchové úpravě nabízí dlouhou životnost a vysokou odolnost proti korozi.&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong style="color: rgb(0, 0, 0); background-color: transparent;"&gt;Klíčové vlastnosti:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong style="background-color: transparent;"&gt;Odolná ocelová konstrukce&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt; Vyrobeno z kvalitní oceli 1050MN s tvrdostí 40–48 HRC.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt; Speciální kladívkový lak chrání lopatu před korozí a opotřebením.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong style="background-color: transparent;"&gt;Praktický tvar pro úzké výkopy&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt; Srdcový tvar listu umožňuje přesné kopání a čištění rýh.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt; Ideální pro drenážní a meliorační práce i stavební úpravy.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong style="background-color: transparent;"&gt;Nízká hmotnost a snadná manipulace&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt; Váha pouze &lt;strong&gt;0,9 kg&lt;/strong&gt; zajišťuje pohodlnou práci bez zbytečné únavy.&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;&lt;strong style="color: rgb(0, 0, 0); background-color: transparent;"&gt;Technické parametry:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Šířka lopaty: &lt;strong&gt;260 mm&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Výška lopaty: &lt;strong&gt;285 mm&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Materiál: Ocel 1050MN&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Tvrdost materiálu: 40–48 HRC&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Povrchová úprava: Kladívkový lak proti korozi&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Hmotnost: &lt;strong&gt;0,9 kg&lt;/strong&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Dodáváno bez násady (možnost osazení kompatibilní násadou).&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;&lt;strong style="color: rgb(0, 0, 0); background-color: transparent;"&gt;Využití:&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Drenážní výkopy a instalace odvodňovacích systémů.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Přesné stavební práce v omezených prostorech.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span style="background-color: transparent;"&gt;Údržba zahrad, rýh a příkopů.&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;span style="color: rgb(0, 0, 0); background-color: transparent;"&gt;Lopata Procraft GSB-0.9 spojuje odolnost, lehkost a efektivitu pro profesionální i domácí použití.&lt;/span&gt;&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791030</EAN>
-    <SHORT_DESCRIPTION>Lopata rovná drenážní Procraft GSB-0.9 je vysoce odolná ocelová lopata s kladívkovým lakem, který chrání proti korozi. Ideální pro drenážní výkopy a stavební práce. Rozměry 260 × 285 mm, hmotnost 0,9 kg, vyrobena z oceli 1050MN s tvrdostí 40–48 HRC.</SHORT_DESCRIPTION>
+    <SHORT_DESCRIPTION>Srdcová drenážní lopata Procraft GSB-0.9 je vysoce odolná ocelová lopata s kladívkovým lakem, který chrání proti korozi. Ideální pro drenážní výkopy a stavební práce. Rozměry 260 × 285 mm, hmotnost 0,9 kg, vyrobena z oceli 1050MN s tvrdostí 40–48 HRC.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <PRICE>57</PRICE>
     <STANDARD_PRICE>57</STANDARD_PRICE>
@@ -56636,6 +56494,7 @@
   <SHOPITEM>
     <CODE>SPCW4</CODE>
     <NAME>Pistole stříkací tlakové myčky Cleaner CW4.120</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Stříkací pistole pro vysokotlaký čistič Procraft Cleaner CW4.120. Hodí se jako náhrada původní pistole, když ji potřebujete vyměnit.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <SHORT_DESCRIPTION>Pistole stříkací tlakové myčky Cleaner</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
@@ -56678,6 +56537,7 @@
   <SHOPITEM>
     <CODE>SPCW5-7</CODE>
     <NAME>Pistole stříkací tlakové myčky Cleaner CW5.140, CW6.160, CW7.180</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Náhradní stříkací pistole pro vysokotlaké čističe Procraft Cleaner CW4.120, CW5.140, CW6.160 a CW7.180. Hodí se jako náhrada za poškozenou nebo opotřebovanou pistoli vašeho stroje.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <SHORT_DESCRIPTION>Pistole stříkací tlakové myčky Cleaner</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
@@ -56720,6 +56580,7 @@
   <SHOPITEM>
     <CODE>HPCW5-7</CODE>
     <NAME>Hadice prodlužovací, tlaková, 5m, CW5.140, CW6.160, CW7.180</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Prodlužovací tlaková hadice o délce 5 m pro vysokotlaké čističe Procraft Cleaner CW5.140, CW6.160 a CW7.180. Prodlouží vám dosah při mytí auta, terasy nebo fasády, takže nemusíte čistič přenášet tak často.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Délka 5 m&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pro modely&lt;/strong&gt; – Procraft Cleaner CW5.140, CW6.160 a CW7.180&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <SHORT_DESCRIPTION>Hadice prodlužovací, tlaková.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
@@ -56766,6 +56627,7 @@
   <SHOPITEM>
     <CODE>HPCW4</CODE>
     <NAME>Hadice prodlužovací, tlaková, 5m, CW4.120</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Prodlužovací tlaková hadice o délce 5 m pro vysokotlaký čistič Procraft Cleaner CW4.120. Prodlouží vám dosah od stroje, takže s ním nemusíte tolik přecházet.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <SHORT_DESCRIPTION>Hadice prodlužovací, tlaková.</SHORT_DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
@@ -56993,6 +56855,7 @@
   <SHOPITEM>
     <CODE>PO-18</CODE>
     <NAME>Olejnička s kovovým hrdlem Procraft PO18</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Olejnička s kovovým hrdlem a nádržkou na &lt;strong&gt;250 ml&lt;/strong&gt; oleje.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Kovové hrdlo&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Objem nádrže &lt;strong&gt;250 ml&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258752</EAN>
     <SHORT_DESCRIPTION>Olejnička s kovovým hrdlem Procraft PO18 Objem nádrže: 250 ml</SHORT_DESCRIPTION>
@@ -57032,6 +56895,7 @@
   <SHOPITEM>
     <CODE>PO-22</CODE>
     <NAME>Olejnička s flexibilním hrdlem Procraft PO22</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Olejnička s flexibilním hrdlem a nádrží o objemu &lt;strong&gt;200 ml&lt;/strong&gt;. Ohebné hrdlo vám pomůže dostat olej i na hůře přístupná místa.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Flexibilní hrdlo&lt;/strong&gt; – olej nanesete i tam, kam se rovným hrdlem nedostanete&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nádrž &lt;strong&gt;200 ml&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258783</EAN>
     <SHORT_DESCRIPTION>Olejnička s flexibilním hrdlem Procraft PO22 Objem nádrže: 200 ml</SHORT_DESCRIPTION>
@@ -57115,6 +56979,7 @@
   <SHOPITEM>
     <CODE>IW40</CODE>
     <NAME>Utahovák pneumatický rázový Procraft IW40</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Pneumatický rázový utahovák pro povolování a dotahování šroubů a matic. Pracuje se vzduchem z kompresoru.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Utahovací moment &lt;strong&gt;314 Nm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Uchycení nástroje 1/2″&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Volnoběžné otáčky 7 000 ot./min&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pracovní tlak 6 bar&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258691</EAN>
     <SHORT_DESCRIPTION>Utahovák pneumatický rázový Procraft IW40 Utahovací moment: 314Nm Uchycení nástroje: 1/2" Volnoběžné otáčky: 7000 ot/min Pracovní tlak: 6 bar</SHORT_DESCRIPTION>
@@ -57210,6 +57075,7 @@
   <SHOPITEM>
     <CODE>IW60</CODE>
     <NAME>Utahovák pneumatický rázový Procraft IW60</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Pneumatický rázový utahovák pro povolování a dotahování šroubů a matic, napojený na rozvod stlačeného vzduchu.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Utahovací moment &lt;strong&gt;650 Nm&lt;/strong&gt;&lt;/strong&gt; – zvládne i pevně dotažené spoje&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Uchycení nástroje 1/2″&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Volnoběžné otáčky 7 000 ot./min&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pracovní tlak 6 bar&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258721</EAN>
     <SHORT_DESCRIPTION>Utahovák pneumatický rázový Procraft IW60 Utahovací moment: 650 Nm Uchycení nástroje: 1/2" Volnoběžné otáčky: 7000 ot/min Pracovní tlak: 6 bar</SHORT_DESCRIPTION>
@@ -57249,6 +57115,7 @@
   <SHOPITEM>
     <CODE>AG100</CODE>
     <NAME>Mini pneumatická bruska přímá a gravírovačka Procraft AG100</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Pneumatická přímá bruska, která slouží i jako gravírovačka. Pracuje na stlačený vzduch z kompresoru.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Volnoběžné otáčky 7 000 ot./min&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pneumatické připojení 1/4″&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Dvě funkce v jednom&lt;/strong&gt; – přímé broušení i gravírování&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934259292</EAN>
     <SHORT_DESCRIPTION>Mini pneumatická bruska přímá a gravírovačka Procraft AG100 Volnoběžné otáčky: 7000 ot/min Pneumatické připojení: 1/4''</SHORT_DESCRIPTION>
@@ -57294,6 +57161,7 @@
   <SHOPITEM>
     <CODE>SG-15</CODE>
     <NAME>Pistole stříkací pneumatická HVLP Procraft SG15</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Pneumatická stříkací pistole HVLP s horní nádobkou pro nanášení barev a laků pomocí kompresoru.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Gravitační typ HVLP&lt;/strong&gt; – nádobka je nahoře a barva stéká do pistole samospádem&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Mosazná tryska s otvorem &lt;strong&gt;1,4 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pracovní tlak 3 bar&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nádobka &lt;strong&gt;600 ml&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258387</EAN>
     <SHORT_DESCRIPTION>Pistole stříkací pneumatická HVLP Procraft SG15 Mosazná tryska, gravitační typ HVLP. Otvor trysky: 1,4 mm Pracovní tlak: 3 bar Nádoba: 600 ml</SHORT_DESCRIPTION>
@@ -57317,6 +57185,7 @@
   <SHOPITEM>
     <CODE>SG-16</CODE>
     <NAME>Pistole stříkací pneumatická HVLP Procraft SG16</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Pneumatická stříkací pistole HVLP s horní nádobkou pro nanášení barev a laků z kompresoru. Malá tryska a nádobka &lt;strong&gt;125 ml&lt;/strong&gt; se hodí na menší plochy a jemnější práci.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Gravitační typ HVLP&lt;/strong&gt; – barva stéká z nádobky do pistole vlastní vahou&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tryska &lt;strong&gt;0,8 mm&lt;/strong&gt;&lt;/strong&gt; – pro tenký a jemný nástřik&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Mosazná tryska&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pracovní tlak 2,5 bar&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nádobka &lt;strong&gt;125 ml&lt;/strong&gt;&lt;/strong&gt; – na menší množství barvy&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258424</EAN>
     <SHORT_DESCRIPTION>Pistole stříkací pneumatická HVLP Procraft SG16 Mosazná tryska, gravitační typ HVLP. Otvor trysky: 0,8 mm Pracovní tlak: 2,5 bar Nádoba: 125 ml</SHORT_DESCRIPTION>
@@ -57340,6 +57209,7 @@
   <SHOPITEM>
     <CODE>WG-22</CODE>
     <NAME>Pistole stříkací - mycí, mlžící dolní nádoba Procraft WG22</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Stříkací pistole na stlačený vzduch pro mytí a mlžení. Kapalina se nalévá do nádoby umístěné pod pistolí.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pracovní tlak 0–12 bar&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Nádoba &lt;strong&gt;700 ml&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Dolní nádoba&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258578</EAN>
     <SHORT_DESCRIPTION>Pistole stříkací - mycí, mlžící dolní nádoba Procraft WG22 Pracovní tlak: 0-12 bar Nádoba: 700 ml</SHORT_DESCRIPTION>
@@ -57379,6 +57249,7 @@
   <SHOPITEM>
     <CODE>IG-61</CODE>
     <NAME>Pistole na huštění pneumatik Procraft IG61</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Pistole na huštění pneumatik pro připojení ke kompresoru. Hodí se k dohuštění pneumatik auta, kola nebo motocyklu.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pracovní tlak 0–12 bar&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Připojovací závit 1/4″&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258516</EAN>
     <SHORT_DESCRIPTION>Pistole na huštění pneumatik Procraft IG61 Pracovní tlak: 0-12 bar Závit: 1/4"</SHORT_DESCRIPTION>
@@ -57418,6 +57289,7 @@
   <SHOPITEM>
     <CODE>IG-63</CODE>
     <NAME>Pistole na huštění pneumatik PROFI Procraft IG63</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Pistole na huštění pneumatik pro připojení ke kompresoru. Dofouknete s ní pneumatiky auta, kola nebo motorky.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Pracovní tlak 0–12 bar&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Připojovací závit 1/4″&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6973934258554</EAN>
     <SHORT_DESCRIPTION>Pistole na huštění pneumatik PROFI Procraft IG63 Pracovní tlak: 0-12 bar Závit: 1/4"</SHORT_DESCRIPTION>
@@ -59198,7 +59070,7 @@
   <SHOPITEM>
     <CODE>SHP90-30</CODE>
     <NAME>Svářecí kukla Procraft SPH90-30</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Sv&amp;aacute;řec&amp;iacute; kukla Procraft SPH90-30 je určena ke chr&amp;aacute;něn&amp;iacute; va&amp;scaron;eho zraku při svařov&amp;aacute;n&amp;iacute; metodami MMA, MAG, MIG, FLUX, WIG, PAW, řez&amp;aacute;n&amp;iacute; plazmou a plamenem, brou&amp;scaron;en&amp;iacute;. Nap&amp;aacute;jen&amp;iacute; sol&amp;aacute;rn&amp;iacute;m čl&amp;aacute;nkem a integrovanou lithiovou bateri&amp;iacute;, kter&amp;eacute; se automaticky nab&amp;iacute;j&amp;iacute; pomoc&amp;iacute; sol&amp;aacute;rn&amp;iacute;ch čl&amp;aacute;nků. Optick&amp;aacute; tř&amp;iacute;da: 1/ 1/ 1/ 2 EN379, Možnost nastaven&amp;iacute; zpožděn&amp;iacute; rozjasněn&amp;iacute; v rozsahu 0,1 - 1,0 s. Automatick&amp;eacute; ztmaven&amp;iacute; lze nastavit v rozsahu DIN 8,5-12,5 (DIN 4,5). Plynul&amp;eacute; vněj&amp;scaron;&amp;iacute; ovl&amp;aacute;d&amp;aacute;n&amp;iacute; usnadňuje a zrychluje pr&amp;aacute;ci. Vněj&amp;scaron;&amp;iacute; a vnitřn&amp;iacute; f&amp;oacute;lie jsou souč&amp;aacute;st&amp;iacute; kukly. Balen&amp;iacute; karton.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Sv&amp;aacute;řec&amp;iacute; kukla Procraft SHP90-30 je určena ke chr&amp;aacute;něn&amp;iacute; va&amp;scaron;eho zraku při svařov&amp;aacute;n&amp;iacute; metodami MMA, MAG, MIG, FLUX, WIG, PAW, řez&amp;aacute;n&amp;iacute; plazmou a plamenem, brou&amp;scaron;en&amp;iacute;. Nap&amp;aacute;jen&amp;iacute; sol&amp;aacute;rn&amp;iacute;m čl&amp;aacute;nkem a integrovanou lithiovou bateri&amp;iacute;, kter&amp;eacute; se automaticky nab&amp;iacute;j&amp;iacute; pomoc&amp;iacute; sol&amp;aacute;rn&amp;iacute;ch čl&amp;aacute;nků. Optick&amp;aacute; tř&amp;iacute;da: 1/ 1/ 1/ 2 EN379, Možnost nastaven&amp;iacute; zpožděn&amp;iacute; rozjasněn&amp;iacute; v rozsahu 0,1 - 1,0 s. Automatick&amp;eacute; ztmaven&amp;iacute; lze nastavit v rozsahu DIN 8,5-12,5 (DIN 4,5). Plynul&amp;eacute; vněj&amp;scaron;&amp;iacute; ovl&amp;aacute;d&amp;aacute;n&amp;iacute; usnadňuje a zrychluje pr&amp;aacute;ci. Vněj&amp;scaron;&amp;iacute; a vnitřn&amp;iacute; f&amp;oacute;lie jsou souč&amp;aacute;st&amp;iacute; kukly. Balen&amp;iacute; karton.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622483858</EAN>
     <SHORT_DESCRIPTION>Velikost průzoru filtru: 90x34mm Rozměry filtru: 110x90mm Stupeň ochrany v zatemněném stavu: DIN 8,5-12,5 Stupeň ochrany v jasném stavu: DIN 4,5 Reakční čas: 1/15000s Doba odezvy: 0,1 - 1,0s</SHORT_DESCRIPTION>
@@ -60216,7 +60088,7 @@
   <SHOPITEM>
     <CODE>PEH600</CODE>
     <NAME>Elektrická sponkovací pistole , PEH600 PROCRAFT</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Elektrická sponkovačka Procraft PEH600 je určena k upevňování textilu, fólií, izolačního materiálu na dřevo. Regulace síly úderu umožňuje nastavení optimálních parametrů při práci s různými materiály. Sponkovačka má zásobník na 100sponek s délkou v rozsahu 15-25 a mm a na 100 hřebíků s délkou v rozsahu 15-&lt;strong&gt;32 mm&lt;/strong&gt;. Šířka sponek &lt;strong&gt;5,7 mm&lt;/strong&gt;. Balení karton.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky jsou spony a hřebíky&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Elektrická sponkovačka Procraft PEH600 je určena k upevňování textilu, fólií, izolačního materiálu na dřevo. Regulace síly úderu umožňuje nastavení optimálních parametrů při práci s různými materiály. Sponkovačka má zásobník na 100 sponek s délkou v rozsahu 15-&lt;strong&gt;25 mm&lt;/strong&gt; a na 100 hřebíků s délkou v rozsahu 15-&lt;strong&gt;32 mm&lt;/strong&gt;. Šířka sponek &lt;strong&gt;5,7 mm&lt;/strong&gt;. Balení karton.&lt;/p&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky jsou spony a hřebíky&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622483025</EAN>
     <SHORT_DESCRIPTION>Součástí balení: spony a hřebíky. Regulovatelná síla Napájení (V) 230 Jmenovitý proud (A) 5 Počet úderů (min.-1) 20 Kapacita zásobníku (ks) 100 Délka sponek (mm) 15-25 Délka hřebíků (mm) 15-32 Šířka sponek (mm) 5,7</SHORT_DESCRIPTION>
@@ -61503,6 +61375,7 @@
   <SHOPITEM>
     <CODE>H-3T/D</CODE>
     <NAME>Nůž křovinořezu (D255*25.4) 3T (DRAGON) PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Třízubý nůž pro křovinořezy Procraft o průměru &lt;strong&gt;255 mm&lt;/strong&gt; s upínacím otvorem &lt;strong&gt;25,4 mm&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Před objednáním si ověřte, že nůž odpovídá vašemu stroji.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791788</EAN>
     <SHORT_DESCRIPTION>Nůž křovinořezu (D255*25.4) 3T (DRAGON) PROCRAFT</SHORT_DESCRIPTION>
@@ -61944,6 +61817,7 @@
   <SHOPITEM>
     <CODE>H-2T/H</CODE>
     <NAME>Nůž křovinořezu (305*90*25.4) 2T (nerez) PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Nerezový dvouzubý nůž (2T) pro křovinořezy Procraft. Rozměry 305 × 90 × &lt;strong&gt;25,4 mm&lt;/strong&gt;. Před objednáním si ověřte, že nůž odpovídá vašemu stroji.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791740</EAN>
     <SHORT_DESCRIPTION>Nůž křovinořezu (305*90*25.4) 2T (nerez) PROCRAFT</SHORT_DESCRIPTION>
@@ -63315,6 +63189,7 @@
   <SHOPITEM>
     <CODE>HS-2</CODE>
     <NAME>Ruční tlakový postřikovač Procraft HS-2</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Ruční tlakový postřikovač s nádrží o objemu &lt;strong&gt;2 l&lt;/strong&gt; pro postřik na zahradě.&lt;/p&gt;&lt;h3&gt;Hlavní vlastnosti&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Nádrž &lt;strong&gt;2 l&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ruční tlakový systém&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6976174163534</EAN>
     <SHORT_DESCRIPTION>Ruční tlakový postřikovač Procraft HS-2 Objem nádrže 2 l</SHORT_DESCRIPTION>
@@ -69363,6 +69238,7 @@
   <SHOPITEM>
     <CODE>H-8T</CODE>
     <NAME>Nůž křovinořezu (kotouč) (D255*25.4) 8T PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Nůž do křovinořezu ve tvaru kotouče s 8 zuby. Průměr &lt;strong&gt;255 mm&lt;/strong&gt;, upínací otvor &lt;strong&gt;25,4 mm&lt;/strong&gt;. Patří k náhradním dílům pro křovinořezy Procraft.&lt;/p&gt;&lt;p&gt;Před objednáním si ověřte, že nůž odpovídá vašemu stroji.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791825</EAN>
     <SHORT_DESCRIPTION>Nůž křovinořezu (kotouč) (D255*25.4) 8T PROCRAFT</SHORT_DESCRIPTION>
@@ -69510,6 +69386,7 @@
   <SHOPITEM>
     <CODE>H-3T</CODE>
     <NAME>Nůž křovinořezu (D255*25.4) 3T PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Třízubý nůž pro křovinořezy Procraft o průměru &lt;strong&gt;255 mm&lt;/strong&gt; s otvorem &lt;strong&gt;25,4 mm&lt;/strong&gt;. Před objednáním si ověřte, že nůž odpovídá vašemu stroji.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791764</EAN>
     <SHORT_DESCRIPTION>Nůž křovinořezu (D255*25.4) 3T PROCRAFT</SHORT_DESCRIPTION>
@@ -69827,7 +69704,7 @@
   <SHOPITEM>
     <CODE>PM2100K</CODE>
     <NAME>Leštička Procraft PM2100K (PM1400)</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h4&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;Úhlová leštička &lt;/span&gt;PM2100K &lt;span style="color: rgb(0, 0, 0);"&gt;je určena k suchému leštění povrchů, oživování zestárlých zmatnělých laků, k rozlešťování konzervačních vosků a pod. Elektronická regulace otáček umožňuje použít celou škálu leštících nástrojů a leštících médií - s aplikací abrazivních přípravků je nutné se řádně seznámit a je dobé provést i zkušební aplikaci a leštění. Balení karton.&lt;/span&gt;&lt;/h4&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;h4&gt;&lt;span style="color: rgb(0, 0, 0);"&gt;Úhlová leštička &lt;/span&gt;PM2100K &lt;span style="color: rgb(0, 0, 0);"&gt;je určena k suchému leštění povrchů, oživování zestárlých zmatnělých laků, k rozlešťování konzervačních vosků a pod. Elektronická regulace otáček umožňuje použít celou škálu leštících nástrojů a leštících médií - s aplikací abrazivních přípravků je nutné se řádně seznámit a je dobré provést i zkušební aplikaci a leštění. Balení karton.&lt;/span&gt;&lt;/h4&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622484367</EAN>
     <SHORT_DESCRIPTION>Součástí balení: lešticí návlek, montážní klíč. Regulace otáček, plynulý rozběh Příkon (W) 1400 Otáčky (min.-1) 600-3200 Průměr kotouče (mm) 180 Hmotnost (kg) 5,6</SHORT_DESCRIPTION>
@@ -71871,6 +71748,7 @@
   <SHOPITEM>
     <CODE>H-80T</CODE>
     <NAME>Nůž křovinořezu (kotouč) (D255*25.4) 80T PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Kotoučový nůž pro křovinořezy Procraft o průměru &lt;strong&gt;255 mm&lt;/strong&gt; s 80 zuby a upínacím otvorem &lt;strong&gt;25,4 mm&lt;/strong&gt;.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Průměr &lt;strong&gt;255 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;80 zubů&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Upínací otvor &lt;strong&gt;25,4 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Před objednáním si ověřte, že nůž odpovídá vašemu stroji.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791849</EAN>
     <SHORT_DESCRIPTION>Nůž křovinořezu (kotouč) (D255*25.4) 80T PROCRAFT</SHORT_DESCRIPTION>
@@ -75630,7 +75508,7 @@
   <SHOPITEM>
     <CODE>LE-2D</CODE>
     <NAME>Laser zelený liniový, křížový samonivelační Procraft LE-2D</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;h4&gt;Zelený liniový laser Procraft LE-2D je určen k stanovení svislých a vodorovných linií v interiéru. Zelená čára laseru zaručuje lepší viditelnost ke denním světle. Možnost nainstalování na stativ se závitem 1/4». Univerzální napájení přímo ze sítě, pomocí baterie &lt;strong&gt;1,5 V&lt;/strong&gt; typ AAA nebo pomocí dodávaného akumulátoru. Díky automatické samonivelaci v rozsahu ±3° usnadní a zrychlí práci. Balení karton.&lt;/h4&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je baterie 3xAAA, ochranné pouzdro&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;h4&gt;Zelený liniový laser Procraft LE-2D je určen k stanovení svislých a vodorovných linií v interiéru. Zelená čára laseru zaručuje lepší viditelnost při denním světle. Možnost nainstalování na stativ se závitem 1/4». Univerzální napájení přímo ze sítě, pomocí baterie &lt;strong&gt;1,5 V&lt;/strong&gt; typ AAA nebo pomocí dodávaného akumulátoru. Díky automatické samonivelaci v rozsahu ±3° usnadní a zrychlí práci. Balení karton.&lt;/h4&gt;&lt;/p&gt;&lt;h3&gt;Obsah balení&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Součástí dodávky je baterie 3xAAA, ochranné pouzdro&lt;/li&gt;&lt;/ul&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6972622487139</EAN>
     <SHORT_DESCRIPTION>Laser zelený liniový, křížový samonivelační Procraft LE-2D Paprsky 1x horizontální + 1x vertikální Baterie: 3x1,5V (AAA) Závit 1/4 Pracovní rozsah: 10 m Přesnost měření: ±0,5mm/m Rozsah samonivelace: ±4° Doba samonivelace (s) 3</SHORT_DESCRIPTION>
@@ -76601,7 +76479,7 @@
   <SHOPITEM>
     <CODE>PM2000</CODE>
     <NAME>Leštička Procraft PM2000</NAME>
-    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Orbitální leštička PM2000 je určena k suchému leštění povrchů, oživování zestárlých zmatnělých laků, k rozlešťování konzervačních vosků a pod. Elektronická regulace otáček umožňuje použít celou škálu leštících nástrojů a leštících médií - s aplikací abrazivních přípravků je nutné se řádně seznámit a je dobé provést i zkušební aplikaci a leštění. Balení karton.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Orbitální leštička PM2000 je určena k suchému leštění povrchů, oživování zestárlých zmatnělých laků, k rozlešťování konzervačních vosků a pod. Elektronická regulace otáček umožňuje použít celou škálu leštících nástrojů a leštících médií - s aplikací abrazivních přípravků je nutné se řádně seznámit a je dobré provést i zkušební aplikaci a leštění. Balení karton.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6976174161882</EAN>
     <SHORT_DESCRIPTION>Leštička Procraft PM2000 Regulace otáček Příkon (W) 1000 Otáčky (min.-1) 2000-4800 Průměr kotouče (mm) 150 Excentricita: 21mm Hmotnost (kg) 3</SHORT_DESCRIPTION>
@@ -76950,6 +76828,7 @@
   <SHOPITEM>
     <CODE>H/P-2/G</CODE>
     <NAME>Nůž křovinořezu (kotouč) (D255*25.4) 40T (oboustranný) (gold) PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Kotoučový nůž pro křovinořezy Procraft o průměru &lt;strong&gt;255 mm&lt;/strong&gt; s upínacím otvorem &lt;strong&gt;25,4 mm&lt;/strong&gt;. Má 40 zubů a je oboustranný.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Průměr &lt;strong&gt;255 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Upínací otvor &lt;strong&gt;25,4 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;40 zubů&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Oboustranné provedení&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Před objednáním si ověřte, že nůž odpovídá vašemu stroji.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791863</EAN>
     <SHORT_DESCRIPTION>Nůž křovinořezu (kotouč) (D255*25.4) 40T (oboustranný) (gold) PROCRAFT</SHORT_DESCRIPTION>
@@ -79205,6 +79084,7 @@
   <SHOPITEM>
     <CODE>H/P-2</CODE>
     <NAME>Nůž křovinořezu (D255*25.4) 40T (oboustranný) PROCRAFT</NAME>
+    <DESCRIPTION>&lt;p&gt;&lt;p&gt;Oboustranný nůž pro křovinořezy Procraft o průměru &lt;strong&gt;255 mm&lt;/strong&gt; se 40 zuby a upínacím otvorem &lt;strong&gt;25,4 mm&lt;/strong&gt;.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Průměr &lt;strong&gt;255 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;40 zubů&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Upínací otvor &lt;strong&gt;25,4 mm&lt;/strong&gt;&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Oboustranný&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Před objednáním si ověřte, že nůž odpovídá vašemu stroji.&lt;/p&gt;&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Procraft</MANUFACTURER>
     <EAN>6977694791887</EAN>
     <SHORT_DESCRIPTION>Knife (D255*25.4) 40T (oboustranný) PROCRAFT</SHORT_DESCRIPTION>
