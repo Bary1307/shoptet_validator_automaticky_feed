@@ -240,6 +240,70 @@ def get_category_tree(root, prof, src, sep):
     return res
 
 
+def render_media_settings(kind, key_prefix, prof, sample_items):
+    """Nastavení videí ('videos') nebo souborů ('files'): zdroj (přímé pole / MIME) a tvar výstupu."""
+    is_files = kind == "files"
+    cfg = dict(prof.get(kind) or {})
+    modes = ["none", "direct", "mime"]
+    mode_labels = {"none": "Nevyplňovat", "direct": "Přímé pole (URL/název souboru)", "mime": "MIME_INFO/MIME (BMEcat styl)"}
+    cur_mode = cfg.get("mode", "none")
+    mode = st.radio("Zdroj ve vstupním feedu", modes, index=modes.index(cur_mode) if cur_mode in modes else 0,
+                    format_func=mode_labels.get, horizontal=True, key=f"{key_prefix}_mode")
+    if mode == "none":
+        prof[kind] = {"mode": "none"}
+        return
+    new = {"mode": mode}
+    if mode == "direct":
+        tag_opts = ["-- nevybráno --"] + (aggregate_descendant_tags(sample_items) if sample_items else [])
+        cur = cfg.get("source", "")
+        sel = st.selectbox("Zdrojový tag (může se opakovat)", tag_opts, index=tag_opts.index(cur) if cur in tag_opts else 0,
+                           key=f"{key_prefix}_src")
+        new["source"] = "" if sel == "-- nevybráno --" else sel
+    else:
+        d = DEFAULT_PROFILE[kind]
+        c1, c2, c3 = st.columns(3)
+        new["mime_element"] = c1.text_input("Element jednoho záznamu", value=cfg.get("mime_element") or d["mime_element"], key=f"{key_prefix}_me")
+        new["type_field"] = c2.text_input("Pole s typem", value=cfg.get("type_field", d["type_field"]), key=f"{key_prefix}_tf")
+        new["type_value"] = c3.text_input("Požadovaný typ (prázdné = nefiltrovat)",
+                                          value=cfg.get("type_value", d["type_value"]), key=f"{key_prefix}_tv",
+                                          help="Soubory: application/pdf. Videa: url")
+        c4, c5, c6 = st.columns(3)
+        new["descr_field"] = c4.text_input("Pole s popisem", value=cfg.get("descr_field", d["descr_field"]), key=f"{key_prefix}_df")
+        new["descr_match"] = c5.text_input("Popis musí obsahovat (prázdné = nefiltrovat)", value=cfg.get("descr_match", d["descr_match"]),
+                                           key=f"{key_prefix}_dm", help="Např. 'manual' pro návody, 'video' pro videa")
+        new["source_field"] = c6.text_input("Pole s adresou / názvem souboru", value=cfg.get("source_field", d["source_field"]), key=f"{key_prefix}_sf")
+    st.markdown("**Výstup**")
+    if is_files:
+        new["public_base_url"] = st.text_input("URL složky, kde soubory leží (připojí se před název souboru)",
+                                               value=cfg.get("public_base_url", ""), key=f"{key_prefix}_base")
+        new["max_files"] = int(st.number_input("Max. počet souborů na produkt (0 = bez omezení)", min_value=0, step=1,
+                                               value=int(cfg.get("max_files") or 0), key=f"{key_prefix}_max"))
+        c1, c2 = st.columns(2)
+        new["wrapper_tag"] = c1.text_input("Obalovací element", value=cfg.get("wrapper_tag") or "RELATED_FILES", key=f"{key_prefix}_wrap")
+        new["item_tag"] = c2.text_input("Element jednoho souboru", value=cfg.get("item_tag") or "RELATED_FILE", key=f"{key_prefix}_item")
+        c3, c4 = st.columns(2)
+        new["url_tag"] = c3.text_input("Tag s adresou uvnitř souboru (prázdné = adresa přímo jako text elementu)",
+                                       value=cfg.get("url_tag", ""), key=f"{key_prefix}_ut")
+        new["text_tag"] = c4.text_input("Tag s popisem souboru (prázdné = bez popisu)", value=cfg.get("text_tag", ""), key=f"{key_prefix}_tt")
+        st.warning("Shoptet v dokumentaci uvádí jen názvy `RELATED_FILES` (Související soubory, adresa URL, lze opakovat), "
+                   "vnitřní strukturu nepopisuje. Než to pustíš na všechny produkty, vyzkoušej to na pár produktech ručním importem "
+                   "a porovnej s exportem produktu, který má soubor ke stažení, z tvého Shoptetu.")
+    else:
+        vm_keys = ["code", "url"]
+        vm_labels = {"code": "Kód YouTube videa (YOUTUBE_VIDEO_CODE)", "url": "Celá URL v tagu (jen když to Shoptet bere)"}
+        cur_vm = cfg.get("value_mode", "code")
+        new["value_mode"] = st.radio("Co zapsat", vm_keys, index=vm_keys.index(cur_vm) if cur_vm in vm_keys else 0,
+                                     format_func=vm_labels.get, horizontal=True, key=f"{key_prefix}_vm")
+        c1, c2 = st.columns(2)
+        new["wrapper_tag"] = c1.text_input("Obalovací element videí", value=cfg.get("wrapper_tag") or "RELATED_VIDEOS", key=f"{key_prefix}_wrap")
+        new["item_tag"] = c2.text_input("Element jednoho videa", value=cfg.get("item_tag") or "RELATED_VIDEO", key=f"{key_prefix}_item")
+        if new["value_mode"] == "url":
+            new["url_tag"] = st.text_input("Tag s adresou", value=cfg.get("url_tag") or "URL", key=f"{key_prefix}_ut")
+        new["add_text"] = st.checkbox("Přidat <TEXT> (popisek videa = název produktu)", value=cfg.get("add_text", False),
+                                      key=f"{key_prefix}_txt")
+    prof[kind] = new
+
+
 def nav_buttons():
     c1, c2, c3 = st.columns([1, 3, 1])
     with c1:
@@ -1083,6 +1147,12 @@ elif step == 4:
                 c3.caption(f"{cnt}×")
                 new_map.append({"value": val, "negative": neg, "out_of_stock": txt})
             av["rules"] = {"source": src_sel, "map": new_map, "default": rules.get("default") or {}}
+            open_vals = [r["value"] or "(prázdné)" for r in new_map if not r["out_of_stock"]]
+            if av.get("enabled") and (av.get("out_of_stock") or "").strip() and open_vals:
+                st.warning("U hodnot " + ", ".join(f"`{v}`" for v in open_vals) + f" není nastavená dostupnost, použije se hromadné "
+                           f"nastavení výše („{av.get('out_of_stock')}“). Nastav dostupnost i u nich, nebo hromadné nastavení vypni.")
+            if any(r["out_of_stock"] == "" and r["negative"] == "" for r in new_map) and not av.get("enabled"):
+                st.caption("Hodnoty s oběma poli „neměnit“ se do feedu nijak nezapíšou.")
         prof["availability"] = av
 
     render_live_preview()
@@ -1345,27 +1415,23 @@ elif step == 6:
 
     with st.expander("🎥 Videa", expanded=False):
         st.caption(
-            "Shoptet bere u videa jen KÓD YouTube videa: `<RELATED_VIDEO><YOUTUBE_VIDEO_CODE>kód</YOUTUBE_VIDEO_CODE>` "
-            "(volitelně s `<TEXT>`). Appka kód vytáhne z odkazu (youtube.com/watch?v=..., youtu.be/..., embed, shorts). "
-            "Odkazy mimo YouTube se přeskočí. Název obalového elementu (výchozí `RELATED_VIDEOS`) je můj odhad - "
-            "validátor ti případně řekne, jak se jmenuje správně."
-        )
-        vcfg = prof.get("videos", {"mode": "none"})
-        video_on = st.checkbox("Zahrnout videa z feedu (odkazy typu URL s popiskem 'video' nebo z YouTube)",
-                                value=vcfg.get("mode") == "mime")
-        if video_on:
-            c1, c2 = st.columns(2)
-            with c1:
-                wrapper_tag = st.text_input("Obalovací element videí", value=vcfg.get("wrapper_tag") or "RELATED_VIDEOS")
-            with c2:
-                add_text = st.checkbox("Přidat <TEXT> (popisek videa = název produktu)", value=vcfg.get("add_text", False))
-            prof["videos"] = {"mode": "mime", "mime_element": vcfg.get("mime_element", "MIME"),
-                               "type_field": vcfg.get("type_field", "MIME_TYPE"), "type_value": vcfg.get("type_value", "url"),
-                               "descr_field": vcfg.get("descr_field", "MIME_DESCR"), "descr_match": vcfg.get("descr_match", "video"),
-                               "source_field": vcfg.get("source_field", "MIME_SOURCE"),
-                               "wrapper_tag": wrapper_tag, "add_text": add_text}
-        else:
-            prof["videos"] = {"mode": "none"}
+            "Videa se berou ze stejného zdroje jako obrázky: z přímého pole feedu, nebo z bloků MIME (BMEcat). "
+            "Shoptet u videa standardně očekává **kód YouTube videa** (`YOUTUBE_VIDEO_CODE`), appka ho vytáhne z odkazu "
+            "(youtube.com/watch?v=…, youtu.be/…, embed, shorts). Odkazy mimo YouTube se v tomhle režimu přeskočí. "
+            "Můžeš místo kódu zapsat i celou URL (viz Výstup), ale název tagu je pak třeba ověřit podle exportu z tvého Shoptetu.")
+        render_media_settings("videos", "vid", prof, sample_items)
+
+    with st.expander("📎 Soubory ke stažení (PDF, návody)", expanded=False):
+        st.caption(
+            "Návody a technické listy ve formátu PDF z feedu (přímé pole, nebo bloky MIME s typem `application/pdf`). "
+            "Shoptet si soubor při importu stáhne z veřejné adresy. Pokud feed obsahuje jen název souboru "
+            "(např. `10488985_G_CXS12_TXS12_EU.pdf`), doplň níže **URL složky, kde soubory leží**; bez ní se takové soubory přeskočí. "
+            "Název tagů ve výstupu je třeba ověřit podle exportu z tvého Shoptetu (viz upozornění níže).")
+        render_media_settings("files", "fil", prof, sample_items)
+        fshop, _flog = compute_shop()
+        n_f = len(fshop.xpath(".//*[local-name()='RELATED_FILE']")) if fshop is not None and (prof.get("files") or {}).get("mode", "none") != "none" else 0
+        if (prof.get("files") or {}).get("mode", "none") != "none":
+            st.write(f"Souborů ve výstupu: **{n_f}**")
 
     with st.expander("🔗 Související a podobné produkty", expanded=False):
         st.caption("Kódy odkazují na jiné produkty podle jejich CODE (Shoptet: `<RELATED_PRODUCTS><CODE>` a "

@@ -68,6 +68,10 @@ DEFAULT_PROFILE = {
     "videos": {"mode": "none", "mime_element": "MIME", "type_field": "MIME_TYPE", "type_value": "url",
                "descr_field": "MIME_DESCR", "descr_match": "video", "source_field": "MIME_SOURCE",
                "wrapper_tag": "RELATED_VIDEOS", "add_text": False},
+    "files": {"mode": "none", "mime_element": "MIME", "type_field": "MIME_TYPE", "type_value": "application/pdf",
+              "descr_field": "MIME_DESCR", "descr_match": "", "source_field": "MIME_SOURCE", "source": "",
+              "public_base_url": "", "max_files": 0, "wrapper_tag": "RELATED_FILES", "item_tag": "RELATED_FILE",
+              "url_tag": "", "text_tag": ""},
     "references": {"enabled": False, "reference_element": "ARTICLE_REFERENCE", "type_mode": "attr", "type_attr": "type",
                    "type_field": "", "id_field": "ART_ID_TO", "included_types": [], "alt_types": [],
                    "only_existing": False, "wrapper_tag": "RELATED_PRODUCTS", "item_tag": "CODE"},
@@ -90,7 +94,7 @@ STEPS = [
     "3. Pole, název a ceny",
     "4. Kategorie a dostupnost",
     "5. Hmotnost, rozměry a parametry",
-    "6. Obrázky",
+    "6. Obrázky, videa a soubory",
     "7. Kontrola a ruční opravy",
     "8. Export a šablona",
 ]
@@ -241,6 +245,37 @@ def classifier_field_candidates(root, item_tag, repeat_tag, sample_size=30):
 
 
 YOUTUBE_ID_RE = re.compile(r"(?:youtube\.com/(?:watch\?(?:[^#]*&)?v=|embed/|shorts/|v/)|youtu\.be/)([A-Za-z0-9_-]{11})")
+
+
+def media_values(src, cfg, kind="video"):
+    """Hodnoty (url/název souboru + popis) ze zdrojového produktu pro videa nebo soubory.
+    mode 'direct' = opakující se tag s hodnotou; mode 'mime' = bloky MIME (BMEcat): filtr podle MIME_TYPE
+    a podle popisu (MIME_DESCR). Vrací seznam {"url", "descr"}."""
+    out = []
+    if cfg.get("mode") == "direct":
+        for e in gall_deep(src, cfg.get("source", "")):
+            if e.text and e.text.strip():
+                out.append({"url": e.text.strip(), "descr": ""})
+        return out
+    for mime in src.xpath(f".//*[local-name()='{cfg.get('mime_element') or 'MIME'}']"):
+        mtype = (gtext(mime, cfg["type_field"]) if cfg.get("type_field") else None) or ""
+        descr = (gtext(mime, cfg["descr_field"]) or "") if cfg.get("descr_field") else ""
+        val = gtext(mime, cfg.get("source_field") or "MIME_SOURCE")
+        if not val:
+            continue
+        tv = (cfg.get("type_value") or "").strip().lower()
+        dm = (cfg.get("descr_match") or "").strip().lower()
+        if kind == "video":
+            type_ok = (not tv) or mtype.strip().lower() == tv
+            descr_ok = (not dm) or dm in descr.lower()
+            looks = any(h in val.lower() for h in ("youtube.com", "youtu.be", "vimeo.com"))
+            ok = type_ok and (descr_ok or looks)
+        else:
+            type_ok = (not tv) or tv in mtype.strip().lower() or val.lower().split("?")[0].endswith(".pdf")
+            ok = type_ok and ((not dm) or dm in descr.lower())
+        if ok:
+            out.append({"url": val.strip(), "descr": descr.strip()})
+    return out
 
 
 def extract_youtube_id(url):
@@ -764,6 +799,7 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
     log.append(f"Nalezeno {len(items_src)} produktů podle elementu <{item_tag}>.")
 
     n_price_missing = n_img = n_marketing = n_technical = n_size = n_video = n_video_skipped = 0
+    n_files = n_files_rel = 0
     n_measure_params = 0
     n_av_rule = 0
     measures_resolved = resolve_measures(profile)
@@ -898,41 +934,71 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
                     desc = item_name if len(images) == 1 or i == 1 else f"{item_name} {i}"
                     img_el.set("description", desc)
 
-        # videa
+        # videa (přímé pole nebo MIME blok) a soubory ke stažení (PDF apod.)
         vcfg = profile.get("videos", {})
-        if vcfg.get("mode") == "mime":
+        if vcfg.get("mode") in ("mime", "direct"):
             vids, seen_v = [], set()
-            for mime in src.xpath(f".//*[local-name()='{vcfg.get('mime_element', 'MIME')}']"):
-                type_field = vcfg.get("type_field")
-                mtype = gtext(mime, type_field) if type_field else None
-                descr_field = vcfg.get("descr_field")
-                descr = (gtext(mime, descr_field) or "") if descr_field else ""
-                src_val = gtext(mime, vcfg.get("source_field", "MIME_SOURCE"))
-                if not src_val:
+            for val in media_values(src, vcfg, kind="video"):
+                if vcfg.get("value_mode", "code") == "url":
+                    url_v = val["url"] if val["url"].lower().startswith(("http://", "https://")) else None
+                    key = url_v
+                    out_v = url_v
+                else:
+                    out_v = extract_youtube_id(val["url"])
+                    key = out_v
+                if not out_v:
+                    n_video_skipped += 1
                     continue
-                type_ok = (not vcfg.get("type_value")) or (mtype == vcfg["type_value"])
-                descr_ok = (not vcfg.get("descr_match")) or (vcfg["descr_match"].lower() in descr.lower())
-                looks_like_video = any(h in src_val.lower() for h in ("youtube.com", "youtu.be", "vimeo.com"))
-                if type_ok and (descr_ok or looks_like_video):
-                    yid = extract_youtube_id(src_val)
-                    if not yid:
-                        n_video_skipped += 1  # ne-YouTube odkaz - Shoptet umí jen YOUTUBE_VIDEO_CODE
-                        continue
-                    if yid not in seen_v:
-                        seen_v.add(yid)
-                        vids.append(yid)
+                if key not in seen_v:
+                    seen_v.add(key)
+                    vids.append(out_v)
             if vids:
                 wrapper = vcfg.get("wrapper_tag") or "RELATED_VIDEOS"
                 if wrapper == "VIDEOS":  # starý výchozí název z dřívějších šablon
                     wrapper = "RELATED_VIDEOS"
                 wrap = etree.SubElement(item, wrapper)
                 vtext = gtext(item, "NAME") or ""
-                for yid in vids:
-                    rv = etree.SubElement(wrap, "RELATED_VIDEO")
+                for v_out in vids:
+                    rv = etree.SubElement(wrap, vcfg.get("item_tag") or "RELATED_VIDEO")
                     if vcfg.get("add_text") and vtext:
                         etree.SubElement(rv, "TEXT").text = vtext
-                    etree.SubElement(rv, "YOUTUBE_VIDEO_CODE").text = yid
+                    if vcfg.get("value_mode", "code") == "url":
+                        etree.SubElement(rv, vcfg.get("url_tag") or "URL").text = v_out
+                    else:
+                        etree.SubElement(rv, "YOUTUBE_VIDEO_CODE").text = v_out
                 n_video += len(vids)
+
+        fcfg_media = profile.get("files", {})
+        if fcfg_media.get("mode") in ("mime", "direct"):
+            files_out, seen_f = [], set()
+            base_f = fcfg_media.get("public_base_url") or ""
+            if base_f and not base_f.endswith("/"):
+                base_f += "/"
+            for val in media_values(src, fcfg_media, kind="file"):
+                u = val["url"]
+                if not u.lower().startswith(("http://", "https://")):
+                    if not base_f:
+                        n_files_rel += 1  # název souboru bez veřejné adresy - Shoptet si ho nestáhne
+                        continue
+                    u = base_f + quote(u)
+                if u not in seen_f:
+                    seen_f.add(u)
+                    files_out.append((u, val["descr"]))
+            if fcfg_media.get("max_files"):
+                files_out = files_out[: int(fcfg_media["max_files"])]
+            if files_out:
+                wrap = etree.SubElement(item, fcfg_media.get("wrapper_tag") or "RELATED_FILES")
+                for u, d in files_out:
+                    fe = etree.SubElement(wrap, fcfg_media.get("item_tag") or "RELATED_FILE")
+                    ut = (fcfg_media.get("url_tag") or "").strip()
+                    if ut:
+                        etree.SubElement(fe, ut).text = u
+                    else:
+                        fe.text = u
+                    tt = (fcfg_media.get("text_tag") or "").strip()
+                    if tt and d:
+                        etree.SubElement(fe, tt).text = d
+                n_files += len(files_out)
 
         # související / podobné produkty - element, pole s kódem a pole s typem jsou volitelné (krok 6)
         rcfg = profile.get("references", {})
@@ -1083,9 +1149,13 @@ def apply_profile(root, profile, external_prices=None, excluded_codes=None):
     if n_img:
         log.append(f"Nalezeno {n_img} obrázkových položek.")
     if n_video:
-        log.append(f"{n_video} YouTube videí zapsáno do <RELATED_VIDEOS>.")
+        log.append(f"🎥 {n_video} videí zapsáno do <{(profile.get('videos') or {}).get('wrapper_tag') or 'RELATED_VIDEOS'}>.")
     if n_video_skipped:
-        log.append(f"⚠️ {n_video_skipped} video odkazů přeskočeno - nejsou z YouTube (Shoptet umí jen YOUTUBE_VIDEO_CODE).")
+        log.append(f"⚠️ {n_video_skipped} video odkazů přeskočeno - nejsou z YouTube (v režimu 'kód YouTube') nebo nemají celou URL.")
+    if n_files:
+        log.append(f"📎 {n_files} souborů ke stažení zapsáno do <{(profile.get('files') or {}).get('wrapper_tag') or 'RELATED_FILES'}>.")
+    if n_files_rel:
+        log.append(f"⚠️ {n_files_rel} souborů bez veřejné adresy přeskočeno - doplň v kroku 6 URL složky, kde soubory leží.")
     if n_marketing:
         log.append(f"{n_marketing} marketingových textů zapsáno do popisu.")
     if n_technical:
