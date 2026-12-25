@@ -32708,7 +32708,7 @@
       <DEPTH>31</DEPTH>
       <WIDTH>52</WIDTH>
       <HEIGHT>39</HEIGHT>
-      <WEIGHT>9.025</WEIGHT>
+      <WEIGHT>9.01</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
@@ -75947,8 +75947,8 @@
       <HEIGHT>52</HEIGHT>
       <WEIGHT>17.2</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Kombinovaná pásová a kotoučová bruska Procraft BDS400S">https://media.procraft.cz/goods/images/gsc5ClJgsnRHvceMGtQ79QOcqXvoPSJqhSWUoKgi.jpg</IMAGE>
       <IMAGE description="Kombinovaná pásová a kotoučová bruska Procraft BDS400S 2">https://media.procraft.cz/goods/images/JSjX6rSoactk6Etsgsjf45b47HzjJSeqNZamoFZu.jpg</IMAGE>
