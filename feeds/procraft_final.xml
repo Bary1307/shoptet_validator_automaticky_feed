@@ -31330,8 +31330,8 @@
       <HEIGHT>45</HEIGHT>
       <WEIGHT>45</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Benzínová elektrocentrála Procraft GP35">https://media.procraft.cz/goods/images/UNOPnJevC5kO9Ew8Qj5EyDScISZCiwbkl5mD0qnp.jpg</IMAGE>
       <IMAGE description="Benzínová elektrocentrála Procraft GP35 2">https://media.procraft.cz/goods/images/JJP3abULBR77iz7CNQ2zjDDyHxJjRxufbmUpihrb.jpg</IMAGE>
@@ -32708,7 +32708,7 @@
       <DEPTH>31</DEPTH>
       <WIDTH>52</WIDTH>
       <HEIGHT>39</HEIGHT>
-      <WEIGHT>9.01</WEIGHT>
+      <WEIGHT>9.025</WEIGHT>
     </LOGISTIC>
     <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
     <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
@@ -36810,8 +36810,8 @@
       <HEIGHT>49.5</HEIGHT>
       <WEIGHT>23.85</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP25">https://media.procraft.cz/goods/images/BCn7CSqtBwDDsnSQP5Oua0uAfG3dgJGT0cJibM5H.jpg</IMAGE>
       <IMAGE description="Invertorová elektrocentrála Procraft IGP25 2">https://media.procraft.cz/goods/images/jaSpXaaovgKFKDwm3gfC6GD4fWsVkF98ncp3qs7m.jpg</IMAGE>
@@ -52541,8 +52541,8 @@
       <HEIGHT>12.5</HEIGHT>
       <WEIGHT>0.26</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Aku baterie 16V Li-ion, 2000mAh Procraft 16/2">https://media.procraft.cz/goods/images/3dOOSfNsYvbmWOE720cXuZvVzIho5h5UkpRj3Fpn.jpg</IMAGE>
     </IMAGES>
@@ -73753,8 +73753,8 @@
       <HEIGHT>23</HEIGHT>
       <WEIGHT>1.7</WEIGHT>
     </LOGISTIC>
-    <NEGATIVE_AMOUNT>1</NEGATIVE_AMOUNT>
-    <AVAILABILITY_OUT_OF_STOCK>2-3 dny</AVAILABILITY_OUT_OF_STOCK>
+    <NEGATIVE_AMOUNT>0</NEGATIVE_AMOUNT>
+    <AVAILABILITY_OUT_OF_STOCK>Momentálně nedostupné</AVAILABILITY_OUT_OF_STOCK>
     <IMAGES>
       <IMAGE description="Nabíječka autobaterií Procraft PZ10M">https://media.procraft.cz/goods/images/J4c4Tmosp9EbTxGn4R1zZoKBNrAAqrnYy79FHkOa.jpg</IMAGE>
       <IMAGE description="Nabíječka autobaterií Procraft PZ10M 2">https://media.procraft.cz/goods/images/VqZ0oGrzFF8oFWk3I7ORy05sfByOrFjmDsGSESF2.jpg</IMAGE>
